@@ -9,6 +9,7 @@ artifact bytes and the pinned compiler. --fresh bypasses this reuse.
 """
 from __future__ import annotations
 import argparse
+from collections import OrderedDict
 from datetime import datetime, timezone
 import fcntl
 import hashlib
@@ -26,7 +27,7 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 CALCULATOR = ROOT.parent / "04-pure-r1-calculator/lean"
 BUILD = ROOT / ".lake/build/lib/lean"
-IMPORT = re.compile(r"^\s*(?:(?:public|private|meta)\s+)*import\s+(.+)$", re.M)
+IMPORT = re.compile(r"^\s*(?:(?:public|private|meta)\s+)*import\s+(?:all[ \t]+)?(.+)$", re.M)
 
 
 def shared_lock_directory() -> Path:
@@ -264,7 +265,10 @@ def discard_failed_outputs(target: Path) -> list[Path]:
 
 
 _FILE_DIGESTS: dict[tuple, str] = {}
-_RECEIPT_VALUES: dict[tuple, dict] = {}
+# A native receipt can contain thousands of dependency rows. Retain only the
+# most recent receipt while preserving every row/log/object validation.
+_RECEIPT_CACHE_LIMIT = 1
+_RECEIPT_VALUES: OrderedDict[tuple, dict] = OrderedDict()
 
 
 def file_signature(path: Path) -> tuple:
@@ -317,13 +321,31 @@ def save_checked_cache(target: Path, key: str, row: dict, receipt: Path,
     temporary.replace(path)
 
 
+def compatible_memory_profile(checked: dict, requested: dict) -> bool:
+    """A check under tighter memory caps remains valid when those caps grow.
+
+    Keep every other setting exact, including the core-only profile, threads,
+    time limits and free-memory floor. The original receipt still has to match
+    the original profile, rather than being relabelled with the new limits.
+    """
+    caps = {'heap_cap_mib', 'rss_cap_mib'}
+    for name in caps:
+        before, after = checked.get(name), requested.get(name)
+        if (type(before) is not int or type(after) is not int or
+                before <= 0 or before > after):
+            return False
+    return ({k: v for k, v in checked.items() if k not in caps} ==
+            {k: v for k, v in requested.items() if k not in caps})
+
+
 def checked_cache_hit(target: Path, key: str, profile: dict) -> dict | None:
     """Reuse only the same inputs, exact native outputs and original proof log."""
     try:
         entry = json.loads(target.with_suffix('.checked.json').read_text())
         row = entry['native_row']
         if (entry['schema'] != 1 or entry['input_key'] != key or
-                entry['native_profile'] != profile or row.get('returncode') != 0 or
+                not compatible_memory_profile(entry['native_profile'], profile) or
+                row.get('returncode') != 0 or
                 not target.is_file() or entry['outputs'] != object_bundle(target) or
                 entry['log_sha256'] is None or
                 entry['log_sha256'] != file_digest(ROOT / row['log'])):
@@ -332,13 +354,17 @@ def checked_cache_hit(target: Path, key: str, profile: dict) -> dict | None:
         signature = file_signature(receipt_path)
         if signature not in _RECEIPT_VALUES:
             _RECEIPT_VALUES[signature] = json.loads(receipt_path.read_text())
+            if len(_RECEIPT_VALUES) > _RECEIPT_CACHE_LIMIT:
+                _RECEIPT_VALUES.popitem(last=False)
+        _RECEIPT_VALUES.move_to_end(signature)
         receipt = _RECEIPT_VALUES[signature]
-        if any(receipt.get(k) != v for k, v in profile.items()):
+        if any(receipt.get(k) != v for k, v in entry['native_profile'].items()):
             return None
         if row not in receipt.get('modules', []):
             return None
         return {**row, 'status': 'verified-cache-hit',
-                'verified_from': entry['native_receipt']}
+                'verified_from': entry['native_receipt'],
+                'verified_profile': entry['native_profile']}
     except (OSError, ValueError, KeyError, TypeError):
         return None
 

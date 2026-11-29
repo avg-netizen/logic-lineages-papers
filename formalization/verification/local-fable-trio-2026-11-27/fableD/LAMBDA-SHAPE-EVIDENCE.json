@@ -1,0 +1,32 @@
+{
+ "key": "LAMBDA-SHAPE",
+ "receipt": "1795849513077302347-2307124",
+ "receipt_rows": 3964,
+ "rows_nonzero_returncode": [],
+ "compiled_on": "ThinkPad via verification/remote-thinkpad/tp.sh",
+ "gate_log": "gate-5-lambda-shape.log",
+ "sorryAx_in_gate_log": false,
+ "note": "A carrier failing the neutral test is literally a lambda node (2; dom, body), from CarrierShapeCases alone",
+ "modules": [
+  {
+   "module": "LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneLambdaShapeTargetsV2",
+   "source_sha256": "e930639c47f9492917f03343c624288d931df47a17e2d79e7c8969488b767002",
+   "receipt_source_sha256": "e930639c47f9492917f03343c624288d931df47a17e2d79e7c8969488b767002",
+   "hash_matches_receipt": true,
+   "returncode": 0,
+   "status": "compiled",
+   "print_axioms": []
+  },
+  {
+   "module": "LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneLambdaShapeProofV2",
+   "source_sha256": "05d56462240d059d3bd78beeb6683635c4503b28824fc328d4e6143fd7c27f56",
+   "receipt_source_sha256": "05d56462240d059d3bd78beeb6683635c4503b28824fc328d4e6143fd7c27f56",
+   "hash_matches_receipt": true,
+   "returncode": 0,
+   "status": "compiled",
+   "print_axioms": [
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneLambdaShapeProofV2.exact_NonNeutralLambdaShapeFromCases' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  }
+ ]
+}

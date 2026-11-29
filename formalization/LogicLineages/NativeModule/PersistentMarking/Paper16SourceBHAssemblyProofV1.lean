@@ -1,0 +1,27 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16SourceBHAssemblyTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalAssemblyCalibratedProof
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1ActualNormProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16TowerCofinalityStatementChecks
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16SourceBHAssemblyProofV1
+
+open Paper16RemainingOrdinalTargets Paper16PohlersHullTargetsV1
+open Paper16ID1ActualNormProofV1 Paper16TowerCofinalityStatementChecks
+open Paper16OrdinalAssemblyCalibratedProof Paper16SourceBHAssemblyTargetsV1
+
+theorem exact_SourceBHIdentification : IdentifyCitedEndpoint bachmannHoward :=
+  fun A => (exact_TowerCofinality A).2
+
+theorem exact_SourceBHConsequencesFromAccessibility : SourceBHConsequencesFromAccessibility := by
+  intro accessible
+  have consequences := exact_PrintedFromThreeInputs bachmannHoward exact_ActualID1Norm
+    accessible exact_SourceBHIdentification
+  exact ⟨consequences.1, consequences.2.2⟩
+
+#print axioms exact_SourceBHIdentification
+#print axioms exact_SourceBHConsequencesFromAccessibility
+
+end LogicLineages.PersistentMarking.Paper16SourceBHAssemblyProofV1

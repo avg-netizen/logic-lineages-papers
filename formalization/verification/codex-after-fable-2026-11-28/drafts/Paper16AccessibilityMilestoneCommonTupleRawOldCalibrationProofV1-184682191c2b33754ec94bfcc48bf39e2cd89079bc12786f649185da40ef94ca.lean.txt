@@ -1,0 +1,38 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRawOldCalibrationTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSourceFrontNumericProofV2
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralBetaLeafNumericProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralAuxRootLeafFitProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralRootDispatchNumericProof
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRawOldCalibrationProofV1
+
+open LogicLineages.PersistentMarking
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowInternalLiteralAuxRootLeaf (leafAtAuxiliary)
+open NumberedWindowInternalLiteralBetaLeafProof (withBetaLeaf)
+open NumberedWindowInternalLiteralBetaLeafNumericProof (exact_LiteralBetaLeafFit)
+open NumberedWindowInternalLiteralAuxRootLeafFitProof (exact_AuxiliaryLeafFit)
+open NumberedWindowInternalLiteralRootDispatchNumericProof (exact_LiteralRootNumeric)
+open Paper16AccessibilityMilestoneSourceFrontTargetsV2 (headFrontLeaf)
+open Paper16AccessibilityMilestoneSourceFrontNumericProofV2 (exact_HeadFrontLeafFit)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationProofV1 (exact_AdmittedStrictDualRawCalibration)
+open Paper16AccessibilityMilestoneCommonTupleRawOldCalibrationTargetsV1
+
+theorem exact_SelectedTypedRawCalibration : SelectedTypedRawCalibration := by
+  intro S K closed C V Ann U base T oldLeaf s vFit uFit annFit oldFit covered sealed
+  let leaf := withBetaLeaf V U (headFrontLeaf (leafAtAuxiliary oldLeaf))
+  have headFit := exact_HeadFrontLeafFit S.entries s.window.2 (leafAtAuxiliary oldLeaf) oldFit
+  have betaFit := exact_LiteralBetaLeafFit S.entries s.window.2 V U vFit uFit
+    (headFrontLeaf (leafAtAuxiliary oldLeaf)) headFit
+  have rootFit := exact_LiteralRootNumeric (NumberedWindowRootDispatchAlgorithm.fixed S.entries s.window.2)
+    (leafAtAuxiliary leaf) (exact_AuxiliaryLeafFit S.entries s.window.2 leaf betaFit)
+  exact exact_AdmittedStrictDualRawCalibration S K closed C leaf Ann base base T V T
+    annFit rootFit vFit covered sealed
+
+#print axioms exact_SelectedTypedRawCalibration
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRawOldCalibrationProofV1

@@ -10,6 +10,43 @@ Register unchanged: **161 checked / 6 pending**, all Paper 16. No promotion, no 
 operation. Every result below is a native gate through `scripts/check.py` (Mathlib profile) with
 `propext`, `Classical.choice`, `Quot.sound` only.
 
+**Round resumed 27 November 23:50 on the owner's word ("commit/push, then keep working … using the
+Thinkpad for lean").** State at resumption is the commit pushed to
+`origin/formalization/paper16-continuation-2026-11-25`. Since then (see the root ledger for receipts):
+Fable B3's eight modules compiled unchanged, so on the window of `exact_FrontLiteralWindowRows`
+`lem:arithmetic-accessibility` follows from four named rows (`NeutralReducts`, `GroundNotLambda`,
+`LambdaReducts`, `LambdaInstances`); the ordinal assembly with the calibration discharged is proved
+(`Paper16OrdinalAssemblyCalibratedProof`, receipt `1795844466476157162-2258530`): accessibility alone gives
+`ψ_B(ε_{Ω+1}) ≤ β`, and accessibility plus the one inequality `β ≤ ψ_B(ε_{Ω+1})` give `thm:upper`,
+`thm:height` and `thm:main` at the actual endpoint; lanes Fable C (induction skeleton) and Fable D (visible
+programs) are working on the four rows. The sections below this note describe the state at the pause and
+are superseded where they say "not compiled".
+
+**State at 28 November 01:45.** The induction skeleton is complete (Fable C2): the constructor induction
+(`exact_ConstructorFactFromRows`, receipt `1795850584173914469-2317718`) and `CarrierMatching`
+(`exact_CarrierMatchingFromSeedLeast`, receipt `1795850967777763201-2322573`) are theorems, and everything is
+assembled into one line, valid for any installed window with the usual exports
+(`exact_AllTermsFromOpenRows`, receipt `1795851187402800280-2326359`):
+`∀ P Q N bt, OpenRows A L₀ U c P Q N bt → AllTerms A c`. **`lem:arithmetic-accessibility` now rests on
+fourteen parameter programs (not yet written; their existence is unchecked) and the thirty fields of
+`OpenRows`**; live list [fableC2/REMAINING-PREMISES.md](fableC2/REMAINING-PREMISES.md). Lanes: **Fable D2**
+(fields blocked on opaque leaves: fronts, re-selections, explicit rule programs; `fableD2/`) and **Fable E**
+(the parameter programs and their fields; `fableE/`). The paragraph below is the 01:20 state.
+
+**State at 28 November 01:20.** Reference window: `exact_ShapeLiteralWindowRows` (Fable D, receipt
+`1795849187679720321-2302992`). On it `lem:arithmetic-accessibility` follows from `SubstitutionRows` — the
+paper's structural induction is a compiled internal derivation (Fable C, `exact_SubstitutionInductionFromRows`,
+receipt `1795845856362495947-2271089`). What remains is the list in
+[fableC2/REMAINING-PREMISES.md](fableC2/REMAINING-PREMISES.md) (until that exists:
+[fableC/REMAINING-PREMISES.md](fableC/REMAINING-PREMISES.md)): seven small programs to be written and
+sixteen fields, of which field 1 (root, `exact_ArrowClosedOfClosed`) and field 12 (Fable D,
+`exact_BoundNeutral`) are theorems, field 16 is reduced to one program and eight rows
+(`exact_LambdaReductsFromRows`), its row `downward` to `CarrierMatching`
+(`exact_CarrierDownwardFromMatching`), and field 15 to `ConstructorRows` as a frozen statement without
+proof. Lanes now: **Fable C2** (constructor induction, `CarrierMatching`) and **Fable D2** (raw-slot fronts,
+child addresses, the first explicit rule program); ledgers in `fableC2/`, `fableD2/`. Nothing after the push
+of 27 November 23:40 is committed.
+
 **Added 23:05, after the pause:** the owner asked for a way to run the checker on the ThinkPad
 ([verification/remote-thinkpad/README.md](../remote-thinkpad/README.md)). Its set-up test compiled Fable A2's
 three pending modules on the first attempt, so **`AllTowerCalibration` is a theorem**

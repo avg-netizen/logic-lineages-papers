@@ -1,0 +1,23 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFrameCompilerTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFramesProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedFramesProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFrameCompilerProofV1
+
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFrameCompilerTargetsV1
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFramesProofV1
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedFramesProofV1
+open NumberedWindowInternalSparseRawFunctionFrame (encodeFrame)
+
+theorem exact_AdmittedConstructorFrameCompilation : AdmittedConstructorFrameCompilation := by
+  intro S K closed Ann fit w C q r admitted accepted
+  exact (exact_TypedConstructorFrameEvaluation Ann _ _ _).trans
+    (congrArg encodeFrame
+      (exact_AdmittedConstructorFramePreservation S K closed Ann fit w C q r admitted accepted))
+
+#print axioms exact_AdmittedConstructorFrameCompilation
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedFrameCompilerProofV1

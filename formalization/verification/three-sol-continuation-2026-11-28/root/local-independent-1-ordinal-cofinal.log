@@ -1,0 +1,38 @@
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullMissingTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCollapseTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullOrderTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullInitialTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCofinalityTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCofinalityTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullMissingProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCollapseProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullOrderProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullInitialProofV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCofinalityProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCofinalityProofV1.lean:59:10: error: Type mismatch: After simplification, term
+  closed.right.right.right.right y later small
+ has type
+  @Membership.mem O (Set O) Set.instMembership (hull (ω_ 1) (a (max i j)) fun b x => recursiveCollapse (ω_ 1) b)
+    (recursiveCollapse (ω_ 1) y)
+but is expected to have type
+  @Membership.mem O (Set O) Set.instMembership (recursiveHull (ω_ 1) (a (max i j))) (recursiveCollapse (ω_ 1) y)
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCofinalityProofV1.lean:61:10: error: Type mismatch: After simplification, term
+  (exact_HullClosure (ω_ 1) (a 0) fun b x => recursiveCollapse (ω_ 1) b).left
+ has type
+  @Membership.mem O (Set O) Set.instMembership (hull (ω_ 1) (a 0) fun b x => recursiveCollapse (ω_ 1) b) 0
+but is expected to have type
+  @Membership.mem O (Set O) Set.instMembership (recursiveHull (ω_ 1) (a 0)) 0
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCofinalityProofV1.exact_HullCofinalUnion' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCofinalityProofV1.exact_HullCollapseCofinality' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCofinalityProofV1: 1
+BUILD_RECEIPT build-reports/1795858118745085217-17.json

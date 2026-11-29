@@ -1,0 +1,51 @@
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalAugmentedEnumTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalAugmentedEnumTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalAugmentedEnumProofV1.lean:20:38: error(lean.unknownIdentifier): Unknown identifier `dirSupClosed_singleton`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalAugmentedEnumProofV1.lean:34:22: error: Function expected at
+  not_lt_zero ?m.29
+but this term has type
+  False
+
+Note: Expected a function because this term is being applied to the argument
+  hb
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalAugmentedEnumProofV1.lean:34:34: error: Application type mismatch: The argument
+  b
+has type
+  Ordinal.{0}
+of sort `Type 1` but is expected to have type
+  ?m.25 < 0
+of sort `Prop` in the application
+  not_lt_zero b
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalAugmentedEnumProofV1.lean:52:4: error: Type mismatch: After simplification, term
+  smaller a
+ has type
+  @LE.le Ordinal.{0} ((fun i => partialOrder.toLE) a) (enumOrd (insert 0 (Set.range F)) a) (F a)
+but is expected to have type
+  @LE.le O partialOrder.toLE (augmentedEnum F a) (F a)
+
+Note: The following definitions were not unfolded because their definition is not exposed:
+  enumOrd ↦ 10
+'LogicLineages.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1.exact_AugmentedNormal' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1.exact_AugmentedZero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1.exact_AugmentedBounds' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1.exact_AugmentedLimit' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1.exact_AugmentedPositiveFixed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalAugmentedEnumProofV1: 1
+BUILD_RECEIPT build-reports/1795876453585626416-2746756.json
+REMOTE_GATE host=other@192.168.0.157 rc=1

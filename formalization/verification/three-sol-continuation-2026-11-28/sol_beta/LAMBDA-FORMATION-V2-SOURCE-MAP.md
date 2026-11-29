@@ -1,0 +1,7 @@
+# Literal lambda formation
+
+Frozen target SHA-256 `957eed8ae79c6a67410be4d422eda541935f26b080170f3d02c97b9b77ab2317` for `Paper16AccessibilityMilestoneBetaTargetProgramLambdaFormationTargetsV2.lean`. V2 corrects the direct import spelling of the definitions exporting `callOne`. The V1 target is retained.
+
+- `LiteralLambdaWindowEquation` is the positive and negative characterization of the original packed lambda query. The original components are `NumberedWindowInternalCoverLambdaLexicalSourceProof` (positive inversion), `NumberedWindowInternalCoverLambdaProvenanceProof` (raw parse and validity), `NumberedWindowInternalCoverLambdaLexicalDischargeProof` (original lexical discharge), and the original annotation, admission and cell parsers. The independent arrow membership condition is present in the original admission row.
+- `LambdaFormationBaseFit` uses the same earlier body query and same arrow computation as `NumberedWindowInternalCoverLambdaLexicalWindowTargets`, with recursion restricted to the physical child at the pushed context. For the other headers the original base runs unchanged. Both the original domain and rebuilt-arrow membership are checked on the lambda tape.
+- `OpenLambdaFormationAtBase` reproduces the original lambda row directly from a typed physical body and explicit membership derivations. The input body lies in the preceding typed window. No claim of full selected-window replay or recursive substitution is made from this field alone.

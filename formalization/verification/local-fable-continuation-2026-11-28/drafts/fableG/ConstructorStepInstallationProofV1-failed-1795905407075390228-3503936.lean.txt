@@ -1,0 +1,37 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorStepInstallationTargetsV1
+
+/-! Proofs of the installation equations (Fable G, 28 November 2026). Every statement is an
+identity of program terms: the checks of the five-root raw program and the comparison read the
+constructor programs only through `rank`, `base`, `extras`, `label`, `omega`. -/
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorStepInstallationProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open Paper16AccessibilityMilestoneConstructorStepInstallationTargetsV1
+
+theorem exact_FiveRootRawIgnoresBelow : FiveRootRawIgnoresBelow := by
+  intro S K W A C W₀ Q b oldRaw
+  rfl
+
+theorem exact_SelectedStackEquations : SelectedStackEquations := by
+  intro S K W A slotGuard seed
+  exact ⟨rfl, rfl⟩
+
+theorem exact_AdmittedStackEquations : AdmittedStackEquations := by
+  intro S K W A slotGuard seed
+  exact ⟨rfl, rfl⟩
+
+theorem exact_SelectedConstructorsInstallation : SelectedConstructorsInstallation := by
+  intro S K W A P C slotGuard extrasFuel oldRaw headEq argumentEq rawEq
+  exact ⟨headEq, argumentEq, rfl, rfl, rfl, rawEq⟩
+
+#print axioms exact_FiveRootRawIgnoresBelow
+#print axioms exact_SelectedStackEquations
+#print axioms exact_AdmittedStackEquations
+#print axioms exact_SelectedConstructorsInstallation
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorStepInstallationProofV1

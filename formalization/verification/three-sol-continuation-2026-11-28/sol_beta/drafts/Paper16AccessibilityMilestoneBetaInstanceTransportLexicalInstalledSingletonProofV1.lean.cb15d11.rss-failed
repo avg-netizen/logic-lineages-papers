@@ -1,0 +1,49 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonContextProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalMatchedDropProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixChildProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledSingletonProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open ID1Completion.InternalTagArithmeticSyntaxProof (z)
+open NumberedWindowInternalSparsePathEnvelopeTargets (rawCons)
+open NumberedWindowInternalLiteralSingletonBoundMachineProof (boundInstance)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonTailTargetsV1
+  (singletonContext singletonTail)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalMatchedDropProofV1 (exact_MatchedDropContextPush)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonContextProofV1
+  (exact_OpenLexicalSingletonContextIntro)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1
+  (exact_OpenLexicalSingletonPolicy exact_LexicalInstanceHeaders)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixProofV1 (exact_OpenLexicalTypedMatrix)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixChildProofV1 (exact_OpenLexicalMatrixPoint)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1 (exact_OpenInstalledMatrixPositive)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyTargetsV1
+
+theorem exact_OpenLexicalInstalledSingletonTyped : OpenLexicalInstalledSingletonTyped := by
+  intro s F Decl DA R TV HV B α Γ ctx dom arg raw ty parsed image P
+    parser typedArg typedRaw observed
+  let V := lexicalInstanceSyntax F Decl TV HV
+  let H := lexicalInstanceShift F Decl TV HV
+  let C := singletonContext P
+  let G := boundInstance H
+  have relation := exact_OpenLexicalSingletonContextIntro P B α Γ arg dom ctx typedArg
+  have physical := exact_OpenInstalledMatrixPositive V (matrixShiftHit V)
+    (exact_LexicalInstanceHeaders F Decl TV HV) B α Γ arg raw image observed
+  have proof := exact_OpenLexicalTypedMatrix s F Decl DA R TV HV C G (exact_MatchedDropContextPush (singletonTail P))
+    (exact_OpenLexicalSingletonPolicy s F Decl DA R TV HV) B α Γ raw
+  exact exact_OpenLexicalMatrixPoint s F Decl DA R TV HV C G true B α Γ raw arg z
+    (rawCons dom ctx) ctx ty parsed image proof relation parser typedRaw physical
+
+#print axioms exact_OpenLexicalInstalledSingletonTyped
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledSingletonProofV1

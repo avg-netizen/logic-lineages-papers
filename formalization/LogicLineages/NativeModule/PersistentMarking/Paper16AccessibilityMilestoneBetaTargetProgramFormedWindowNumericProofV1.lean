@@ -1,0 +1,44 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramFormedWindowTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneRawDepthChildFiniteTypeNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackLexicalLeafNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneVariableFrontWindowNumericProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneLambdaClipWindowNumericProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowNumericProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLambdaFormationNumericProofV1
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramFormedWindowNumericProofV1
+
+open Paper16AccessibilityMilestoneBetaTargetProgramLambdaFormationTargetsV2 (lambdaFormationBase)
+open Paper16AccessibilityMilestoneBetaTargetProgramLambdaFormationNumericProofV1 (exact_LambdaFormationBaseFit)
+open Paper16AccessibilityMilestoneTypeFrontWindowTargetsV2 (typeFront atomTypeFront)
+open Paper16AccessibilityMilestoneTypeFrontWindowNumericProofV2 (exact_TypeFrontCalibrated)
+open Paper16AccessibilityMilestoneLambdaClipWindowTargetsV2 (lambdaClipWindow)
+open Paper16AccessibilityMilestoneLambdaClipWindowNumericProofV2 (exact_LambdaClipWindowCalibrated)
+open Paper16AccessibilityMilestoneVariableFrontWindowTargetsV2 (variableFrontWindow)
+open Paper16AccessibilityMilestoneVariableFrontWindowNumericProofV2 (exact_VariableFrontWindowCalibrated)
+open Paper16AccessibilityMilestoneStructuralStackLexicalLeafTargetsV1 (boundFrontWindow)
+open Paper16AccessibilityMilestoneStructuralStackLexicalLeafNumericProofV1 (exact_BoundFrontWindowCalibrated)
+open Paper16AccessibilityMilestoneRawDepthChildFiniteTypeNumericProofV1 (exact_FiniteResultBaseCalibration)
+open Paper16AccessibilityMilestoneBetaTargetProgramFormedWindowTargetsV1
+
+theorem exact_FormedResultBaseFit : FormedResultBaseFit := by
+  intro s seed T grammar finite baseFit typed
+  let L := lambdaFormationBase s seed T
+  let atom := atomTypeFront L
+  let clipped := lambdaClipWindow atom
+  let bound := boundFrontWindow T clipped
+  have lexical := exact_LambdaFormationBaseFit s seed T grammar baseFit typed
+  have bottom := (exact_TypeFrontCalibrated s L lexical).2
+  have atoms := (exact_TypeFrontCalibrated s (typeFront 3 1 L) bottom).1
+  have clip := exact_LambdaClipWindowCalibrated s atom atoms
+  have bounded := exact_BoundFrontWindowCalibrated s T clipped typed clip
+  have freeFit := exact_VariableFrontWindowCalibrated s T bound typed bounded
+  exact exact_FiniteResultBaseCalibration s (variableFrontWindow T bound) finite freeFit
+
+#print axioms exact_FormedResultBaseFit
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramFormedWindowNumericProofV1

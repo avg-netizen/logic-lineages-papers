@@ -1,0 +1,48 @@
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportVeblenTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportVeblenTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportVeblenProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportVeblenProofV1.lean:70:84: error: unsolved goals
+x y g : O
+member : g ∈ normalSupport (veblen x y)
+critical : veblen x y ∉ Set.range Γ_
+same : ¬y = veblen x y
+smaller : y < veblen x y
+zeroIndex : ¬x = 0
+fixed : ω ^ veblen x y = veblen x y
+nonzero : veblen x y ≠ 0
+first : (veblen x y).invVeblen₁ = x
+second : (veblen x y).invVeblen₂ = y
+firstLt : (veblen x y).invVeblen₁ < veblen x y
+secondLt : (veblen x y).invVeblen₂ < veblen x y
+⊢ ((if h : x < veblen x y then normalSupport x else ∅) ∪ if h : y < veblen x y then normalSupport y else ∅) =
+    normalSupport x ∪ normalSupport y
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportVeblenProofV1.lean:73:6: warning: This simp argument is unused:
+  dif_pos firstLt
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg nonzero, if_neg critical, if_pos fixed, dif_pos f̵i̵r̵s̵t̵L̵t̵,̵ ̵d̵i̵f̵_̵p̵o̵s̵ ̵secondLt, first, second]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportVeblenProofV1.lean:73:23: warning: This simp argument is unused:
+  dif_pos secondLt
+
+Hint: Omit it from the simp argument list.
+  simp only [if_neg nonzero, if_neg critical, if_pos fixed, dif_pos firstLt, d̵i̵f̵_̵p̵o̵s̵ ̵s̵e̵c̵o̵n̵d̵L̵t̵,̵ ̵first, second]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportVeblenProofV1.exact_NormalSupportOmegaPower' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportVeblenProofV1.exact_NormalSupportVeblen' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportVeblenProofV1: 1
+BUILD_RECEIPT build-reports/1795872240317442508-16.json

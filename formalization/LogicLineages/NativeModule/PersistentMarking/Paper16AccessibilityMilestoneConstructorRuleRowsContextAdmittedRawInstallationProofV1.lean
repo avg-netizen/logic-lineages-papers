@@ -1,0 +1,53 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawWindowProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedRawLoopWrappersProofV1
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralAtomicTickNumericProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralAuxiliaryAtomicTypedRawProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralLambdaContextOwnRunProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralBoundedFallbackDefinitions
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationProofV1
+
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowInternalSparseTypedRawTargets (ActualPackedWindow)
+open NumberedWindowInternalSparsePathAdvanceTargets (ActualRawCalibration)
+open NumberedWindowInternalLiteralRootDispatchNumericProof (root)
+open NumberedWindowInternalLiteralAuxRootLeaf (leafAtAuxiliary)
+open NumberedWindowInternalLiteralBoundedFallback (fallback)
+open NumberedWindowInternalLiteralAtomicTickNumericProof
+  (atomicRoot atomicFallback exact_LiteralAtomicRootCalibration)
+open NumberedWindowInternalLiteralAtomicRawGuardProof (exact_LiteralAtomicGuardedRaw)
+open NumberedWindowInternalLiteralAuxFallback (auxiliaryFallback)
+open NumberedWindowInternalLiteralAuxiliaryAtomicTypedRawProof (auxiliaryAtomicTypedRaw)
+open NumberedWindowInternalLiteralDualTypedRawProof (exact_LiteralDualRawCalibration)
+open NumberedWindowInternalLiteralCoveredMemo (coveredMemoWindow)
+open NumberedWindowInternalLiteralStrictSealedWindowProof (strictSealedWindow)
+open NumberedWindowInternalLiteralLambdaFrameProof (lambdaFallback)
+open Paper16AccessibilityMilestoneSourceFrontTargetsV2 (headOther)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedFramesTargetsV1 (typedConstructorFrames)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedRawLoopWrappersProofV1 (exact_TypedPhysicalFallback)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawWindowProofV1 (exact_AdmittedRaw5Calibration)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationTargetsV1
+
+theorem exact_AdmittedStrictDualRawCalibration : AdmittedStrictDualRawCalibration := by
+  intro S K closed C leaf Ann rawBase base rawT V T s annFit rootFit syntaxFit coveredFit strictFit
+  let p := root (leafAtAuxiliary leaf)
+  let other := lambdaFallback (headOther (typedConstructorFrames Ann))
+  let f := fallback other
+  have atomic := exact_LiteralAtomicRootCalibration S.entries s p rootFit
+  have typed := exact_TypedPhysicalFallback Ann
+  have side (W : Program 3) (windowFit : ActualPackedWindow s W) :
+      ActualRawCalibration S.entries s (auxiliaryAtomicTypedRaw p f W V) :=
+    exact_AdmittedRaw5Calibration S K closed Ann annFit (atomicRoot p)
+      (auxiliaryFallback (atomicFallback f)) W V atomic typed syntaxFit windowFit
+  have selected := exact_LiteralDualRawCalibration S.entries s p f
+    (coveredMemoWindow C s rawBase rawT V) (strictSealedWindow C s base T) V
+    (side _ coveredFit) (side _ strictFit)
+  exact exact_LiteralAtomicGuardedRaw S.entries s _ selected
+
+#print axioms exact_AdmittedStrictDualRawCalibration
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationProofV1

@@ -1,0 +1,11 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16ID1FiniteSequentTargetsV1
+
+@[expose] public section
+namespace LogicLineages.PersistentMarking.Paper16ID1FiniteAtomAdapterTargetsV1
+
+def AtomEmbeddingFromUniform : Prop :=
+  Paper16ID1FiniteSequentTargetsV1.UniformFiniteEmbedding → Paper16ID1SemanticCollapseTargetsV1.FiniteAtomEmbedding
+
+end LogicLineages.PersistentMarking.Paper16ID1FiniteAtomAdapterTargetsV1

@@ -1,0 +1,29 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleClosedFrontTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFrontParametricProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsMarkNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontNumericProofV1
+
+/-! Actual checked FAbs and label fronts on one installed tuple; every supplied
+front premise of the parametric installer is discharged here. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleClosedFrontProofV1
+
+open Paper16AccessibilityMilestoneCommonTupleClosedFrontTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleFrontParametricProofV1 (exact_FrontParametricTuple)
+open Paper16AccessibilityMilestoneConstructorRuleRowsMarkTargetsV1 (labelFrontLeaf)
+open Paper16AccessibilityMilestoneConstructorRuleRowsMarkNumericProofV1 (exact_LabelFrontLeafFit)
+open Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontTargetsV1 (fAbsClosedFrontLeaf)
+open Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontNumericProofV1 (exact_FAbsClosedFrontFit)
+
+theorem exact_ClosedFrontTuple : ClosedFrontTuple := by
+  apply exact_FrontParametricTuple (fun V leaves => fAbsClosedFrontLeaf V (labelFrontLeaf leaves))
+  intro V syntaxFit entries heads leaves leafFit
+  exact exact_FAbsClosedFrontFit V syntaxFit entries heads (labelFrontLeaf leaves)
+    (exact_LabelFrontLeafFit entries heads leaves leafFit)
+
+#print axioms exact_ClosedFrontTuple
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleClosedFrontProofV1

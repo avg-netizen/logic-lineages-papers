@@ -1,6 +1,6 @@
 # A Decidable Path Ordering for Gödel's T with Bachmann–Howard Descending Height
 
-**29-page explanatory manuscript, 17 November 2026.**
+**29-page explanatory manuscript, 17 November 2026; realization wording corrected 28 November.**
 [Read the paper](paper.pdf) · [LaTeX source](paper.tex) · [Sources and proof scope](SOURCES.md)
 
 The paper defines one persistent-mark weak/strict pair on literal typed terms,
@@ -29,9 +29,11 @@ required sources are contained in this directory. The PDF uses embedded
 Latin Modern and AMS fonts. `SHA256SUMS` identifies this edition; PDF metadata
 can change its byte hash on a later rebuild.
 
-The build has no unresolved references or layout warnings. All 29 pages were
-visually inspected; the final citation correction and the reflowed appendix
-were inspected again. [VERIFICATION.json](VERIFICATION.json) pins the PDF and
-build observations. These are AI-assisted hand proofs, not a completed Lean
-formalization or an independent human review. Existing formal target counts
-are unchanged.
+The 28 November PDF was rebuilt with Tectonic/XeTeX and BibTeX. Its corrected
+realization lemma now states the backward implication used by its proof and
+checked Lean theorem. References resolve and the changed page was visually
+inspected. Two overfull boxes also occur in a Tectonic rebuild of the earlier
+source; they are recorded in [VERIFICATION.json](VERIFICATION.json), alongside
+the preserved earlier edition's build and review observations. These are
+AI-assisted hand proofs; the formalization register separately records which
+numbered statements have passed Lean.

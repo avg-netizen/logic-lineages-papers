@@ -1,0 +1,46 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionTargetsV3
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAnnotationCallbacksProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAnnotationNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmissionNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalRawRequirementFitProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalFallbackProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalIntrinsicNumericProofV1
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionProofV3
+
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (annType annArgs)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationCallbacksProofV1 (exact_OriginalAnnotationCallbacks)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationNumericProofV1 (exact_OriginalAnnotationMemo)
+open Paper16AccessibilityMilestoneStructuralStackAdmissionTargetsV3 (structuralSyntax structuralAdmission)
+open Paper16AccessibilityMilestoneStructuralStackAdmissionNumericProofV1
+  (exact_StructuralSyntaxFit exact_StructuralAdmissionFit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalRawRequirementsTargetsV1
+  (selectedTermRequirements selectedArgsRequirements)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalRawRequirementFitProofV1 (exact_RecursiveLexicalRequirementFit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalFallbackProofV1 (exact_LexicalOffLayoutFallback)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalIntrinsicNumericProofV1 (exact_LexicalIntrinsicBaseFit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionTargetsV3
+
+theorem exact_SelectedLexicalIntrinsicSeed : SelectedLexicalIntrinsicSeed := by
+  intro s TV HV fitTV fitHV
+  obtain ⟨F,D,DA,fitF,fitD,fitDA⟩ := exact_OriginalAnnotationCallbacks
+  obtain ⟨R,fitR⟩ := exact_LexicalOffLayoutFallback
+  let Ann := annType F D
+  let As := annArgs F D
+  let V₀ := structuralSyntax Ann TV HV
+  let Adm := structuralAdmission s Ann TV HV
+  let Req := selectedTermRequirements R Ann As DA
+  obtain ⟨ann,argAnn⟩ := exact_OriginalAnnotationMemo F D fitF fitD
+  obtain ⟨rq,aq⟩ := exact_RecursiveLexicalRequirementFit R Ann As DA fitR ann argAnn fitDA
+  have syntaxFit := (exact_StructuralSyntaxFit Ann TV HV ann fitTV fitHV).1
+  have admissionFit := (exact_StructuralAdmissionFit s Ann TV HV ann fitTV fitHV).1
+  have seedFit := exact_LexicalIntrinsicBaseFit s V₀ Ann Adm Req syntaxFit ann admissionFit rq
+  exact ⟨F,D,DA,R,fitF,fitD,ann,argAnn,fitDA,syntaxFit,admissionFit,rq,aq,seedFit⟩
+
+#print axioms exact_SelectedLexicalIntrinsicSeed
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionProofV3

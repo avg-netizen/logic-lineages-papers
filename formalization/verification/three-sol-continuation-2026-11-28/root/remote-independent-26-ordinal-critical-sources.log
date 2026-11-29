@@ -1,0 +1,36 @@
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullProofV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalSourcesProofV1.lean:26:29: warning: `Ordinal.le_add_right` has been deprecated: Use `le_self_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} [inst : Add α] [inst_1 : LE α] [CanonicallyOrderedAdd α] {a b : α}, a ≤ a + b
+instead of
+  ∀ (a b : Ordinal.{u_1}), a ≤ a + b
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_add_right` to `le_self_add x`).
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalSourcesProofV1.lean:28:29: warning: `Ordinal.le_add_left` has been deprecated: Use `le_add_self` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} [inst : Add α] [inst_1 : LE α] [CanonicallyOrderedAdd α] {a b : α}, a ≤ b + a
+instead of
+  ∀ (a b : Ordinal.{u_1}), a ≤ b + a
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.le_add_left` to `le_add_self x`).
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalSourcesProofV1.lean:31:19: error(lean.unknownIdentifier): Unknown identifier `IsPrincipal`
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1.exact_StrongCriticalAdditionFactors' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1.exact_StrongCriticalVeblenFactors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1.exact_HullStrongCriticalSources' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalSourcesProofV1: 1
+BUILD_RECEIPT build-reports/1795871126442253528-2628872.json
+REMOTE_GATE host=other@192.168.0.157 rc=1

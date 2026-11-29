@@ -1,0 +1,56 @@
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalRealizationTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalNativeIterationTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalRealizationClosureProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalNativeOrbitProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalArithmeticOrbitTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalOmegaOrbitTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalArithmeticOrbitProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalOmegaOrbitProof
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:56:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑(orbit FiniteType.base f start ⟨↑n, ⋯⟩)
+in the target expression
+  ↑(orbit FiniteType.base f start (earlierStage omegaValue b)) ≤ ⨆ i, value i
+
+case a
+F : Ordinal.{0} → Ordinal.{0}
+f : CountableOrdinal → CountableOrdinal
+hf : ∀ (x : CountableOrdinal), ↑(f x) = F ↑x
+start : CountableOrdinal
+equations : OrbitEquations FiniteType.base f start (orbit FiniteType.base f start)
+finite : ∀ (n : ℕ) (count : Countable { b // b < ↑n }), ↑(orbit FiniteType.base f start ⟨↑n, count⟩) = F^[n] ↑start
+this : Countable (EarlierStages omegaValue) := omegaValue.property
+value : EarlierStages omegaValue → Ordinal.{0} := fun b => ↑(orbit FiniteType.base f start (earlierStage omegaValue b))
+entirePrefix : ↑(orbit FiniteType.base f start omegaValue) = ⨆ b, value b
+n : ℕ
+b : EarlierStages omegaValue := ⟨↑n, ⋯⟩
+prior : ↑(orbit FiniteType.base f start ⟨↑n, ⋯⟩) = F^[n] ↑start
+bound : ↑(orbit FiniteType.base f start (earlierStage omegaValue b)) ≤ ⨆ i, value i
+⊢ F^[n] ↑start ≤ ⨆ b, value b
+
+Note: The target expression is not type-correct under the `instances` transparency level, which may have triggered the failure. This is usually caused by unfolding of semireducible definitions in prior tactic steps. Use `set_option linter.tacticCheckInstances true` to investigate the source of the issue.
+Full error:
+  Application type mismatch: The argument
+    f
+  has type
+    CountableOrdinal → CountableOrdinal
+  but is expected to have type
+    Value FiniteType.base → Value FiniteType.base
+  in the application
+    orbit FiniteType.base f
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_OmegaOrbitNfp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_NativeFixNfp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_NativeNormalFixLeast' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpProofV1: 1
+BUILD_RECEIPT build-reports/1795875839807697941-2730536.json
+REMOTE_GATE host=other@192.168.0.157 rc=1

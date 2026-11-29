@@ -1,0 +1,39 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixChildTargetsV1
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalStructuralLambdaTargetsV1
+
+@[expose] public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalMatrixLambdaTargetsV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus
+open ID1Completion.InternalGraphComposition (OTerm)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowScalarAlgorithm (Settings)
+open NumberedWindowInternalLiteralRootDispatchOpenProof (D)
+open NumberedWindowInternalSparsePathEnvelopeTargets (suc rawCons)
+open NumberedWindowInternalSparseFieldParserTargets (parserGraph)
+open NumberedWindowInternalCoverLambdaLayerTargets (lambdaTerm)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedConstructorsTargetsV1 (typedTermPrograms)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedJoinTargetsV1 (lexicalReport)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixTargetsV1
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalStructuralLambdaTargetsV1 (LexicalBinderGuards)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixCancellationChildTargetsV1 (matrixColumnReport)
+
+def OpenLexicalMatrixLambdaImage : Prop :=
+  ∀ (s : Settings) (F Decl DA R TV HV : Program 1) (C : Program 4) (G : Program 3),
+    OpenLexicalMatrixContextPush C →
+    ∀ (B : Positive (Fin 1)) (α : Type) (Γ : List (Formula α))
+      (input depth src dst dom body cod parsed out : OTerm α),
+      let P := typedTermPrograms s F Decl DA R TV HV
+      D B Γ (lexicalMatrixBelow s F Decl DA R TV HV C G (lambdaTerm dom body)) →
+      D B Γ (matrixContextAt C input depth src dst) →
+      D B Γ (parserGraph (suc parsed) dst) →
+      LexicalBinderGuards s TV B Γ dom cod →
+      D B Γ (lexicalReport P (rawCons dom src) body cod) →
+      D B Γ (matrixColumnReport true G input depth (lambdaTerm dom body) out) →
+      D B Γ (lexicalReport P dst out (rawCons dom cod))
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalMatrixLambdaTargetsV1

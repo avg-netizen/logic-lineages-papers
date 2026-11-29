@@ -1,0 +1,47 @@
+{
+ "key": "TYPE-FRONT-WINDOW",
+ "receipt": "1795851009852953291-2323178",
+ "receipt_rows": 1399,
+ "rows_nonzero_returncode": [],
+ "compiled_on": "ThinkPad via verification/remote-thinkpad/tp.sh",
+ "gate_log": "gate-3.log",
+ "sorryAx_in_gate_log": false,
+ "note": "stored-type front on the window leaf (tags 1, 3): calibration, leaf law, pass-through laws; variable front has the law at tag 0",
+ "modules": [
+  {
+   "module": "LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowTargetsV2",
+   "source_sha256": "7adcfc7beb344dd27cfa65f2409d8cb94502f0cf95e3c7b9d2ee3868e44d0f4b",
+   "receipt_source_sha256": "7adcfc7beb344dd27cfa65f2409d8cb94502f0cf95e3c7b9d2ee3868e44d0f4b",
+   "hash_matches_receipt": true,
+   "returncode": 0,
+   "status": "compiled",
+   "print_axioms": []
+  },
+  {
+   "module": "LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowNumericProofV2",
+   "source_sha256": "55e93e068b6f309e8f8bd7a74519861dca2bdde76a582474204548680e7c24c4",
+   "receipt_source_sha256": "55e93e068b6f309e8f8bd7a74519861dca2bdde76a582474204548680e7c24c4",
+   "hash_matches_receipt": true,
+   "returncode": 0,
+   "status": "compiled",
+   "print_axioms": [
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowNumericProofV2.exact_TypeFrontCalibrated' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  },
+  {
+   "module": "LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2",
+   "source_sha256": "a0e84816b091cc416f726b9739d9e2879b7824d6e402ad0057a1447f1fd5aa28",
+   "receipt_source_sha256": "a0e84816b091cc416f726b9739d9e2879b7824d6e402ad0057a1447f1fd5aa28",
+   "hash_matches_receipt": true,
+   "returncode": 0,
+   "status": "compiled",
+   "print_axioms": [
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2.exact_OpenTypeFront' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2.exact_TypeFrontKeepsStoredType' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2.exact_LambdaClipKeepsStoredType' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2.exact_VariableFrontKeepsStoredType' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneTypeFrontWindowOpenProofV2.exact_VariableFrontStoredType' depends on axioms: [propext, Classical.choice, Quot.sound]"
+   ]
+  }
+ ]
+}

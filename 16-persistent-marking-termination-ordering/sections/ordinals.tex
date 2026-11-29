@@ -432,7 +432,8 @@ and every closed $u\models_A x$, the ordinary application $tu$
 realizes $f(x)$.
 
 \begin{lemma}[Realization closure]\label{lem:realization}
-Realization is preserved when a term is replaced by a strict predecessor.
+Realization passes from a strict predecessor to the term it precedes:
+if $t\cs u$ and $u$ realizes a value, then $t$ realizes it.
 It is downward closed in its semantic value, with pointwise order at
 arrows. If one fixed term realizes every member of a nonempty countable
 family, it realizes their pointwise supremum. The typed lambda

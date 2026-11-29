@@ -1,0 +1,166 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedCasesProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackTypedFramePushProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackValidatedPushProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCarrierWindowSupportV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSubstitutionInductionSyntaxV2
+import LogicLineages.PersistentMarking.NumberedWindowInternalSparsePairGraphProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalSparseFieldParserOpenSyntaxProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalPositiveUnfoldingSupportProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.GuardedSourceSyntaxProof
+
+/-! The admitted environment preserves the full pushed-bound row.
+Frozen target SHA-256 `edabdad92b8d25c037656b263c8644341dc204c89132ee90a2e553bb2f8e43f7`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalGraphComposition (OTerm)
+open ID1Completion.InternalGraphCompositionFunctionalityProof (renameInto)
+open ID1Completion.InternalControlGraphSupportProof (headTransport programRename valueUnique)
+open ID1Completion.InternalPositiveUnfoldingSupportProof (formulaRelabelComposition)
+open ID1Completion.InternalTagArithmeticSyntaxProof (eqn suc z sucRelabel zRelabel)
+open ID1Completion.InternalTagArithmeticSupportProof (refl symm)
+open ID1Completion.GuardedSourceSyntaxProof (numeralRename)
+open ID1Completion.SourcePresentation (sourceBody)
+open SourceComputabilityFormulaSupportProof (numeral)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowInternalNeutralFactsTargets (D atom)
+open NumberedWindowInternalProbeTargets (typeCode)
+open NumberedWindowOriginalComputabilityFormulaTargets (formulaType)
+open NumberedWindowInternalSparsePair (fieldCons)
+open NumberedWindowInternalSparsePairGraphProof (consGraph)
+open NumberedWindowInternalSparseFieldParserOpenSyntaxProof (quadInputsRename)
+open NumberedWindowInternalSparsePathEnvelopeTargets (rawCons)
+open Paper16AccessibilityMilestoneCarrierWindowSupportV2 (inputsTransport)
+open Paper16AccessibilityMilestoneSubstitutionInductionSyntaxV2
+  (instantiatedRename typedRename carrierRename atomRename')
+open Paper16AccessibilityMilestoneSubstitutionInductionTargetsV2
+  (pushed instantiated carrierOn typedOn)
+open Paper16AccessibilityMilestoneStructuralStackBoundSeedTargetsV1 (G)
+open Paper16AccessibilityMilestoneStructuralStackCursorTargetsV1 (cursorSeed)
+open Paper16AccessibilityMilestoneStructuralStackFrameTargetsV1 (frameTerm frameInstanceCore)
+open Paper16AccessibilityMilestoneStructuralStackTargetsV2 (stackInstance)
+open Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1 (validatedPush validatedStack)
+open Paper16AccessibilityMilestoneStructuralStackValidatedPushProofV1 (exact_ValidatedPushCanonical)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack admittedFrameCore)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedProofV1 (exact_AdmittedFrameInstance)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedCasesProofV1
+  (exact_AdmittedInstanceAtZero exact_AdmittedInstanceErase)
+open Paper16AccessibilityMilestoneStructuralStackTypedFrameTargetsV2 (checkedFrame)
+open Paper16AccessibilityMilestoneStructuralStackTypedFramePushProofV1 (exact_CheckedFramePop)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+
+attribute [local irreducible] programGraph
+variable {B : Positive (Fin 1)} {α : Type} {Γ : List (Formula α)}
+
+private abbrev F (p : Formula α) := Nonempty (Derivation B Γ p)
+
+private theorem copiedCons (x y x' y' : OTerm α)
+    (hx : F (B := B) (Γ := Γ) (eqn x x')) (hy : F (B := B) (Γ := Γ) (eqn y y')) :
+    F (B := B) (Γ := Γ) (eqn (rawCons x y) (rawCons x' y')) := by
+  have call := inputsTransport fieldCons (rawCons x y) ![x,y] ![x',y']
+    (fun i => Fin.cases hx (Fin.cases hy (fun j => Fin.elim0 j)) i) (consGraph x y)
+  exact valueUnique fieldCons (rawCons x y) (rawCons x' y') ![x',y'] call (consGraph x' y')
+
+private theorem frameDestinationEq (src dst dst' bare : OTerm α)
+    (eq : F (B := B) (Γ := Γ) (eqn dst dst')) :
+    F (B := B) (Γ := Γ) (eqn (frameTerm src dst bare) (frameTerm src dst' bare)) := by
+  have inside := copiedCons dst (rawCons bare z) dst' (rawCons bare z) eq ⟨refl _⟩
+  exact copiedCons src _ src _ ⟨refl _⟩ inside
+
+private theorem retape (P : Program 3) (old new q r : OTerm α)
+    (same : F (B := B) (Γ := Γ) (eqn old new)) (held : G B Γ P (suc z) ![old,q,r]) :
+    G B Γ P (suc z) ![new,q,r] :=
+  headTransport P (suc z) old new ![q,r] same held
+
+theorem exact_AdmittedPushBoundTransfer : AdmittedPushBoundTransfer := by
+  intro S K W A c seed head argument inherited σ ρ σK ρK α Γ u e s b w goal
+    pushedHere carry origin typed inst newest older
+  let B := sourceBody A.presentation c
+  let entry := (numeral (typeCode (formulaType σ)) : OTerm α)
+  let old := validatedStack A.scalar A.contextGuard A.least seed head argument
+  let new := admittedStack A.scalar A.contextGuard A.least seed head argument
+  let ip := stackInstance A.scalar (frameInstanceCore A.least (cursorSeed seed))
+  let jp := stackInstance A.scalar (admittedFrameCore A.scalar A.least seed)
+  have erased : D A.presentation c Γ (instantiated old s b w) :=
+    exact_AdmittedInstanceErase A.scalar A.least seed B α Γ s b w inst
+  apply inherited σ ρ σK ρK α Γ u e s b w goal pushedHere carry origin typed erased newest
+  intro β j Δ b' keep predCarrier predBound predTyped oldRun
+  let localGoal := goal.relabel j
+  have actualPush : G B Γ (validatedPush A.scalar A.contextGuard) (suc z) ![entry,u,e,s] := pushedHere
+  have admitted : D A.presentation c Δ (instantiated new (s.relabel j) (b.relabel j) (w.relabel j)) := by
+    simpa only [instantiatedRename] using renameInto inst j Δ keep
+  have framed := renameInto actualPush j Δ keep
+  simp only [programRename,quadInputsRename,numeralRename,entry,sucRelabel,zRelabel] at framed
+  refine exact_ValidatedPushCanonical A.scalar A.contextGuard B β Δ (entry.relabel j)
+    (u.relabel j) (e.relabel j) (s.relabel j) localGoal framed ?_ ?_
+  · intro γ k omega _ _ _ stay _ _ _ _ isZero _
+    let m := k ∘ j
+    have both (f : Formula α) (hf : f ∈ Γ) : f.relabel m ∈ omega := by
+      rw [← formulaRelabelComposition j k f]
+      exact stay _ (keep f hf)
+    have hOld := renameInto oldRun k omega stay
+    rw [instantiatedRename] at hOld
+    let ve := (e.relabel j).relabel k
+    let vw := (w.relabel j).relabel k
+    let next := b'.relabel k
+    have found : G B omega jp (suc z) ![ve,next,vw] :=
+      (exact_AdmittedInstanceAtZero A.scalar A.least seed B γ omega ve next vw isZero).mpr hOld
+    have transported : D A.presentation c omega (instantiated new ve next vw) := found
+    have last : D A.presentation c omega (instantiated new (e.relabel m) next (w.relabel m)) := by
+      simpa only [m,ve,vw,Term.relabel_relabel] using transported
+    simp only [localGoal,formulaRelabelComposition]
+    exact older γ m omega next both
+      (by simpa only [next,carrierRename] using renameInto predCarrier k omega stay)
+      (by simpa only [next,atomRename'] using renameInto predBound k omega stay)
+      (by simpa only [next,typedRename] using renameInto predTyped k omega stay) last
+  · intro γ k omega src dst priorDst bare _ _ stay _ _ _ _ agrees eqPrev eqFrame
+    let m := k ∘ j
+    let ty := (entry.relabel j).relabel k
+    let arg := (u.relabel j).relabel k
+    let prior := frameTerm src priorDst bare
+    let contents := rawCons (rawCons ty arg) bare
+    let present := frameTerm (rawCons ty src) dst contents
+    let v := (s.relabel j).relabel k
+    let x := (b.relabel j).relabel k
+    let r := (w.relabel j).relabel k
+    let next := b'.relabel k
+    have both (f : Formula α) (hf : f ∈ Γ) : f.relabel m ∈ omega := by
+      rw [← formulaRelabelComposition j k f]
+      exact stay _ (keep f hf)
+    have used := renameInto admitted k omega stay
+    rw [instantiatedRename] at used
+    have formed := retape jp v present x r eqFrame used
+    have checked := (exact_AdmittedFrameInstance A.scalar A.least seed B γ omega (rawCons ty src)
+      dst contents x r).mp formed
+    have reduced := exact_CheckedFramePop A.scalar B γ omega src dst bare ty arg checked.1
+    have transfer := frameDestinationEq (B := B) (Γ := omega) src dst priorDst bare (agrees.map symm)
+    have checkedOld : G B omega (checkedFrame A.scalar) (suc z) ![prior] :=
+      headTransport (checkedFrame A.scalar) (suc z) (frameTerm src dst bare) prior
+        Fin.elim0 transfer reduced
+    have hOld := renameInto oldRun k omega stay
+    rw [instantiatedRename] at hOld
+    let ve := (e.relabel j).relabel k
+    have oldAtFrame := retape ip ve prior next r eqPrev hOld
+    have admittedAtFrame := (exact_AdmittedFrameInstance A.scalar A.least seed B γ omega
+      src priorDst bare next r).mpr ⟨checkedOld,oldAtFrame⟩
+    have found := retape jp prior ve next r (eqPrev.map symm) admittedAtFrame
+    have transported : D A.presentation c omega (instantiated new ve next r) := found
+    have last : D A.presentation c omega (instantiated new (e.relabel m) next (w.relabel m)) := by
+      simpa only [m,ve,r,Term.relabel_relabel] using transported
+    simp only [localGoal,formulaRelabelComposition]
+    exact older γ m omega next both
+      (by simpa only [next,carrierRename] using renameInto predCarrier k omega stay)
+      (by simpa only [next,atomRename'] using renameInto predBound k omega stay)
+      (by simpa only [next,typedRename] using renameInto predTyped k omega stay) last
+
+#print axioms exact_AdmittedPushBoundTransfer
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1
+

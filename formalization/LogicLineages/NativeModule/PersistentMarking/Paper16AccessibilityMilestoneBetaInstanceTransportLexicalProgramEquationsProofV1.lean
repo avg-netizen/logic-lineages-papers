@@ -1,0 +1,22 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyTargetsV1
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInnerInstanceExistsTargetsV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalProgramEquationsProofV1
+
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowInternalLiteralSingletonLambdaMachineProof (singletonLambda)
+open NumberedWindowInternalLiteralSingletonDepthNumericProof (zeroDepthInstance)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyTargetsV1
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInnerInstanceExistsTargetsV1
+
+theorem exact_LexicalInstanceProgramEquation (F Decl TV HV : Program 1) :
+    lexicalInstanceProgram F Decl TV HV =
+      zeroDepthInstance (singletonLambda (lexicalInstanceSyntax F Decl TV HV)
+        (lexicalInstanceShift F Decl TV HV) (lexicalInnerInstance F Decl TV HV)) := rfl
+
+#print axioms exact_LexicalInstanceProgramEquation
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalProgramEquationsProofV1

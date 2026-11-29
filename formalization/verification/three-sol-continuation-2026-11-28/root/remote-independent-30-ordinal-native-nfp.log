@@ -1,0 +1,44 @@
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalRealizationTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalNativeIterationTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalRealizationClosureProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalNativeOrbitProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalArithmeticOrbitTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalOmegaOrbitTargets
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalArithmeticOrbitProof
+CACHE_HIT LogicLineages.PersistentMarking.OrdinalOmegaOrbitProof
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:35:7: error: unexpected token 'prefix'; expected '(', ':=', '|' or term
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:27:48: error: `simp` made no progress
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:35:7: error: Missing cases:
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:14:47: error: unsolved goals
+F : Ordinal.{0} → Ordinal.{0}
+f : CountableOrdinal → CountableOrdinal
+hf : ∀ (x : CountableOrdinal), ↑(f x) = F ↑x
+start : CountableOrdinal
+equations : OrbitEquations FiniteType.base f start (orbit FiniteType.base f start)
+finite : ∀ (n : ℕ) (count : Countable { b // b < ↑n }), ↑(orbit FiniteType.base f start ⟨↑n, count⟩) = F^[n] ↑start
+value : EarlierStages omegaValue → Ordinal.{0} := fun b => ↑(orbit FiniteType.base f start (earlierStage omegaValue b))
+⊢ ↑(orbit FiniteType.base f start omegaValue) = nfp F ↑start
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:35:17: error: unexpected identifier; expected prec
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:37:12: error: unexpected token ','; expected ':'
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNativeNfpProofV1.lean:59:2: error: 'change' tactic failed, pattern
+  ↑(orbit FiniteType.base f (s z) omegaValue) = ?m.17
+is not definitionally equal to target
+  ↑(fixValue s f z) = nfp F (↑z + 1)
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_OmegaOrbitNfp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_NativeFixNfp' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNativeNfpProofV1.exact_NativeNormalFixLeast' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNativeNfpProofV1: 1
+BUILD_RECEIPT build-reports/1795875642798975319-2724913.json
+REMOTE_GATE host=other@192.168.0.157 rc=1

@@ -1,0 +1,57 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedCasesProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushCoreProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushAbstractProofV1
+
+/-! The admitted environment preserves the full pushed-bound row.
+Frozen target SHA-256 `edabdad92b8d25c037656b263c8644341dc204c89132ee90a2e553bb2f8e43f7`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalGraphComposition (OTerm)
+open ID1Completion.InternalTagArithmeticSyntaxProof (eqn suc z sucRelabel zRelabel)
+open ID1Completion.SourcePresentation (sourceBody)
+open SourceComputabilityFormulaSupportProof (numeral)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowInternalNeutralFactsTargets (D atom)
+open NumberedWindowInternalProbeTargets (typeCode)
+open NumberedWindowOriginalComputabilityFormulaTargets (formulaType)
+open Paper16AccessibilityMilestoneSubstitutionInductionTargetsV2
+  (pushed instantiated carrierOn typedOn)
+open Paper16AccessibilityMilestoneStructuralStackBoundSeedTargetsV1 (G)
+open Paper16AccessibilityMilestoneStructuralStackCursorTargetsV1 (cursorSeed)
+open Paper16AccessibilityMilestoneStructuralStackFrameTargetsV1 (frameTerm frameInstanceCore)
+open Paper16AccessibilityMilestoneStructuralStackTargetsV2 (stackInstance)
+open Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1 (validatedPush validatedStack)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack admittedFrameCore)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedCasesProofV1
+  (exact_AdmittedInstanceAtZero exact_AdmittedInstanceErase)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushCoreProofV1 (exact_AdmittedOlderInstance)
+
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushAbstractProofV1 (exact_AdmittedPushFrameAdapter)
+
+attribute [local irreducible] programGraph cursorSeed frameInstanceCore stackInstance
+  admittedFrameCore validatedPush
+
+set_option maxHeartbeats 200000 in
+theorem exact_AdmittedPushBoundTransfer : AdmittedPushBoundTransfer := by
+  intro S K W A c seed head argument inherited
+  let old := validatedStack A.scalar A.contextGuard A.least seed head argument
+  let new := admittedStack A.scalar A.contextGuard A.least seed head argument
+  exact exact_AdmittedPushFrameAdapter S K W A c old new rfl rfl
+    (fun α Γ e q r => exact_AdmittedInstanceErase A.scalar A.least seed (sourceBody A.presentation c) α Γ e q r)
+    (fun σ α Γ u e s b pred r push live prior =>
+      exact_AdmittedOlderInstance A.scalar A.contextGuard A.least seed (sourceBody A.presentation c)
+        α Γ (numeral (typeCode (formulaType σ))) u e s b pred r push live prior)
+    inherited
+
+#print axioms exact_AdmittedPushBoundTransfer
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1

@@ -1,0 +1,93 @@
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:17:55: error: unsolved goals
+⊢ (if True then ∅
+    else
+      if 0 ∈ Set.range Γ_ then {0}
+      else
+        if ω ^ 0 = 0 then
+          (if h : invVeblen₁ 0 < 0 then normalSupport (invVeblen₁ 0) else ∅) ∪
+            if h : invVeblen₂ 0 < 0 then normalSupport (invVeblen₂ 0) else ∅
+        else (CNF ω 0).toFinset.biUnion fun p => if h : p.1 < 0 then normalSupport p.1 else ∅) =
+    ∅
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:21:13: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  simp only ̵[̵i̵f̵_̵p̵o̵s̵ ̵r̵f̵l̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:40:30: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_empty`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:40:4: error: unsolved goals
+case pos
+a : O
+ih : ∀ y < a, ∀ g ∈ normalSupport y, g ∈ Set.range Γ_ ∧ g ≤ y
+g : O
+zero : a = 0
+member : g ∈ ∅
+⊢ g ∈ Set.range Γ_ ∧ g ≤ a
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:54:38: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_empty`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:54:8: error: unsolved goals
+case neg
+a : O
+ih : ∀ y < a, ∀ g ∈ normalSupport y, g ∈ Set.range Γ_ ∧ g ≤ y
+g : O
+zero : ¬a = 0
+critical : a ∉ Set.range Γ_
+fixed : ω ^ a = a
+member :
+  g ∈
+    (if h : invVeblen₁ a < a then normalSupport (invVeblen₁ a) else ∅) ∪
+      if h : invVeblen₂ a < a then normalSupport (invVeblen₂ a) else ∅
+smaller : ¬invVeblen₁ a < a
+left : g ∈ ∅
+⊢ g ∈ Set.range Γ_ ∧ g ≤ a
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:59:38: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_empty`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:59:8: error: unsolved goals
+case neg
+a : O
+ih : ∀ y < a, ∀ g ∈ normalSupport y, g ∈ Set.range Γ_ ∧ g ≤ y
+g : O
+zero : ¬a = 0
+critical : a ∉ Set.range Γ_
+fixed : ω ^ a = a
+member :
+  g ∈
+    (if h : invVeblen₁ a < a then normalSupport (invVeblen₁ a) else ∅) ∪
+      if h : invVeblen₂ a < a then normalSupport (invVeblen₂ a) else ∅
+smaller : ¬invVeblen₂ a < a
+right : g ∈ ∅
+⊢ g ∈ Set.range Γ_ ∧ g ≤ a
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:66:36: error(lean.unknownIdentifier): Unknown constant `Finset.not_mem_empty`
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalNormalSupportProofV1.lean:66:6: error: unsolved goals
+case neg
+a : O
+ih : ∀ y < a, ∀ g ∈ normalSupport y, g ∈ Set.range Γ_ ∧ g ≤ y
+g : O
+zero : ¬a = 0
+critical : a ∉ Set.range Γ_
+fixed : ¬ω ^ a = a
+member✝ : g ∈ (CNF ω a).toFinset.biUnion fun p => if h : p.1 < a then normalSupport p.1 else ∅
+p : Ordinal.{0} × Ordinal.{0}
+left✝ : p ∈ (CNF ω a).toFinset
+smaller : ¬p.1 < a
+member : g ∈ ∅
+⊢ g ∈ Set.range Γ_ ∧ g ≤ a
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportProofV1.exact_NormalSupportZero' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportProofV1.exact_NormalSupportCriticalRoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportProofV1.exact_NormalSupportElements' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+'LogicLineages.PersistentMarking.Paper16OrdinalNormalSupportProofV1.exact_NormalSupportGeneration' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalNormalSupportProofV1: 1
+BUILD_RECEIPT build-reports/1795871601318128142-16.json

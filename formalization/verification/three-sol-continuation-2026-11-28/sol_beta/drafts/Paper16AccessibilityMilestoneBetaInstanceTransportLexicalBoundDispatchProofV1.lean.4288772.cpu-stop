@@ -1,0 +1,95 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalBoundDispatchTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalRawBoundExistsProofV1
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralSingletonAtomsOpenProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralSingletonBoundOpenRowsProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralSingletonBoundOpenLambdaProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalCoverNamedLeavesOpenDataProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalSparsePathEnvelopeOpenSyntaxProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalGraphCompositionFunctionalityProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalFiniteBlocksSubstitutionProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.GuardedSourceSyntaxProof
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalBoundDispatchProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalAcceptance (branch constantZero)
+open ID1Completion.InternalGraphCompositionFunctionalityProof (renameInto)
+open ID1Completion.InternalFiniteBlocksSubstitutionProof (renameIdentity)
+open ID1Completion.InternalTagArithmeticSyntaxProof (sucRelabel zRelabel)
+open ID1Completion.GuardedSourceSyntaxProof (numeralRename)
+open SourceComputabilityFormulaSupportProof (numeral)
+open NumberedWindowInternalSparsePathEnvelopeTargets (suc rawCons)
+open NumberedWindowInternalSparsePathEnvelopeOpenSyntaxProof (unaryRename rawConsRename packedBody packedBodyRename)
+open NumberedWindowInternalCoverSelectedValidityTargets (layout)
+open NumberedWindowInternalLiteralAtomicRawShapeProof (freeTerm bottomTerm)
+open NumberedWindowInternalLiteralSingletonAtomsNumericProof (singletonSyntax)
+open NumberedWindowInternalLiteralSingletonAtomsOpenProof
+  (exact_OpenSingletonRetainFree exact_OpenSingletonRetainBottom)
+open NumberedWindowInternalLiteralSingletonBoundMachineProof (singletonBoundDispatch)
+open NumberedWindowInternalLiteralSingletonBoundOpenRowsProof (exact_OpenBoundProgram)
+open NumberedWindowInternalLiteralSingletonBoundOpenLambdaProof (exact_OpenSingletonBoundOtherTag)
+open NumberedWindowInternalCoverNamedLeavesOpenDataProof (namedRename)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalRawBoundExistsProofV1 (exact_OpenLexicalRawBoundExists)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalBoundDispatchTargetsV1
+
+attribute [local irreducible] programGraph
+
+set_option maxHeartbeats 920000 in
+theorem exact_OpenLexicalBoundDispatch : OpenLexicalBoundDispatch := by
+  intro F Decl TV HV U B α Γ tag arity fields arg depth goal V H raw
+    listed length inserted selected fallback use
+  let fallbackCase := branch (singletonSyntax V) (constantZero 3) (singletonBoundDispatch H U)
+  have keepId : ∀ f ∈ Γ, f.relabel id ∈ Γ := by
+    intro f mem
+    simpa only [renameIdentity] using mem
+  by_cases free : tag = 0
+  · subst tag
+    have ar : arity = 2 := by simpa [layout] using listed
+    rw [ar] at length
+    rcases fields with _ | ⟨ty,_ | ⟨name,_ | ⟨extra,rest⟩⟩⟩ <;> simp at length
+    have emitted := exact_OpenSingletonRetainFree V fallbackCase arg depth ty name inserted selected
+    simpa only [renameIdentity] using use α id Γ (freeTerm ty name) keepId
+      (by simpa only [raw,Term.relabel_id] using emitted)
+  by_cases bound : tag = 1
+  · subst tag
+    have ar : arity = 2 := by simpa [layout] using listed
+    rw [ar] at length
+    rcases fields with _ | ⟨ty,_ | ⟨index,_ | ⟨extra,rest⟩⟩⟩ <;> simp at length
+    apply exact_OpenLexicalRawBoundExists F Decl TV HV B α Γ arg depth ty index goal inserted
+    intro β j Δ image keep actual
+    have validArg := renameInto inserted j Δ keep
+    have validRaw := renameInto selected j Δ keep
+    simp only [unaryRename,sucRelabel,zRelabel] at validArg
+    simp only [raw,unaryRename,sucRelabel,zRelabel,rawConsRename,packedBodyRename,numeralRename] at validRaw
+    have built := exact_OpenBoundProgram V H U (arg.relabel j) (depth.relabel j)
+      (ty.relabel j) (index.relabel j) (suc image) validArg validRaw actual
+    apply use β j Δ image keep
+    simpa only [raw,rawConsRename,packedBodyRename,numeralRename] using built
+  by_cases bottom : tag = 3
+  · subst tag
+    have ar : arity = 1 := by simpa [layout] using listed
+    rw [ar] at length
+    rcases fields with _ | ⟨ty,_ | ⟨extra,rest⟩⟩ <;> simp at length
+    have emitted := exact_OpenSingletonRetainBottom V fallbackCase arg depth ty inserted selected
+    simpa only [renameIdentity] using use α id Γ (bottomTerm ty) keepId
+      (by simpa only [raw,Term.relabel_id] using emitted)
+  apply fallback free bound bottom
+  intro β j Δ image keep actual
+  have validArg := renameInto inserted j Δ keep
+  have validRaw := renameInto selected j Δ keep
+  simp only [unaryRename,sucRelabel,zRelabel] at validArg
+  simp only [raw,unaryRename,sucRelabel,zRelabel,rawConsRename,packedBodyRename,numeralRename] at validRaw
+  simp only [raw,rawConsRename,packedBodyRename,numeralRename] at actual
+  apply use β j Δ image keep
+  simp only [raw,rawConsRename,packedBodyRename,numeralRename]
+  exact exact_OpenSingletonBoundOtherTag V H U tag (fields.map (·.relabel j))
+    (arg.relabel j) (depth.relabel j) (suc image) free bound bottom validArg validRaw actual
+
+#print axioms exact_OpenLexicalBoundDispatch
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalBoundDispatchProofV1

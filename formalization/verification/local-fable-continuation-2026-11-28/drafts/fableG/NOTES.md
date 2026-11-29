@@ -1,0 +1,2 @@
+ConstructorStepRawCasesProofV1-failed-1795905201965338369-3500922.lean.txt: OpenRows imported privately but used in a public signature (constructorStepIsField); three assembly theorems already elaborated.
+ConstructorStepInstallationProofV1-failed-1795905407075390228-3503936.lean.txt: whole-program rfl for FiveRootRawIgnoresBelow fails (selectBranches/selectCopyChecks recurse over abstract lists); base/extras/below rfl passed.

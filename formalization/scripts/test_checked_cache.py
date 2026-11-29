@@ -84,6 +84,46 @@ print('checked fixture ' + source.stem)
         self.assertEqual(self.run_check()[0], [])
         self.assertGreaterEqual(self.object().stat().st_mtime_ns, future)
 
+    def test_larger_memory_caps_reuse_original_evidence_without_relabelling_it(self):
+        self.warm()
+        calls, result = self.run_check('--memory-mib', '4096', '--rss-mib', '4096')
+        self.assertEqual(calls, [])
+        self.assertIn('CACHE_HIT B', result.stdout)
+        receipt = json.loads((self.root / 'build-reports/latest.json').read_text())
+        self.assertEqual(receipt['heap_cap_mib'], 4096)
+        self.assertEqual(receipt['rss_cap_mib'], 4096)
+        for row in receipt['modules']:
+            self.assertEqual(row['verified_profile']['heap_cap_mib'], 1536)
+            self.assertEqual(row['verified_profile']['rss_cap_mib'], 1024)
+            original = json.loads(Path(row['verified_from']).read_text())
+            for key, value in row['verified_profile'].items():
+                self.assertEqual(original[key], value)
+
+    def test_smaller_memory_caps_require_a_new_check(self):
+        self.assertEqual(self.run_check('--memory-mib', '4096', '--rss-mib', '4096')[0],
+                         ['A', 'B'])
+        self.assertEqual(self.run_check()[0], ['A', 'B'])
+
+    def test_increasing_one_memory_cap_does_not_allow_tightening_the_other(self):
+        self.warm()
+        self.assertEqual(self.run_check('--memory-mib', '4096', '--rss-mib', '512')[0],
+                         ['A', 'B'])
+
+    def test_larger_memory_caps_do_not_hide_a_tampered_original_profile(self):
+        self.warm()
+        entry = json.loads(self.object(suffix='.checked.json').read_text())
+        receipt = Path(entry['native_receipt'])
+        data = json.loads(receipt.read_text())
+        data['rss_cap_mib'] = 4096
+        receipt.write_text(json.dumps(data))
+        self.assertEqual(self.run_check('--memory-mib', '4096', '--rss-mib', '4096')[0],
+                         ['A', 'B'])
+
+    def test_memory_increase_does_not_relax_other_profile_settings(self):
+        self.warm()
+        self.assertEqual(self.run_check('--memory-mib', '4096', '--rss-mib', '4096',
+                                        '--cpu-seconds', '6')[0], ['A', 'B'])
+
     def test_memory_gate_preserves_previously_checked_dependencies(self):
         check = self.root / 'scripts/check.py'
         check.write_text(check.read_text().replace(

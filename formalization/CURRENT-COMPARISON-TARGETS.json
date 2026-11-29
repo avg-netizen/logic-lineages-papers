@@ -32,7 +32,7 @@
         },
         {
           "path": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
-          "sha256": "526aa249902b4e4bf00f45bee770bdcdc9f9b39c2dc341778834600b7f8bf1b5"
+          "sha256": "e4074dfbd8469d9df7db05d58b26dddee7af58615f6d6059d11075980298a9be"
         }
       ],
       "numbered_statement_count": 38,
@@ -476,16 +476,19 @@
           "label": "lem:realization",
           "file": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
           "line": 434,
-          "statement_latex": "[Realization closure]\\label{lem:realization}\nRealization is preserved when a term is replaced by a strict predecessor.\nIt is downward closed in its semantic value, with pointwise order at\narrows. If one fixed term realizes every member of a nonempty countable\nfamily, it realizes their pointwise supremum. The typed lambda\nfundamental lemma holds for these realizers.",
-          "status": "pending",
-          "reuse_status": "The checked Paper16RealizationDirectionProof.exact_NotPrintedRealization refutes the printed direction at a closed native beta edge. The manuscript's beta argument uses transport from strict predecessor to original."
+          "statement_latex": "[Realization closure]\\label{lem:realization}\nRealization passes from a strict predecessor to the term it precedes:\nif $t\\cs u$ and $u$ realizes a value, then $t$ realizes it.\nIt is downward closed in its semantic value, with pointwise order at\narrows. If one fixed term realizes every member of a nonempty countable\nfamily, it realizes their pointwise supremum. The typed lambda\nfundamental lemma holds for these realizers.",
+          "status": "checked",
+          "reuse_status": "The corrected first sentence explicitly transports realization from strict predecessor to original, matching the existing full backward closure and typed-lambda theorem. The former direction and its checked counterexample remain in historical records.",
+          "formal_target": "LogicLineages.PersistentMarking.Paper16RealizationDirectionTargets.BackwardRealization",
+          "verified_alias": "LogicLineages.PersistentMarking.Paper16RealizationCorrectedStatementChecks.exact_CorrectedRealization",
+          "acceptance": "verification/three-sol-continuation-2026-11-28/root/REALIZATION-CORRECTED-ACCEPTANCE.json"
         },
         {
           "id": "16-persistent-marking-termination-ordering:thm:iteration",
           "kind": "theorem",
           "label": "thm:iteration",
           "file": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
-          "line": 467,
+          "line": 468,
           "statement_latex": "[Native finite-type iteration]\\label{thm:iteration}\n$\\It_A$ realizes $(\\alpha,f,x)\\mapsto f^\\alpha(x)$ with convention\n\\textup{(I)}, even when $f$ is not monotone.",
           "status": "checked",
           "reuse_status": "requires exact source and dependency comparison",
@@ -498,17 +501,20 @@
           "kind": "lemma",
           "label": "lem:tower-cofinality",
           "file": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
-          "line": 612,
+          "line": 613,
           "statement_latex": "[Tower cofinality]\\label{lem:tower-cofinality}\n$\\sup_n\\psi_B(a_n)=\\psi_B(\\Lambda)=\\BH$.",
-          "status": "pending",
-          "reuse_status": "requires exact source and dependency comparison"
+          "status": "checked",
+          "reuse_status": "Full original tower identity including independently defined Pohlers BH. Actual N_B/Gamma calibration, unchanged coefficient-norm collapse versus source Cantorian recursion, epsilon(omega-one)=omega-one and Lambda=epsilon(omega-one+1) all proved; no ID1 norm or upper-bound premise.",
+          "formal_target": "LogicLineages.PersistentMarking.Paper16TowerCofinalitySourceTargetsV2.FullTowerCofinality",
+          "verified_alias": "LogicLineages.PersistentMarking.Paper16TowerCofinalityStatementChecks.exact_TowerCofinality",
+          "acceptance": "verification/three-sol-continuation-2026-11-28/root/TOWER-COFINALITY-ACCEPTANCE.json"
         },
         {
           "id": "16-persistent-marking-termination-ordering:thm:height",
           "kind": "theorem",
           "label": "thm:height",
           "file": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
-          "line": 634,
+          "line": 635,
           "statement_latex": "[Exact descending height]\\label{thm:height}\nThe descending height of $\\cs$ is $\\BH$, already cofinally witnessed\nby closed native T terms of outer type $o\\to o$.",
           "status": "pending",
           "reuse_status": "requires exact source and dependency comparison"
@@ -2374,7 +2380,7 @@
     }
   ],
   "status_counts": {
-    "pending": 7,
-    "checked": 160
+    "pending": 4,
+    "checked": 163
   }
 }

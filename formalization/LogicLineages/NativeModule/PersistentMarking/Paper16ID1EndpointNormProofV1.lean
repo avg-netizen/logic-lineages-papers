@@ -1,0 +1,20 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16RemainingOrdinalTargets
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1ActualNormProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16TowerCofinalityStatementChecks
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16ID1EndpointNormProofV1
+
+open Paper16RemainingOrdinalTargets Paper16ID1ActualNormProofV1
+open Paper16TowerCofinalityStatementChecks
+
+theorem exact_NormAtActualEndpoint : NormAtActualEndpoint := by
+  intro A
+  rw [(exact_TowerCofinality A).2]
+  exact exact_ActualID1Norm
+
+#print axioms exact_NormAtActualEndpoint
+
+end LogicLineages.PersistentMarking.Paper16ID1EndpointNormProofV1

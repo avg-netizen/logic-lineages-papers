@@ -232,3 +232,85 @@
   paused. Not done: composing this with `exact_HeightFromInputs` / `exact_PrintedFromInputs` to drop the
   calibration input from the ordinal assembly (two or three lines each; first thing for a resumed round).
   Fable B3's eight modules remain uncompiled.
+- 23:40 Owner: "go ahead and commit/push, then keep working on the formalization, and using the Thinkpad for
+  lean." Committed everything together (coordinator drafts and this round) and pushed with an upstream:
+  `origin/formalization/paper16-continuation-2026-11-25`. GitHub declined the first push because the nine
+  unpushed commits carried a private author address; rewrote only that address to the account's no-reply
+  address (trees identical; old commits kept on local branch `backup/pre-email-rewrite-2026-11-27`; map in
+  `root/COMMIT-HASH-MAP-2026-11-27.md`); set the repository-local `user.email` to the no-reply address.
+  `tp.sh` now reads its host from `TP_HOST` or the git-ignored `host.local`, and waits when the remote lock
+  or memory floor is closed.
+- 23:50 Round resumed. **Fable B3's eight modules compile, all first attempt, on the ThinkPad** (no source
+  change since its hand-back): receipts `1795844303564862843-2256027` (`exact_WindowNeutralFacts`,
+  `exact_WindowBetaApplication`, `exact_LambdaFactFromReducts`, `exact_TypedComputabilityFromRows`),
+  `1795844320479972353-2256537` (`exact_GeneralSeedLeastOnJoinedWindow`, `exact_ApplicationResultTyped`),
+  `1795844347051896075-2257139` (`exact_FrontLiteralWindowRows`). No `sorryAx`. On the front window,
+  `TypedCarrierComputability` — hence `AllTerms` — now follows from four named rows: `NeutralReducts`,
+  `GroundNotLambda`, `LambdaReducts`, `LambdaInstances`.
+- 00:05 (28 Nov) Lanes for the resumed round: **Fable C** (induction skeleton: S1 as an internal statement,
+  the lambda-fact invariant, `CarrierMatching`, the head/label induction — relative to named arithmetic
+  rows) and **Fable D** (visible programs for the rows blocked on opaque witnesses: `GroundNotLambda`, the
+  shape split, bound variables, lambda step inversion; scope of explicit rule programs). Both compile
+  through `tp.sh`. BRIEF.md has the addendum.
+- 00:10 Eighth root target frozen and proved: `Paper16OrdinalAssemblyCalibratedTargets`
+  (sha256 `8274b47da72be8863171520bc3d94bf87e0ab45835745313fc7822a525d3dd92`),
+  `Paper16OrdinalAssemblyCalibratedProof` **PASS** first gate (ThinkPad), receipt
+  `1795844466476157162-2258530`, standard axioms: the ordinal assembly with the calibration discharged —
+  `exact_HeightFromTwoInputs`, `exact_PrincipalFromTwoInputs` (norm theorem at the endpoint + accessibility),
+  `exact_PrintedFromThreeInputs` (+ endpoint identification), `exact_EndpointBelowLeastNormBoundCalibrated`
+  (accessibility alone gives ψ_B(ε_{Ω+1}) ≤ β), `exact_EndpointFromInequality` (accessibility and the one
+  inequality β ≤ ψ_B(ε_{Ω+1}) give ψ_B(ε_{Ω+1}) = β and `thm:upper`, `thm:height`, `thm:main` at the actual
+  endpoint).
+- 00:52 Both lanes had stopped at about 00:07 on the account limit; resumed with their context. Receipts
+  from before the stop checked by script (rows rc 0, no `sorryAx` in the passing ones):
+  - Fable C: `SubstitutionInductionTargetsV2` (`1795845250237846343-2264761`), syntax layer (one failed gate,
+    then `1795845594746007817-2268299`), **`exact_SubstitutionInductionFromRows`** — the structural induction
+    under computable substitution as an internal derivation, by `natInduction` on a depth bound, from one
+    premise bundle `SubstitutionRows` (`1795845856362495947-2271089`), and
+    `exact_FrontLiteralWindowSubstitution` (`1795845923504551736-2271924`): on the reference window,
+    `∀ P, SubstitutionRows A L₀ U c P → AllTerms A c`. So the lemma now rests on seven programs
+    (`StackPrograms`, to be written) and the sixteen fields of `SubstitutionRows`;
+    `fableC/REMAINING-PREMISES.md` is the live list.
+  - Fable D: clipped lambda window leaf and **`exact_GroundNotLambdaOnJoinedWindow`**
+    (`1795845755678476995-2269894` and its gate 1); the reference window is not yet re-selected at the
+    clipped leaf. D notes row proofs peak near 1.32 GiB of the 1.5 GiB cap.
+- 01:06 Fable D returned. Receipts checked by script (rows rc 0, no `sorryAx`): the shape split D1
+  `exact_CarrierShapeCasesOnJoinedWindow` (`1795848896953673916-2299684`; no new program — the legacy
+  `selectedValidity` dispatch under B2's variable front); **new reference window
+  `exact_ShapeLiteralWindowRows`** (`1795849187679720321-2302992`): one window per closed K at the clipped
+  window leaf and the shape-front syntax leaf, re-closing everything the previous window and Fable C's
+  `exact_FrontLiteralWindowSubstitution` export, with `GroundNotLambda` and `CarrierShapeCases` now
+  theorems on it; `exact_BoundNeutral` (field 12 of `SubstitutionRows`, `1795849333874764155-2304989`);
+  `exact_NonNeutralLambdaShapeFromCases` (`1795849513077302347-2307124`). Not done: field 4 `shape`, D2,
+  the raw-slot front for bound variables and lambda step inversion, and any explicit rule program
+  (`fableD/EXPLICIT-RULES-SCOPE.md` written; it finds three visible fronts the earlier map missed).
+  Resumed on its own next list.
+- 01:06 Fable D's session had reached about 690k tokens; stopped it right after the resume (nothing written in between) and replaced it by a fresh session, Fable D2, with a narrow brief on the same next list.
+- 01:07 Ninth root target frozen and proved: `Paper16AccessibilityMilestoneArrowClosedTargetsV2`
+  (sha256 `3b810f0618c4cd4976d4d845ae2e6be9c8fe81cb12afd610e985687508fb95d1`),
+  `…ArrowClosedProofV2.exact_ArrowClosedOfClosed` **PASS** first gate (ThinkPad), receipt
+  `1795849663095740328-2308734`, no axioms at all: field 1 (`arrowClosed`) of `SubstitutionRows` holds
+  for every subtype-closed window. Fields open after this: 2–11 and 13–15 (12 is Fable D's
+  `exact_BoundNeutral`; 16 is reduced by Fable C to its own eight rows).
+- 01:11 Fable C returned at a clean point (context length). Receipts checked by script (rows rc 0, no
+  `sorryAx`): the lambda fact `exact_ObjectLambdaFactFromRows`, `exact_LambdaReductsFromRows` from one
+  program `bt` and eight rows (`1795849173935560846-2302524`; slice induction on I of the instance at a free
+  variable, so the circularity the map feared does not arise); downward closure on carriers from
+  `CarrierMatching` (`1795849324508887799-2304370`); the constructor reduction
+  `ConstructorFactFromRows` frozen and compiled as a statement, proof not written
+  (`1795849718984752525-2309461`; plan in `fableC/H2-SOURCE-MAP.md`). `CarrierMatching` not attempted.
+  `fableC/REMAINING-PREMISES.md` is current and assigns five requests to the programs lane. A fresh
+  session (C2) takes the constructor induction and `CarrierMatching`.
+- 01:36 **Fable C2 returned: the skeleton lane is finished.** Receipts checked by script (one failed gate on a
+  missing `open`, repaired; all passing rows rc 0, no `sorryAx`): the constructor induction
+  `exact_ConstructorFactFromRows` — the frozen statement, unchanged — by four nested inductions
+  (`1795850584173914469-2317718`); `exact_CarrierMatchingFromSeedLeast` and
+  `exact_CarrierDownwardFromSeedLeast` (`1795850967777763201-2322573`): `CarrierMatching` is a theorem on
+  any window with the joined rules and `GeneralSeedLeast`; the flat assembly
+  `exact_AllTermsFromOpenRows` / `exact_ShapeLiteralWindowOpenRows` (`1795851187402800280-2326359`):
+  `∀ P Q N bt, OpenRows A L₀ U c P Q N bt → AllTerms A c`. `OpenRows` is one structure of 30 fields over
+  fourteen parameter programs and a rank bound; fields 1, 12, 15, 16 and row 16h are discharged inside the
+  assembly. Live list: `fableC2/REMAINING-PREMISES.md`. The lane slot goes to a fresh session, Fable E,
+  for the parameter programs themselves.
+- 01:36 Fable E launched: the fourteen parameter programs and the "program" fields of `OpenRows`, starting with a design note that checks the programs can exist and the fields are satisfiable as stated.
+- 16:30 (28 Nov) This round is superseded by `verification/local-fable-continuation-2026-11-28/`. While this session was out of usage a Codex-coordinated round (`verification/three-sol-continuation-2026-11-28/`) built on this round's `OpenRows` assembly and Fable D2's head window: register 163/4, 23 of 30 fields supplied. Fable D2 and Fable E are not resumed. Fable D2's gates after its last ledger entry (`BoundStep`, `LambdaStep`, `HeadStepRows`: receipts `1795851538018259144-2330755`, `1795851762964565006-2333139`, `1795851837203117816-2334136`) pass with no `sorryAx`; Fable E wrote nothing.

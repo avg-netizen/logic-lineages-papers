@@ -1,0 +1,30 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredSelectionTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionProofV3
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLexicalFormerHeadGrammarProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredFreshProofV1
+import LogicLineages.NativeModule.PersistentMarking.NumberedWindowOriginalFixedSettingsProof
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredSelectionProofV1
+
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowOriginalFixedSettingsProof (exact_FixedGrammarTypeInclusion)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSeedSelectionProofV3
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalFormerHeadGrammarProofV1
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredFreshProofV1
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredSelectionTargetsV1
+
+theorem exact_SelectedLexicalMeasuredFresh : SelectedLexicalMeasuredFresh := by
+  intro S K TV HV tv hv
+  obtain ⟨F,Decl,DA,R,_,decl,ann,_,_,sourceSyntax,_,_,_,seed⟩ :=
+    exact_SelectedLexicalIntrinsicSeed (fixed S K) TV HV tv hv
+  refine ⟨F,Decl,DA,R,decl,ann,sourceSyntax,seed,?_⟩
+  intro fallback
+  exact exact_OpenLexicalMeasuredFresh (fixed S K) (exact_FixedGrammarTypeInclusion S K)
+    F Decl DA R TV HV fallback (exact_FixedHeadResultGrammar S K Decl decl)
+
+#print axioms exact_SelectedLexicalMeasuredFresh
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaTargetProgramLexicalMeasuredSelectionProofV1

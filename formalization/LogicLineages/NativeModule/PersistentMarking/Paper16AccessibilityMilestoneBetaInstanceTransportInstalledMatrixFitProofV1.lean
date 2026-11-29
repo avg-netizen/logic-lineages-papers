@@ -1,0 +1,27 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportSingletonMatrixFitProofV2
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixFitProofV1
+
+open NumberedWindowInternalLiteralSingletonDepthNumericProof (exact_ZeroDepthInstance)
+open NumberedWindowInternalLiteralSingletonShiftHitAtomsMachineProof (shiftHitLiterals exact_ShiftHitLiteralsFit)
+open NumberedWindowInternalLiteralSingletonGuardedCalibrationProof (exact_GuardedOfDepthInstanceFit)
+open NumberedWindowInternalLiteralSingletonLambdaInstanceProof (exact_SingletonLambdaLiteralsDepthFit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportSingletonMatrixFitProofV2 (exact_ConcreteSingletonMatrixFit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1
+
+theorem exact_InstalledMatrixFits : InstalledMatrixFits := by
+  intro V H vFit hFit
+  have shift := exact_ShiftHitLiteralsFit V H vFit hFit
+  have seed := exact_ConcreteSingletonMatrixFit V (shiftHitLiterals V H) vFit shift
+  have outer := exact_SingletonLambdaLiteralsDepthFit H (matrixFallbackAt V H) hFit
+    (exact_GuardedOfDepthInstanceFit (matrixFallbackAt V H) seed) V vFit
+  exact ⟨seed,outer,exact_ZeroDepthInstance (matrixDepthAt V H) outer⟩
+
+#print axioms exact_InstalledMatrixFits
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixFitProofV1

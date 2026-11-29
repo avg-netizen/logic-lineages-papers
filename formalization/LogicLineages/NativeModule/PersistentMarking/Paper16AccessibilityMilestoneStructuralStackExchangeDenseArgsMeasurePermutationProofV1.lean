@@ -1,0 +1,29 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeDenseArgsMeasureTargetsV1
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.SourceComputabilityCompletion.Continuation20261116.OriginalExchangeBoundsPreservation.WeightedAgreementProof
+
+/-! Apply the original all-query fold theorem to the very same dense
+permutation AST. Frozen target SHA-256
+`842f72a4588812aeaffb2dcaf38ae613f1088e116e04c5b22781a1aefe353cb2`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeDenseArgsMeasurePermutationProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open ID1Completion.SourceComputabilityCompletion.Continuation20261114 (ArgumentCountComparison)
+open ID1Completion.SourceComputabilityCompletion.Continuation20261116.OriginalExchangeBoundsPreservation.WeightedAgreementProof
+  (permutationFold)
+open NumberedWindowInternalLiteralCount (permutation)
+open Paper16AccessibilityMilestoneStructuralStackExchangeDenseArgsMeasureTargetsV1
+
+private theorem sameCounter : permutation = ArgumentCountComparison.permutation := rfl
+
+theorem exact_OpenDenseArgumentFoldPermutation : OpenDenseArgumentFoldPermutation := by
+  intro fallback B α Γ a b left right perm l r
+  rw [sameCounter] at perm
+  exact permutationFold (denseArgumentWeight fallback) a b left right perm l r
+
+#print axioms exact_OpenDenseArgumentFoldPermutation
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeDenseArgsMeasurePermutationProofV1

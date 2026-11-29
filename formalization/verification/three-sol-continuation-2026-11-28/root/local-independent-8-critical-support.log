@@ -1,0 +1,55 @@
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalStrongCriticalSupportProofV1.lean:45:20: warning: `Ordinal.induction` has been deprecated: Use `WellFoundedLT.induction` instead
+
+Note: The updated constant has a different type:
+  ∀ {α : Type u} [inst : LT α] [WellFoundedLT α] {motive : α → Prop} (a : α),
+    (∀ (x : α), (∀ y < x, motive y) → motive x) → motive a
+instead of
+  ∀ {p : Ordinal.{u} → Prop} (i : Ordinal.{u}), (∀ (j : Ordinal.{u}), (∀ k < j, p k) → p j) → p i
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.induction` to `WellFoundedLT.induction x`).
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalStrongCriticalSupportProofV1.lean:54:43: error: Invalid `⟨...⟩` notation: The expected type of this term could not be determined
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalStrongCriticalSupportProofV1.lean:76:12: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  ↑n
+in the target expression
+  Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} (ω ^ p.1 * p.2)
+
+a : Ordinal.{0}
+ih : ∀ k < a, Generated {g | g ∈ Set.range Γ_ ∧ g ≤ k} k
+zero : ¬a = 0
+critical : a ∉ Set.range Γ_
+liftChild : ∀ x < a, Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} x
+fixed : ¬ω ^ a = a
+logSmaller : log ω a < a
+p : Ordinal.{0} × Ordinal.{0}
+member : p ∈ CNF ω a
+exponent : Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} p.1
+power : Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} (veblen 0 p.1)
+power' : Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} (ω ^ p.1)
+n : ℕ
+coefficient : p.2 = ↑n
+⊢ Generated {g | g ∈ Set.range Γ_ ∧ g ≤ a} (ω ^ p.1 * p.2)
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalStrongCriticalSupportProofV1.lean:127:34: error: Application type mismatch: The argument
+  ih
+has type
+  (∀ g ∈ C, g ∈ {g | g ∈ Set.range Γ_ ∧ g ≤ a✝²}) → a✝² ∈ H
+but is expected to have type
+  ?m.66 ∈ H
+in the application
+  add ?m.66 ih
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalStrongCriticalSupportProofV1.lean:128:34: error: Application type mismatch: The argument
+  ih
+has type
+  (∀ g ∈ C, g ∈ {g | g ∈ Set.range Γ_ ∧ g ≤ a✝²}) → a✝² ∈ H
+but is expected to have type
+  ?m.73 ∈ H
+in the application
+  phi ?m.73 ih
+'LogicLineages.PersistentMarking.Paper16OrdinalStrongCriticalSupportProofV1.exact_FiniteStrongCriticalSupport' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalStrongCriticalSupportProofV1: 1
+BUILD_RECEIPT build-reports/1795863264422674164-17.json

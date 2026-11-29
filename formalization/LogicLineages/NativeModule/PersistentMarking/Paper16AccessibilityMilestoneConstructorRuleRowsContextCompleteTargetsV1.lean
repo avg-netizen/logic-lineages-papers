@@ -1,0 +1,22 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextFrameTargetsV1
+public import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralLambdaFrameProof
+
+@[expose] public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextCompleteTargetsV1
+
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalAcceptance (branch)
+open NumberedWindowInternalLiteralLambdaFrameProof (lambdaWitnessTest chosenLambdaFrame)
+open NumberedWindowInternalSparseRawFunctionFrame (chosenFrame)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextFrameTargetsV1 (withConstructorFrames)
+
+def lambdaAndFunctionFrames : Program 3 := branch lambdaWitnessTest chosenFrame chosenLambdaFrame
+
+/-- The actual five original contexts, with no opaque fallback in the
+otherwise branch. Witness tags outside the five cases return zero. -/
+def completeContextFrames : Program 3 := withConstructorFrames lambdaAndFunctionFrames
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsContextCompleteTargetsV1

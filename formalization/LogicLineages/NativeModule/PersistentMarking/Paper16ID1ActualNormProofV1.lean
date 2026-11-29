@@ -1,0 +1,24 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16ID1ActualNormTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1LeastnessEmbeddingProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1FiniteEmbeddingCoreProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1FiniteAtomAdapterProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16ID1NormAssemblyProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16ID1ActualNormProofV1
+
+open Paper16ID1ActualNormTargetsV1 Paper16ID1SemanticCollapseTargetsV1
+open Paper16ID1LeastnessEmbeddingProofV1 Paper16ID1FiniteEmbeddingCoreProofV1
+open Paper16ID1FiniteAtomAdapterProofV1 Paper16ID1NormAssemblyProofV1
+
+theorem exact_FiniteAtomEmbedding : FiniteAtomEmbedding :=
+  exact_AtomEmbeddingFromUniform (exact_FiniteEmbeddingFromLeastness exact_LeastnessEmbedding)
+
+theorem exact_ActualID1Norm : ActualID1Norm := exact_NormFromFiniteEmbedding exact_FiniteAtomEmbedding
+
+#print axioms exact_FiniteAtomEmbedding
+#print axioms exact_ActualID1Norm
+
+end LogicLineages.PersistentMarking.Paper16ID1ActualNormProofV1

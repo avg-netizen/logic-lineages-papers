@@ -1,0 +1,25 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeConcreteClassTransportTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeConcreteAttachProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeJoinedLeastProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeConcreteClassTransportProofV1
+
+open Paper16AccessibilityMilestoneStructuralStackExchangeConcreteClassTransportTargetsV1
+open Paper16AccessibilityMilestoneStructuralStackExchangeConcreteAttachProofV1
+  (exact_OpenActualJoinedStructuralNonAuxAttach)
+open Paper16AccessibilityMilestoneStructuralStackExchangeJoinedLeastProofV1
+  (exact_OpenJoinedStructuralFilteredLeast)
+
+theorem exact_OpenActualJoinedStructuralNonAuxClassTransport : OpenActualJoinedStructuralNonAuxClassTransport := by
+  intro s P base T V TV fallback B α Γ ctx ty a b measure k baseM X Va Q C Base L
+    positive reversePositive plain rawAB rawBA syntaxA syntaxB validA validB measureA typedA typedB selected
+  have edge := exact_OpenActualJoinedStructuralNonAuxAttach s P base T V TV fallback B α Γ ctx ty a b measure
+    positive reversePositive plain rawAB rawBA syntaxA syntaxB validA validB measureA typedA typedB
+  exact exact_OpenJoinedStructuralFilteredLeast s P base T V TV fallback B α Γ ctx ty a b k edge selected
+
+#print axioms exact_OpenActualJoinedStructuralNonAuxClassTransport
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeConcreteClassTransportProofV1

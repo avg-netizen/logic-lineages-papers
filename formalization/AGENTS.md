@@ -1,3 +1,43 @@
+# Paused after the current round — 28 November 2026
+
+The owner requested “please pause after the current round of work is done, then commit and push.”
+Both Sol6.2/xhigh proof authors, root proof work, and the local/ThinkPad compiler queues are
+paused. New targets and successor rounds are disabled. The numbered register remains
+163 checked /4 pending of167. Read the [terminal handoff](verification/two-sol-after-fable-2026-11-28/PAUSED-HANDOFF.md),
+STATE.json and root/PAUSE-RECEIPT.json for checked work and preserved pending candidates.
+Only the requested commit/non-force push on the existing formalization/paper16-continuation-2026-11-25
+branch is authorized. No main merge or automatic proof/native/provider restart. A fresh explicit
+owner release is required to resume. The authorized4GiB compiler profile and all other
+safeguards remain. Earlier active releases below are historical where they conflict with this pause.
+
+---
+
+# Owner continuation — three Sol 6.2 xhigh agents toward 167
+
+The owner explicitly requests continued work toward all 167 statements with three Sol 6.2
+xhigh subagents and asks to keep working. The active allocation, compiler ownership and
+preservation rules are in the [current release](verification/three-sol-continuation-2026-11-28/RELEASE.md).
+Read the [running handoff](verification/three-sol-continuation-2026-11-28/HANDOFF.md) for current
+numbered status; realization and full tower cofinality are accepted: 163 checked / 4 pending.
+Root owns the serialized ThinkPad gate and source/register integration. This supersedes
+earlier public pause/round limits; do not restart private research or provider lanes.
+
+---
+
+# Owner continuation — 28 November 2026
+
+The owner explicitly resumes the latest public papers work and authorizes 4 GiB compiler
+memory caps, including the ThinkPad mirror where needed. Read the
+[current handoff](verification/local-codex-continuation-2026-11-28/HANDOFF.md) and
+[release](verification/local-codex-continuation-2026-11-28/RELEASE.md).
+Use the latest head-window selection and the checked explicit raw-depth laws; older
+shape-window summaries and pauses below are historical for this public continuation.
+The active local/ThinkPad wrappers pass 4096 MiB heap/RSS caps. Keep the remaining
+serialization, source, axiom, CPU/wall, free-memory and toolchain safeguards. No private
+research or provider lane is restarted. Register remains 161 checked / 6 pending.
+
+---
+
 # Paused after the current round, 22 November 2026
 
 The user asked to pause, commit and push and explicitly allowed the existing round to finish. All three local formalization lanes and the native queue are paused. Fable turn 004 is complete and the provider lane is idle. The native policy requires explicit user direction to resume. The latest checked supporting entry is 883. [Current handoff](verification/local-three-agent-continuation-2026-11-21/PAUSED-HANDOFF.md)

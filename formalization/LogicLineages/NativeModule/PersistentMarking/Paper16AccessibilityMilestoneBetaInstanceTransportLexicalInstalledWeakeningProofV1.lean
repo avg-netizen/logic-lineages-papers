@@ -1,0 +1,39 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledWeakeningTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftPolicyProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftContextProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixChildProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInstalledShiftProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackPrefixContextProofV1
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledWeakeningProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open ID1Completion.InternalTagArithmeticSyntaxProof (suc z)
+open Paper16AccessibilityMilestoneStructuralStackPrefixContextProofV1
+  (exact_PrefixContextInit exact_PrefixContextPush)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftContextTargetsV2 (shiftTail shiftContext)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftContextProofV1 (exact_OpenLexicalShiftTail)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftPolicyProofV1 (exact_OpenLexicalMatrixShiftPolicy)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixChildProofV1 (exact_OpenLexicalMatrixPoint)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftBound)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInstalledShiftProofV1 (exact_OpenInstalledMatrixShiftReport)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledWeakeningTargetsV1
+
+theorem exact_OpenLexicalInstalledWeakening : OpenLexicalInstalledWeakening := by
+  intro matrix s F Decl DA R TV HV Va headers B α Γ amount src dst raw ty parsed image
+    P original destination dropped valid shifted
+  have tail := (exact_OpenLexicalShiftTail B α Γ amount src dst).mpr dropped
+  have context := exact_PrefixContextInit shiftTail B α Γ amount src dst tail
+  have observed := (exact_OpenInstalledMatrixShiftReport Va headers B α Γ raw amount (suc image) valid).mp shifted
+  have rows := matrix s F Decl DA R TV HV shiftContext matrixShiftBound (exact_PrefixContextPush shiftTail)
+    (exact_OpenLexicalMatrixShiftPolicy s F Decl DA R TV HV) B α Γ raw
+  exact exact_OpenLexicalMatrixPoint s F Decl DA R TV HV shiftContext matrixShiftBound true B α Γ
+    raw amount z src dst ty parsed image rows context destination original observed
+
+#print axioms exact_OpenLexicalInstalledWeakening
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalInstalledWeakeningProofV1

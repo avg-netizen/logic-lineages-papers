@@ -1,0 +1,1 @@
+gate 5 (receipt 1795851506031606811-2329945) failed draft of …BoundStepProofV2: one error at line 253, the local name 'equal' shadows the equality formula 'equal'; sha256 ca52fb5e0fba8f91e7631b79da5d591c04a8b704226ef65f454aab9c40123a0c

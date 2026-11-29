@@ -1,0 +1,53 @@
+{
+  "statement": "16-persistent-marking-termination-ordering:lem:tower-cofinality",
+  "source": "16-persistent-marking-termination-ordering/sections/ordinals.tex",
+  "source_sha256": "e4074dfbd8469d9df7db05d58b26dddee7af58615f6d6059d11075980298a9be",
+  "formal_target": "LogicLineages.PersistentMarking.Paper16TowerCofinalitySourceTargetsV2.FullTowerCofinality",
+  "target_source_sha256": "f594d33a31c003a9a20612c3e8b10df689c1cb853c71150d03a7153643bfbb6f",
+  "exact_alias": "LogicLineages.PersistentMarking.Paper16TowerCofinalityStatementChecks.exact_TowerCofinality",
+  "proof_source_sha256": "4d3635f5c042c53fa5fc93ffb8502782fd3cd8694af6bc5c3824d2180ea45209",
+  "native_receipt": "1795879205352453755-2894299",
+  "compiled_on": "ThinkPad via configured native/axiom gate",
+  "native_profile": {
+    "heap_cap_mib": 4096,
+    "rss_cap_mib": 4096,
+    "wall_seconds": 180,
+    "cpu_seconds": 90,
+    "minimum_free_mib": 2048,
+    "threads": 1
+  },
+  "native_row": {
+    "module": "LogicLineages.NativeModule.PersistentMarking.Paper16TowerCofinalityStatementChecks",
+    "returncode": 0,
+    "seconds": 1.267,
+    "observed_cpu_seconds": 1.2,
+    "last_wait_channel": "0",
+    "stopped_threads": [],
+    "peak_process_tree_rss_kib": 1105580,
+    "memory_observation_failure": {},
+    "discarded_failed_outputs": [],
+    "source_sha256": "4d3635f5c042c53fa5fc93ffb8502782fd3cd8694af6bc5c3824d2180ea45209",
+    "log": "build-reports/1795879205352453755-2894299-LogicLineages-NativeModule-PersistentMarking-Paper16TowerCofinalityStatementChecks.log"
+  },
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "source_map": "verification/three-sol-continuation-2026-11-28/root/TOWER-COFINALITY-SOURCE-MAP.md",
+  "independent_bh_definition": "LogicLineages.PersistentMarking.Paper16PohlersHullTargetsV1.bachmannHoward",
+  "independent_source_target_sha256": "dd8cdabcf72fc054e0cb7cc9ffa45d7183087991a95e293fe385270b5a9ba1c6",
+  "source_hull_receipt": "1795878836758166773-2877325",
+  "source_bh_receipt": "1795879196288792025-2891025",
+  "norm_hull_equality_receipt": "1795878638503401047-2854424",
+  "source_review": "Root read Pohlers9.3.5/9.4.1/9.5.6 and ordinals.tex; sol_constructor independently checked full Cantorian biconditional, restricted earlier-collapse closure, Omega=omega-one, and need for epsilon(Omega)=Omega plus the exact epsilon successor endpoint. Those conditions are now proved.",
+  "scope": "Entire original supremum=actual collapse endpoint=independent source BH statement, at every original arithmetic semantics. No new assumption. Does not assert ID1 norm theorem or term upper/height/main. No manuscript/PDF change.",
+  "counts_before": {
+    "checked": 162,
+    "pending": 5
+  },
+  "counts_after": {
+    "checked": 163,
+    "pending": 4
+  }
+}

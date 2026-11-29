@@ -1,0 +1,19 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackLexicalTargetsV1
+
+/-! Exact relation between the original sparse context drop and physical numeric iteration. -/
+
+@[expose] public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalDropRepeatTargetsV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open ID1Completion.InternalNumericIteration (repeatProgram)
+open ID1Completion.SourceComputabilityCompletion.SixSol20261112.Integration (ProgramGraphEquivalent)
+open NumberedWindowInternalCoverLexicalSlotTargets (dropContext)
+open Paper16AccessibilityMilestoneStructuralStackLexicalTargetsV1 (dropOneContext)
+
+def OpenLexicalDropRepeat : Prop := ProgramGraphEquivalent dropContext (repeatProgram dropOneContext)
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalDropRepeatTargetsV1

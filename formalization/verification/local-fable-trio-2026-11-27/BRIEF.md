@@ -8,6 +8,38 @@ package root of the **2026-11-25 worktree**:
 (below: `ROOT`). Do not work in the older checkout `…/logic-lineages-papers/formalization`; it is two
 days behind. This round's home is `verification/local-fable-trio-2026-11-27/` (below: `HOME`).
 
+## Owner update, 28 November — 4 GiB compiler caps
+
+The owner explicitly resumed the latest papers work and authorized increasing the compiler memory
+limit to 4 GiB, including the ThinkPad mirror where needed. The active local `gate.sh mathlib` and
+remote `tp.sh gate` now pass `--memory-mib 4096 --rss-mib 4096 --min-free-mib 2048`. This supersedes
+the smaller heap/RSS figures below. Serialization, one thread, CPU/wall limits, the free-memory
+floor and the ThinkPad's enclosing 6 GiB scope remain in force. Continue from the latest head-window
+proofs, including `exact_HeadLiteralWindowOpenRows` (receipt `1795851917851129043-2335490`), rather than
+the earlier shape window. This continuation's records live in
+`verification/local-codex-continuation-2026-11-28/`.
+
+## Addendum, 27 November 23:50 — compile on the ThinkPad
+
+This host is short of memory. **The compiler command for every lane is now**
+
+`bash verification/remote-thinkpad/tp.sh gate MODULE [MODULE...]`
+
+run from `ROOT`. It sends newer sources to a second machine, runs the same `scripts/check.py` there with the
+same flags and caps, and brings objects, receipts and logs back (`verification/remote-thinkpad/README.md`).
+A gate on a cached closure takes 10–20 seconds; it waits by itself when another lane is compiling. It
+replaces `gate.sh mathlib …` in rule 1 below; everything else in rule 1 stands (never call `lean`, `lake` or
+`check.py` directly; one gate at a time per lane; batch modules). Receipts appear in `build-reports/` here
+exactly as before. Use the local `gate.sh` only if `tp.sh` reports the other machine unreachable or on
+battery (exit 77), and say so in your ledger. Never edit anything on the other machine and never run `ssh`
+yourself.
+
+State of the project at this addendum: the round's work up to 23:40 is committed and pushed. Calibration is
+finished (`AllTowerCalibration` is a theorem). Accessibility: on the window of
+`exact_FrontLiteralWindowRows`, `lem:arithmetic-accessibility` follows from four named rows
+(`NeutralReducts`, `GroundNotLambda`, `LambdaReducts`, `LambdaInstances`); the row map is
+`verification/local-fable-trio-2026-11-27/fableB3/TYPED-COMPUTABILITY-MAP.md`. Git is still root's alone.
+
 ## What the project is
 
 Lean 4 (pinned `v4.32.0-rc1`, pinned Mathlib) formalization of papers 16–20. The comparison register is

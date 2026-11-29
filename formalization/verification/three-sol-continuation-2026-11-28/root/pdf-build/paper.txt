@@ -1,0 +1,1484 @@
+              A Decidable Path Ordering for Gödel’s T
+             with Bachmann–Howard Descending Height
+
+
+                                    17 November 2026
+                                    Working manuscript
+
+
+                                            Abstract
+         We deﬁne a context- and substitution-stable termination ordering for the literal
+     lambda formulation of Gödel’s T. The comparison uses persistent marking, simul-
+     taneous application along the original lambda spine, and inclusion of the ﬁnite type
+     support of the target in that of the source. Both weak and strict comparison are decid-
+     able, every original beta, case and recursor reduction is strict, and a disjoint ranked
+     ground sublanguage has exactly multiset recursive path ordering. The descending
+     height of the same relation is the Bachmann–Howard ordinal. A ﬁnite observation
+     model proves decidability without bounding generated terms. A numbered simulation
+     with strictly decreasing ﬁnite marks supplies an individual upper bound through a
+     positive arithmetic accessibility proof in ID1 . Explicit native terms realize ﬁnite-type
+     ordinal iteration and a coﬁnal sequence of lower ranks. The proof distinguishes the
+     structural ordering from comparison of the numerical ordinal assignments associated
+     with Gödel’s T.
+
+
+Contents
+1 Introduction and principal theorem                                                             2
+
+2 Typed terms and literal type support                                                           3
+  2.1 A ranked ﬁrst-order sublanguage . . . . . . . . . . . . . . . . . . . . . . . .            3
+  2.2 The ﬁnite support used for conﬁnement . . . . . . . . . . . . . . . . . . . .              4
+
+3 Persistent marking and recursive comparison                                                    5
+
+4 Structural laws, conﬁnement and original reductions                                            6
+
+5 An exact ﬁnite comparison procedure                                                     9
+  5.1 Natural ﬁnite domains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+  5.2 Structural interpretation and the operator . . . . . . . . . . . . . . . . . . . 10
+  5.3 Adequacy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+
+6 A numerical simulation and the individual upper bound                                          13
+  6.1 One ﬁnite arithmetic universe . . . . . . . . . . . . . . . . . . . . . . . . . .          13
+  6.2 Accessibility in one positive inductive deﬁnition . . . . . . . . . . . . . . . .          14
+  6.3 Finite budgets and preservation of the universe . . . . . . . . . . . . . . . .            15
+
+
+
+
+                                                1
+7 Native terms with coﬁnal lower ranks                                                       17
+  7.1 A carrier inside literal T . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   17
+  7.2 Rank realization and full-preﬁx iteration . . . . . . . . . . . . . . . . . . . .      19
+  7.3 Explicit ordinal operations and published calibration . . . . . . . . . . . . .        19
+  7.4 The endpoint is the same Bachmann–Howard ordinal . . . . . . . . . . . . .             21
+
+8 Conclusion and scope                                                                       21
+
+A Composition through marked intermediate terms                                              22
+  A.1 The auxiliary rules . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    22
+  A.2 A syntactic reﬁnement relation . . . . . . . . . . . . . . . . . . . . . . . . .       22
+  A.3 Eliminating the auxiliary rules . . . . . . . . . . . . . . . . . . . . . . . . .      24
+  A.4 Covariance of actual full applications . . . . . . . . . . . . . . . . . . . . . .     26
+  A.5 Target transformations and the cut induction . . . . . . . . . . . . . . . . .         27
+
+
+1     Introduction and principal theorem
+Termination of Gödel’s T is compatible with several substantially diﬀerent ways of mea-
+suring terms. Wilken and Weiermann ask for a higher-order extension of recursive path
+ordering and anticipate Bachmann–Howard strength; they also ask about eﬀective com-
+parison of their ordinal assignments [5, Introduction]. This article addresses the structural
+ordering question. Its objects are literal typed terms, including open terms with functional
+variables.
+    The ordering is inspired by the marked recursive comparisons and numbered com-
+putability argument developed by Kop [1, Chapter 5]. We specify the mutual rules com-
+pletely and prove their properties for the relation deﬁned here. In particular, a mark
+persists when the strict rule is used at an already-marked source. This local choice mat-
+ters in composition: selected arguments may themselves contain copies of a marked owner.
+The well-foundedness proof pays each reuse by a strict decrease of a ﬁnite numerical label.
+    There are three independent proof obligations. A recursive inference system need not
+give a terminating comparison algorithm. A well-founded relation need not be stable
+under contexts and substitutions. Finally, an ordinal lower bound is relevant only when
+its terms and comparisons belong to the relation whose upper bound has been proved.
+The construction below meets these obligations for one explicitly deﬁned pair.
+    Fix a ﬁnite ranked ground signature F with a strict total precedence. Extend literal T
+by its actual ranked constructors. All statuses are multiset statuses. The mixed precedence
+and literal support Ty are deﬁned in Section 2. Sections 3 and 4 deﬁne c , c .
+Theorem 1.1 (Principal theorem). The conﬁned pair (c , c ) has the following proper-
+ties.
+    1. Both comparisons are decidable on all ﬁnite ordinary typed inputs.
+    2. The weak part is reﬂexive and transitive. The strict part is transitive and well
+       founded, is included in the weak part, and satisﬁes c ; c ⊆c and c ; c ⊆c .
+    3. Both parts are preserved by every original well-typed context and every type-preserving
+       capture-avoiding substitution by ordinary terms.
+    4. Every original beta, case and recursor reduction is strict.
+    5. On the ﬁrst-order F-algebra, c is exactly multiset recursive path ordering for the
+       chosen precedence.
+
+                                              2
+    6. Every individual descending strict rank is below BH, and
+                                           (                )
+                                      sup rkc (s) + 1 = BH.
+                                       s
+
+      An eﬀective family of closed native T terms of outer type o → o already has coﬁnal
+      ranks; F is unnecessary for this lower bound.
+   Here descending rank means rkR (s) = supsRt (rkR (t) + 1) for a well-founded relation
+R. The theorem concerns the height of a partial ordering. It does not assert that the
+terms form a linear well-order or that every linear extension has the same order type. No
+eﬃciency estimate for the decision procedure is part of the theorem.
+
+
+2     Typed terms and literal type support
+We use the lambda formulation of Gödel’s system T with the argument order of Wilken
+and Weiermann [5, Section 1]. Its simple types are generated by
+
+          σ, τ ::= o | σ → τ,     lv(o) = 0,      lv(σ → τ ) = max{lv(σ) + 1, lv(τ )}.
+
+Arrows associate to the right. For each type there is a countably inﬁnite, eﬀectively named
+collection of variables of that type. An ordinary term is a well-typed ﬁnite expression
+formed from variables, abstraction, application, and the constants
+                    0 : o,                     S : o → o,
+                  D : o → τ → τ → τ, Rτ : o → (o → τ → τ ) → τ → τ.
+                    τ
+
+
+The typing rules for variables and constants use their declared types; from A : σ → τ
+and B : σ one forms AB : τ , and from A : τ with x : σ bound in its context one forms
+λx : σ.A : σ → τ . Application associates to the left. Terms are identiﬁed up to renaming
+bound variables. This identiﬁcation does not include beta reduction, eta conversion, or any
+rearrangement of application nodes. Capture-avoiding substitution can be implemented
+by fresh renaming or, equivalently, by a typed de Bruijn representation.
+    The primitive reductions are
+
+           (λx : σ.A)B −→ A[x := B],
+              Dτ 0 A B −→ A,                         Dτ (Sn) A B −→ B,
+              Rτ 0 A B −→ B,                         Rτ (Sn) A B −→ A n (Rτ n A B).
+
+Their well-typed instances are closed under every well-typed one-hole context, including
+contexts below abstractions. In particular the ﬁrst argument of Rτ is its natural-number
+test, the second is its step functional, and the third is its initial value.
+
+2.1    A ranked ﬁrst-order sublanguage
+To state an exact recursive-path-order restriction, ﬁx independently a ﬁnite signature F.
+Each f ∈ F has a ﬁxed declaration [o, . . . , o] → o and a ﬁxed number of arguments. We
+add the actual ranked term former f (A1 , . . . , Ar ) : o. The names in F are disjoint from the
+native constants and from the application symbols. The ﬁrst-order F-terms are generated
+by these ranked formers and variables of type o; they need not be closed.
+   For the higher-order comparison, ordinary application is represented literally by the
+typed binary symbol
+
+                        @σ,τ : [σ → τ, σ] → τ,        AB = @σ,τ (A, B).
+
+                                                 3
+Every native constant is a nullary head with its declared simple type. For example Do 0AB
+consists of a nullary Do node and three actual application nodes. It is not a ternary ranked
+case symbol. The distinction keeps both the native reduction rules and the ﬁrst-order
+restriction on their stated syntactic carriers.
+    All head statuses in this paper are multiset statuses. The heads @σ,τ form one
+precedence-equivalence class, all native constant instances form a second class strictly
+above it, and the heads of F lie above both classes in a chosen strict total precedence.
+This is a well-founded precedence with equivalence classes; no comparison between native
+type instances is hidden in the precedence.
+
+2.2   The ﬁnite support used for conﬁnement
+For a type σ, let Sub(σ) be the ﬁnite set of its type subexpressions, including σ. Thus
+              Sub(o) = {o},      Sub(σ → τ ) = {σ → τ } ∪ Sub(σ) ∪ Sub(τ ).
+Deﬁnition 2.1 (Literal type support). The support Ty(A) of an ordinary term is the
+union of Sub(σ) over the result type σ of every node of A and the declared type of every
+bound variable of A. Unused entries of an ambient typing context are not included.
+    The support is ﬁnite and closed under type subexpressions. At a ranked ground node,
+the only declaration types are its actual ground argument and result types. In particular
+its absent curried type is not added to the support. At a native nullary head its complete
+original functional type is an actual node type and is therefore included. Auxiliary marked
+and numbered terms will retain that original head declaration even when their current
+output is retyped; their ﬁnite-universe condition will check both pieces of information.
+    Write FV(A) for the ﬁnite set of free typed variable names of A. A ﬁnite type-
+preserving substitution θ assigns ordinary terms of the same type to ﬁnitely many names
+and acts as the identity at all other names. Its images may contain new free names.
+Lemma 2.2 (Exact support under substitution). For every ordinary term A and ﬁnite
+type-preserving substitution θ,
+                                                   ∪
+                           Ty(Aθ) = Ty(A) ∪                Ty(θx).
+                                                 x∈FV(A)
+
+Proof. Induct on the literal term. At a variable x : σ, the result type of θx is still σ,
+so Sub(σ) ⊆ Ty(θx). This gives the displayed equality, including the identity case. A
+constant keeps its type and has no free names. At application and at a ranked node,
+the node’s result and all argument types are unchanged, and the induction hypotheses
+combine by ﬁnite union. At an abstraction, rename the binder fresh for the ﬁnitely many
+relevant substitution images and mask its name. Its declaration and the abstraction type
+are retained, while the induction hypothesis for the body contributes precisely the free
+names of the abstraction. Bound renaming changes no type support.
+
+Corollary 2.3 (Support conﬁnement is stable). Suppose A, B have the same outer type,
+Ty(B) ⊆ Ty(A), and FV(B) ⊆ FV(A). Then Ty(Bθ) ⊆ Ty(Aθ) for every such θ. More-
+over Ty(C[B]) ⊆ Ty(C[A]) for every well-typed one-hole context C of the appropriate hole
+type.
+Proof. The substitution assertion follows by inclusion in both unions of Lemma 2.2. A
+ﬁxed context contributes the same ﬁnite set of node and binder types to both plugged
+terms; the two hole types agree. Taking the union with those common types preserves
+support inclusion.
+
+                                             4
+     This support condition permits one ﬁnite type universe to control every descendant of
+a ﬁxed source. It does not bound the size of descendants, the length of generated argument
+lists, or the types that may occur in other, unrelated input terms.
+
+
+3    Persistent marking and recursive comparison
+The ordinary syntax is enlarged only for the purpose of deﬁning comparison. An ordinary
+head f retains its declared base arguments ⃗s = (s1 , . . . , sr ). A marked head has the form
+
+                                           Pτ = fτ⋆ (⃗s; ⃗e).
+
+Its base arguments still have their declared types. Its ﬁnite list of extras ⃗e has arbitrary
+recorded types, and its output annotation τ can diﬀer from the original result type of f .
+A retyping Pρ changes only that output annotation. Variables and lambdas are retained,
+and their subterms may contain marks. An ordinary term has no marked node anywhere.
+Every judgment below compares terms of equal outer type.
+
+Deﬁnition 3.1 (Persistent partial marking). Deﬁne m(x) to be undeﬁned, m(λx.s) =
+λx.m(s) when the body mark exists, and
+
+                       m(f (⃗s)) = f ⋆ (⃗s; ∅),        m(fτ⋆ (⃗s; ⃗e)) = fτ⋆ (⃗s; ⃗e).
+
+Write m◦ (s) for total top marking, which leaves a lambda spine ending in a variable
+unchanged and otherwise agrees with m. Thus (m◦ )2 = m◦ .
+
+Deﬁnition 3.2 (Original-spine application). For q : ρ1 → · · · → ρn → τ , the partial ex-
+pression qha1 , . . . , an i is deﬁned as follows. An empty tuple returns q. Consume its original
+initial lambdas, assigning the supplied arguments simultaneously to their bound variables.
+If all arguments are consumed, return the substituted residual term. If arguments remain,
+inspect the original residual head. An ordinary or marked functional head is retained,
+marked if necessary, its old arguments are substituted, and all remaining arguments are
+appended to its extras at once. An original variable head blocks the operation, even when
+its substituted value is functional.
+
+    This last qualiﬁcation is essential. With θ = o → o, a functional head h : θ, and
+y : o, the full call (λx : θ.x)hh, yi is undeﬁned, whereas the two successive unary calls
+return h⋆ (; y). A successful full call does commute with capture-avoiding substitution.
+This follows by following its original lambda spine: the only branch that could inspect a
+substituted variable is excluded by the success assumption.
+
+Deﬁnition 3.3 (Occurrence multiset extension). For a weak relation W and a strict
+relation S, write A >W,S
+                      mul B when the source occurrences split into A0 ] A1 with A1 6= ∅,
+the target occurrences split into B0 ]B1 , A0 and B0 are bijectively matched by equal-typed
+W judgments, and every occurrence of B1 is S-below some occurrence of A1 . A source
+occurrence may supply several new occurrences; it may also supply none. Equal terms
+remain distinct occurrences.
+
+    Deﬁne ⋆ , ⋆ simultaneously as the least relations closed under the following clauses.
+Every derivation is ﬁnite. In the clauses concerning a marked owner, P = f ⋆ (⃗s; ⃗e); all
+copies are retyped to their indicated types. Equivalent heads are denoted by f ≈ g, and
+strict head precedence by f > g.
+Var x ⋆ x.
+
+                                                   5
+   Abs From s ⋆ t derive λx.s ⋆ λx.t, opening both binders with the same fresh name.
+   Fun f (⃗s) ⋆ g(⃗t) if the heads are equivalent, their result types agree, and a permutation
+       of t⃗ is pointwise weakly matched with ⃗s.
+   Put From f ⋆ (⃗s; ∅) ⋆ t derive f (⃗s) ⋆ t.
+Select If q is a base or extra argument of P , has type ρ1 → · · · → ρn → τ , and
+
+                                     qhPρ1 , . . . , Pρn i = r,   r ⋆ t,
+
+         then Pτ ⋆ t. The tuple must succeed as one full call.
+  FAbs If fτ⋆ (⃗s; ⃗e, x) ⋆ t after fresh opening at x : σ, then Pσ→τ ⋆ λx : σ.t.
+ Copy If f > g and Ptype(ti ) ⋆ ti for every target base argument, then Pres(g) ⋆ g(t⃗).
+
+  Stat The same conclusion holds if f ≈ g, ⃗s > ⋆ ,⋆ ⃗
+                                               mul     t, and all the same whole-source weak
+       premises hold.
+   The strict rule is
+                                       m(s) = s0    s0 ⋆ t
+                                                            .                            (Strict)
+                                             s ⋆ t
+   The base list, including its multiplicities, is used in Stat. Extras are selectable but are
+   absent from that multiset test.
+
+   Remark 3.4 (Why persistence is material). Let Z < H < K < F be ground ranked
+   heads of arities 0, 0, 1, 2, let k = K(H), and put
+
+                    P = (λx.F (x, Z))k,         T = F (k, Z),       U = F (H, H).
+
+   Marking P gives q = @⋆ (λx.F (x, Z), k). Selection gives q ⋆ H, and persistence therefore
+   gives q ⋆ H. In F ⋆ (q, Z) remove both base occurrences and replace them by two H oc-
+   currences, each supplied strictly by q. The whole-source premises to H follow by selection
+   of q. Thus Stat and Put give F (q, Z) ⋆ U . Selecting the lambda argument of q with
+   one self-copy gives this very term, so P ⋆ U . This derivation uses an already-marked
+   source in a strict multiset premise. A deﬁnition that makes such a source unmarkable
+   cannot use this derivation. Our proofs below are for the persistent deﬁnition just given.
+
+
+   4    Structural laws, conﬁnement and original reductions
+   Lemma 4.1 (Targets, inclusion and reﬂexivity). Every target of ⋆ or ⋆ is ordinary.
+   Strict comparison implies weak comparison. Every ordinary term is weakly reﬂexive.
+
+   Proof. For the ﬁrst assertion induct jointly over weak, strict and occurrence list derivations.
+   The variable target is ordinary. Abs and Fun use their child targets; Put and Select
+   retain a premise target. Copy and Stat have an ordinary target head and weak premises
+   to every target argument. FAbs binds its ordinary body target. The strict rule inherits
+   its weak target.
+       If m(s) = s0 and s0 ⋆ t, peel the common initial lambdas. At an ordinary head Put
+   yields s ⋆ t; at a marked head s0 = s. A variable cannot be marked. Lifting by Abs
+   gives strict inclusion. Finally structural induction on an ordinary term, using Var, Abs,
+   and identity matching in Fun, proves reﬂexivity.
+
+
+
+                                                     6
+Lemma 4.2 (Substitution and contexts). The pair on ordinary endpoints is preserved by
+ordinary type-preserving substitution and by every original well-typed context.
+Proof. A successful mark commutes with substitution, including its marked case: m(sθ) =
+m(s)θ. The equality follows by induction down the initial lambda spine; substitution
+changes neither an ordinary head nor a marked head. Successful full application also
+commutes with substitution, by Deﬁnition 3.2.
+    Induct simultaneously over weak, strict, weak-list matching and strict replacement
+derivations. Var uses ordinary reﬂexivity of θx. Under a binder use the lifted substitution.
+Head rules transport their argument witnesses. Select uses the successful application
+identity and the identity between substituted self-copies and self-copies of the substituted
+owner. FAbs uses fresh opening. Strict uses mark covariance. Applying a substitution
+to a removed list preserves its nonempty set of occurrences even when diﬀerent terms
+acquire identical substituted values.
+    Weak context closure follows by induction on the context, using Abs and Fun. For a
+strict hole under an ordinary head, mark that head and use Stat: retain every unchanged
+occurrence and replace the distinguished source argument strictly. Select the correspond-
+ing source argument to supply each whole-source side premise, using reﬂexivity or strict
+inclusion as appropriate. Under a lambda lift the successful mark and its weak proof.
+Literal application is one of these ordinary heads, so both of its argument positions are
+covered.
+
+Lemma 4.3 (Free-variable containment). If s ⋆ t or s ⋆ t, then FV(t) ⊆ FV(s).
+Proof. Use the same mutual derivation induction. Head matching distributes target vari-
+ables among source arguments. Copy and Stat have whole-source premises to every target
+argument. A Select result uses only variables of the selected argument and its owner copies,
+all already in the owner. Opening adds one fresh variable, and the target abstraction binds
+it. Marking changes no free variable. These observations give each rule case.
+
+    Composition requires more than the preceding structural inductions. Appendix A
+gives a conservative auxiliary relation on marked targets and proves its ordinary-ﬁnal cut.
+Its proof preserves the genuine failure of unrestricted associativity of full application.
+Theorem 4.4 (Ordinary composition). On ordinary endpoints, weak comparison is tran-
+sitive, and
+                       ⋆ ; ⋆ ⊆ ⋆ ,    ⋆ ; ⋆ ⊆ ⋆ .
+Consequently strict comparison is transitive.
+Proof. Embed both weak proofs in the auxiliary relation of Appendix A and apply The-
+orem A.10. For strict-then-weak use m(s) as the initial source in the same cut. For
+weak-then-strict, Lemma A.6 transports the ﬁrst weak proof to the successfully marked
+endpoints; markability of the intermediate term reﬂects to the source. Cut with the weak
+witness for the second strict judgment and apply Strict. Strict inclusion then gives strict
+transitivity.
+
+Deﬁnition 4.5 (Conﬁned pair). For ordinary terms of equal type deﬁne
+
+     s c t ⇐⇒ s ⋆ t ∧ Ty(t) ⊆ Ty(s),           s c t ⇐⇒ s ⋆ t ∧ Ty(t) ⊆ Ty(s).
+
+Theorem 4.6 (Stable pair). The weak conﬁned relation is reﬂexive and transitive, its
+strict part is included in it and transitive, and both mixed composition laws hold. Both
+parts are stable under original typed contexts and ordinary capture-avoiding substitutions.
+
+                                             7
+Proof. Support inclusions compose. The relational assertions therefore follow from Lemma 4.1
+and Theorem 4.4. For substitution use Lemma 4.3 and Corollary 2.3; every image type
+introduced on the target is also introduced at a source occurrence. A ﬁxed context adds
+the same types to both sides. Combine these facts with Lemma 4.2. Well-foundedness is
+proved separately in Section 6, without assuming this composition theorem.
+Theorem 4.7 (Exact ranked restriction). On ﬁrst-order F-terms, including patterns with
+ground-type variables, c is exactly multiset recursive path ordering. Its weak part consists
+of that strict ordering together with recursive multiset equality.
+Proof. Every type support is {o}. An unmarked ﬁrst-order source uses only Var, Fun,
+or Put; a marked one uses only Select, Copy, or Stat. Every selectable argument has
+ground type, so its tuple is empty. No extras, lambdas, or marks inside base arguments are
+generated. In particular, strict multiset premises always have ordinary source arguments.
+    Induct on a weak derivation, interpreting an ordinary source comparison as weak RPO
+and a root-marked source comparison as strict RPO. Var is equality. In Fun, either
+every matched pair is recursively equal or at least one is strict, giving a strict multiset
+decrease. Put includes strictness into weakness. Selection is the subterm clause, Copy
+the strict-precedence clause, and Stat the multiset clause. The whole-source side premises
+are precisely the usual domination requirements.
+    Conversely use Var/Fun for recursive multiset equality and induct on an RPO deriva-
+tion. The subterm clause is empty-tuple Select. Strict precedence uses Copy, and the
+same-head clause uses Stat. Each target argument is reached from its weakly matched or
+strictly dominating source occurrence by selection, using strict inclusion. Thus every side
+premise is available. The two inductions take place entirely in the ranked fragment.
+Lemma 4.8 (Ordinary template grafting). If A is an ordinary template and p ⋆ q, then
+A[x := p] ⋆ A[x := q], even when p contains marks.
+Proof. Induct on the ordinary template. At its distinguished variable use the given com-
+parison; other variables use Var. Abstraction uses fresh opening, and every ordinary head
+uses Fun with identity argument matching. The target image q is ordinary by Lemma 4.1,
+so the target remains ordinary.
+Theorem 4.9 (Original reduction orientation). Every beta, D0, DS, R0, and RS reduc-
+tion, including its context and substitution instances, strictly decreases under c .
+Proof. For a beta redex (λx : σ.A)B : τ , put Pρ = @⋆ρ (λx.A, B). Select its second base
+argument to obtain Pσ ⋆ B. Grafting gives A[x := Pσ ] ⋆ A[x := B]. Selecting the ﬁrst
+base argument with its one self-copy produces exactly the former term. This gives the
+required marked weak proof and hence strictness.
+    For Dτ uAB, the outer second argument is B, so Select reaches B. To reach A, select
+the outer ﬁrst argument with one self-copy; the resulting marked inner application still
+has A as its second base argument, selected with an empty tuple. These comparisons work
+for every u, hence in particular for the two case rules. The R0 rule similarly selects the
+outer base argument.
+    For the successor recursor put H = o → τ → τ , U1 = Rτ (Sn), U2 = U1 A, L = U2 B
+and L0 = Rτ nAB. Use the marked families
+                               Pρ = @⋆ρ (U2 , B),
+                              C2,ρ = @⋆ρ (U1 , A; Pτ ),
+                              C1,ρ = @⋆ρ (Rτ , Sn; C2,H , C2,τ ),
+                              C0,ρ = (Rτ )⋆ρ (; C1,o , C1,H , C1,τ ).
+
+                                                8
+Three Select preﬁxes carry a weak proof from C0,τ back to Pτ , selecting U2 , U1 , Rτ with
+respectively one, two and three simultaneous self-copies at their actual types. The extra
+chain from C0,H reaches A. The chain from C0,o reaches Sn and then n. Here Sn ⋆ n
+is itself outer Select. Context closure of this strict comparison gives L ⋆ L0 , whose weak
+witness is Pτ ⋆ L0 . Preﬁxing the extra chain therefore gives C0,τ ⋆ L0 .
+     Two Copy clauses, using the native head precedence Rτ > @, now construct ﬁrst An at
+type τ → τ and then AnL0 at type τ . Preﬁxing the three outer selections gives Pτ ⋆ AnL0 ,
+as required. No native recursor has been treated as a ranked ternary symbol.
+     Each contractum uses only node, binder and application-suﬃx types already in its
+redex. Hence every displayed strict comparison is conﬁned. The stable-pair theorem gives
+all context and substitution instances.
+
+
+5     An exact ﬁnite comparison procedure
+Selection can insert copies of an owner into one of its arguments. Neither the size of the
+generated source nor the length of its extra list has an evident bound. The procedure
+below instead bounds the information that a ﬁxed target can observe. The full tuple
+operations are part of that information; replacing them by iterated unary application
+would be unsound.
+    Fix ordinary inputs s, t. Let K be the subtype closure of their literal types, let V be
+their free-name set, and let B be the maximum lambda nesting depth in t. Use B fresh
+port slots, each with a type in K. A context Γ is a ﬁnite assignment of types to used slots.
+Its extensions add unused slots without changing old types.
+    For each Γ, σ, let OσΓ consist of all opened subterms of t of type σ whose externally
+bound variables are assigned to appropriately typed ports and whose remaining lambda
+depth is at most B − |Γ|. This is a ﬁnite eﬀectively constructed family. Opening a target
+lambda consumes one unused port and descends to one of these observations.
+
+Lemma 5.1 (Finite closure). In a recursive comparison originating at (s, t), every re-
+quested type belongs to K, every source head occurs in s, every target belongs to the corre-
+sponding observation family, and every free source name belongs to V ∪ Γ.
+
+Proof. Select requests domain and suﬃx types of a selected argument; these are subtypes
+of its existing type. Its owner copies change only their output annotation. Copy and Stat
+request types of target arguments. FAbs uses the domain and codomain of the observed
+lambda. Substitution keeps body-node types. No rule creates a new source head: in
+particular the target head introduced by Copy is not a new recursive source. Only descent
+through a target lambda introduces a port, so used ports plus remaining target depth never
+exceeds B. Mark reuse introduces no node or name. Joint induction over the comparison
+and list rules proves the assertions.
+
+5.1   Natural ﬁnite domains
+At each type σ and context Γ construct a ﬁnite domain DσΓ . A value contains, for each
+extension ∆ of Γ, an availability bit and weak and strict subsets of Oσ∆ . If σ is an arrow
+type, it additionally contains a full tuple table for every nonempty suﬃx decomposition
+σ = ρ1 → · · · → ρn → τ :
+
+                             App∆ : Dρ∆1 × · · · × Dρ∆n −→ Dτ∆ .
+
+
+
+                                             9
+Every argument and result type here is a proper type subexpression, so this is a recursion
+on type size. Tables are monotone. Order all data pointwise, and let weakening a 7→ a|Θ
+retain precisely the components indexed by extensions of Θ. Retain only values satisfying
+
+                        App∆ (a, ⃗v )|Θ = AppΘ (a|Θ , ⃗v |Θ )   (∆ ⊆ Θ).                 (N)
+
+The domains are hereditary: the values in the table entries already belong to the natural
+lower-type domains. The bottom value has false availability, empty observation sets, and
+constantly bottom tuple tables.
+Lemma 5.2. These domains are eﬀective ﬁnite complete lattices. Weakening preserves
+joins and meets.
+Proof. At base type use ﬁnite products of bits and powersets. At an arrow, the lower-
+type domains are already available. Enumerate all ﬁnite tables and retain the monotone
+natural ones. Pointwise joins and meets preserve monotonicity and (N), since weakening
+is a coordinate projection and preserves lower-type joins and meets. The all-bottom and
+all-top families satisfy the same equations. This proves both the inductive construction
+and the lattice assertions.
+
+   For each possible source head f , output type τ ∈ K, and context Γ, use a monotone
+marked-constructor table
+                                      Γ ⃗
+                                    Mf,τ (b, E) ∈ DτΓ .
+The base tuple has f ’s original declared types. The extra argument E is a down-set of the
+ﬁnite disjoint union of the typed domains at Γ. Require coherence
+                         Γ ⃗             ∆ (⃗                     )
+                        Mf,τ (b, E)|∆ = Mf,τ b|∆ , ↓ {a|∆ : a ∈ E} .                     (C)
+
+The coherent monotone families form another ﬁnite complete lattice by the pointwise
+argument. Base positions and multiplicities are retained. Extras use a down-set because
+the rules select from them but never count their occurrences or use their order in a status
+test.
+    For clarity, permutation or repetition of extras already preserves derivability syntacti-
+cally. Induct on a ﬁnite derivation: Select ﬁnds the corresponding occurrence, FAbs ap-
+pends the same fresh variable, and Copy/Stat inspect only the unchanged base list. The
+remaining rules transport child proofs. This observation explains the set representation;
+the adequacy proof below also proves that taking downward closure loses no comparison.
+
+5.2   Structural interpretation and the operator
+At a constructor family M , interpret a ﬁnite source term in an environment of abstract
+values. An undeﬁned result is interpreted by the entire bottom value, including availability
+and tuple tables. For a marked state (f, ⃗b, E) compute its weak observation set by the
+following four positive tests, ﬁrst weakening to the observation’s context.
+  1. Select a base value or an element of E, choose a compatible suﬃx decomposition,
+     and apply its one full tuple table to retyped M -values of the same owner. Inspect
+     the resulting weak target bit.
+  2. For Copy, test the strict head precedence and the weak bits of the retyped whole
+     owner against all target arguments.
+  3. For Stat, test equivalent heads, the ﬁnite occurrence multiset witness on ⃗b, and the
+     same whole-owner weak bits.
+
+                                               10
+   4. For FAbs, open the observed lambda at a fresh port, weaken the base and extras,
+      and add the port value to the extra down-set.
+Set availability to true and set both the weak and strict ﬁelds equal to this newly computed
+weak set. The strict equality records m(P ) = P ; no strict bit is created without a weak
+rule witness from the previous approximation. The full tuple table appends the entire
+tuple to E and consults M at the resulting output type.
+    For an ordinary head, weak bits arise from Fun or from its marked counterpart; strict
+bits are the weak bits of that counterpart. Nonempty tuple tables mark its head and
+append all arguments simultaneously. A literal variable has its matching weak bits, no
+strict bits and undeﬁned nonempty tuple tables.
+    A lambda has weak and strict bits against lambda observations given by the corre-
+sponding opened body ﬁelds. To calculate a tuple table, scan its original lambda spine and
+record consumed binders as protected. When arguments remain at a protected-variable
+head, return bottom. At a functional head append every remaining argument at once. An
+unprotected free variable supplied by the abstract environment uses its recorded full tuple
+table. If no argument remains, interpret the residual term under the updated environment.
+Bound renaming uses fresh names outside the ﬁnite free-name and port sets; it introduces
+no new observation context.
+
+Lemma 5.3 (Structural interpretation). Interpretation and this original-spine helper are
+monotone and commute with weakening. Interpretation respects capture-avoiding substi-
+tution. For environments interpreting concrete substitutions, and at a ﬁxed point of the
+constructor operator of Lemma 5.4, the helper interprets full application of the resulting
+substituted source, including its undeﬁned cases. The ﬁxed-point hypothesis is needed: at
+the bottom family the helper’s output for an ordinary successor applied to a covered ground
+variable diﬀers from the interpretation of that application. This is not a claim that a
+previously undeﬁned application remains undeﬁned under free substitution.
+
+Proof. Induct simultaneously on the source and its original-spine helper. A variable uses
+its assigned natural value; a protected-variable call with remaining arguments is constantly
+bottom. At a head use monotonicity and (C). At a lambda, fresh renaming and the
+extended environment reduce the claim to its original body. Matching bits against lambda
+observations remain independent of tuple behavior.
+    If a tuple ends within the original lambda spine, the two calculations are ordinary
+simultaneous substitution. Otherwise a protected bound variable blocks both calculations;
+an unchanged functional head gives the same mark, retyping and appended tuple. An
+unprotected free variable is ﬁrst replaced by its substitution image, whose full table records
+that image’s original spine. Thus this case may succeed even when the unsubstituted
+variable’s call would fail. Naturality is (N) in that variable case and (C) at a constructor.
+All uses of function tables are on the entire remaining tuple; no unconditional currying
+equation is used.
+
+   The preceding equations deﬁne an operator F on the ﬁnite constructor lattice.
+
+Lemma 5.4. F is a monotone endomap of the coherent natural families. Its iteration
+from bottom reaches the least ﬁxed point in ﬁnitely many steps.
+
+Proof. Every rule test is positive in weak and strict bits. A multiset test asks for a ﬁ-
+nite occurrence assignment with positive premises, so adding bits preserves an existing
+witness. Monotone tuple application, weakening and downward closure preserve this prop-
+erty. Copying a computed weak set into the strict ﬁeld is also monotone.
+
+                                             11
+   At an extension ∆, the observation equations consult only weakened inputs and M ∆ .
+Tuple outputs respect coherence because
+                                                  (           )
+                            ↓ (E ∪ {vi })|∆ =↓ E|∆ ∪ {vi |∆ } ,
+
+where weakening of a down-set means downward closure of its image. Both inclusions
+follow from monotonicity of weakening and the presence of the original image generators.
+This proves (N) and (C) for the new family. Finiteness now gives eﬀective stabilization of
+the ascending bottom iteration.
+
+5.3   Adequacy
+Theorem 5.5 (Exact observation semantics). At the least ﬁxed point, a weak or strict
+observation bit is true exactly when its corresponding ﬁnite recursive judgment is derivable.
+
+Proof. For soundness relate an abstract value a at Γ to a concrete typed source q with
+FV(q) ⊆ V ∪ Γ. At every extension, all weak and strict bits must be genuine ﬁnite proofs
+from q. Every full tuple table must send related concrete arguments to a value related
+to their exact special-application result. Only bottom relates to an undeﬁned result. By
+type induction this relation is downward closed; bottom relates to every permitted deﬁned
+term.
+     Prove by stage induction that each constructor approximation preserves this relation
+on related base arguments and extra down-sets. At bottom there are no bits. For a new
+Select bit, a selected base value has its given concrete argument. A selected extra value
+lies below the abstract value of an actual extra and therefore relates to that same concrete
+extra. The full tuple property supplies the literal Select premise. The head clauses use
+their displayed concrete premises; in particular Stat’s strict bits are genuine proofs of the
+present strict relation. FAbs uses the fresh port and the opened source in the enlarged
+context. The tuple output is a concrete marked owner with all arguments appended. The
+monotonicity, weakening and substitution clauses of Lemma 5.3, which hold at every stage,
+supply interpretation of ordinary heads, lambdas, and substitution environments. Its full-
+application clause requires a ﬁxed point and is not used in this stage induction: soundness
+at each ﬁnite stage uses the hereditary relation above on whole tuples, and full application
+is invoked only at the stable family, for completeness.
+    The new marked strict bit is justiﬁed by the same already constructed weak proof
+P ⋆ u as its weak bit and the equation m(P ) = P . One application of Strict therefore
+supplies it. This reasoning also lifts through every initial lambda. It uses no composition
+or well-foundedness premise. Thus every ﬁnite stage, and hence the stable stage, is sound.
+     For completeness induct jointly on ﬁnite weak, strict and list derivations. Var, Abs and
+Fun are the structural equations. Put inserts the marked weak bit into the ordinary weak
+ﬁeld. Copy, Stat and FAbs are exactly their positive equations. Select uses the exact full
+tuple table; every actual extra occurs in its downward closure. Lemma 5.1 retains every
+requested observation. For Strict, its shorter weak premise appears by induction. At the
+ﬁxed point the strict ﬁeld of q is exactly the weak ﬁeld of m(q) when marking succeeds,
+and is empty otherwise: verify this down the initial lambda spine, using the ordinary-head
+equation, the persistent marked equation, and the empty variable case. This supplies the
+strict bit, including when its source already contains marks.
+
+Theorem 5.6 (Decidability). Both ⋆ and ⋆ , and therefore c , c , are decidable on all
+ordinary ﬁnite inputs.
+
+
+
+                                             12
+Proof. Construct the ﬁnite domains and coherent constructor lattice, iterate to its least
+ﬁxed point, interpret the source at the empty port context, and inspect the target’s weak
+or strict bit. Theorem 5.5 gives both directions of correctness, and Lemma 5.4 gives
+termination. Add the ﬁnite literal-support inclusion test for conﬁnement. The algorithm
+allows functional free variables and arbitrarily high ﬁnite types. It requires no generated-
+source size bound, search for an ordinary intermediate term, or transitive-closure oracle.
+
+
+
+6     A numerical simulation and the individual upper bound
+Persistent symbolic marking must not become a numerical identity step. We simulate each
+reuse by decreasing a ﬁnite label. The argument follows the computability architecture of
+numbered higher-order path orderings [1, Section 5.3], with that additional decrease made
+explicit. It proves well-foundedness independently of the composition theorem.
+
+6.1    One ﬁnite arithmetic universe
+Fix a ﬁnite subtype-closed set S and the ranked signature F. The auxiliary syntax has
+variables, lambdas, bottom ⊥τ , ordinary heads, numbered heads fτk (⃗b; ⃗e) for k ∈ N, and
+a separate ordinary auxiliary application QU . An ordinary head has label ω. Auxiliary
+application is distinct from the literal original binary head @σ,τ .
+     Every node and binder type lies in S. In addition, every head’s original result type and
+all original base-argument types lie in S, even when a numbered head has been retyped.
+These restrictions give ﬁnitely many possible native and application heads. Ranked heads
+belong to the ﬁxed ﬁnite signature. An ordinary term is in this universe whenever its
+literal support is contained in S.
+     Use de Bruijn bound syntax and globally typed free names (τ, i), where τ ∈ S and
+i ∈ N. All ﬁnite contexts and their extensions are represented in this one arithmetic carrier.
+Fresh opening chooses a name outside a ﬁnite set. There is no application of a theorem
+about one ﬁxed context to unrepresented later context extensions.
+     Write Pρk = fρk (⃗b; ⃗e). The raw auxiliary reduction ⇝ has the following root rules,
+always with the displayed types and head-window conditions.
+    1. An ordinary f (⃗b) reduces to f k (⃗b; ∅) for any ﬁnite k.
+    2. Pτk+1 ⇝ Pτk .
+    3. If a base or extra argument q has type ρ1 → · · · → ρn → τ , then
+
+                                       Pτk+1 ⇝ qPρk1 · · · Pρkn .
+
+       The right side uses ordinary auxiliary application.
+                                                             k+1
+    4. If f > g and g belongs to the ﬁxed head window, then Pres(g) reduces to the ordinary
+       g-head whose base arguments are the appropriately retyped copies P k .
+    5. If f ≈ g, g lies in the same window, and the base list of g(⃗c) is a primitive strict
+       replacement of ⃗b as deﬁned below, then Pres(g)
+                                                k+1
+                                                       ⇝ g(⃗c).
+        k+1 reduces to λx : σ.f k (⃗
+    6. Pσ→τ                    τ b; ⃗e, x) with fresh opening.
+    7. (λx.Q)U ⇝ Q[x := U ], and every nonbottom Q : τ reduces to ⊥τ .
+
+
+                                              13
+Close these rules under lambda bodies and under each base and extra argument of an
+ordinary or numbered head. Auxiliary application has function-side closure only: Q ⇝ Q0
+gives QU ⇝ Q0 U . It has no argument-side closure.
+    For primitive replacement, a mark decrease passes through a common initial lambda
+spine and either changes an ordinary head’s label ω to a ﬁnite label, or changes a ﬁnite
+leading label k to l < k. It leaves the head, arguments, extras and output type ﬁxed.
+Variables, bottoms and auxiliary applications cannot be marked this way. Every mark
+decrease is a nonempty raw path. A primitive multiset replacement retains identical
+occurrences, removes a nonempty source part, and inserts ﬁnitely many mark decreases
+of removed occurrences. Deletion is allowed. In particular label zero cannot be marked
+again.
+    Quotient by the congruence that replaces equivalent heads and permutes their permit-
+ted base arguments, preserving types, labels, lambda shape and extra order. Its classes
+are ﬁnite and eﬀectively enumerable in the ﬁxed head window. We may use least-code
+representatives. Let RS be the positive-path relation induced by ⇝ on these classes. Both
+relations are arithmetic: ﬁnite raw paths and ﬁnite equivalence witnesses are numerical
+certiﬁcates.
+
+6.2   Accessibility in one positive inductive deﬁnition
+Lemma 6.1 (Arithmetic accessibility). For each ﬁxed S, F, the theory ID1 proves acces-
+sibility of every well-typed auxiliary term under RS .
+
+Proof. Use two positive arithmetic operators, with typedness included:
+
+ I(Q) ←→ ∀Q0 (QRS Q0 ⇒ I(Q0 )),          J(M ) ←→ ∀M 0 (M DM(RS )M 0 ⇒ J(M 0 )). (A)
+
+Here DM(RS ) is ordinary strict ﬁnite multiset replacement, retaining identical occurrences
+and replacing removed ones by RS descendants. Neither clause refers to the other’s in-
+ductive predicate. Disjoint numerical tags combine them into one positive arithmetic
+deﬁnition. The I-stages of that deﬁnition equal the standalone accessibility stages, since
+its clause never consults the J tag.
+    For each of the ﬁnitely many types in S deﬁne, by external recursion on type,
+
+               Co (Q) = I(Q),      Cσ→τ (Q) ⇐⇒ ∀U (Cσ (U ) ⇒ Cτ (QU )).                (T)
+
+Each is a ﬁrst-order formula in the language with I; no further inductive deﬁnition is
+introduced at an arrow. Quantiﬁcation over computable typed arguments abbreviates a
+ﬁnite disjunction over S.
+    We give the computability facts used in the constructor induction. Joint induction
+on type proves that a non-lambda is computable whenever all its direct reducts are com-
+putable; that variables and bottoms are computable; that computability is preserved by
+⇝ and RS ; and that computability implies I. At base type, closure of (A) and transitivity
+of positive paths give the assertions. At an arrow, QU has no top beta step when Q is not
+a lambda. Apart from bottom its reducts reduce the function Q, so codomain induction
+applies. Bottom and variable applications are handled by this same neutral argument.
+Function-side closure gives downward closure of (T).
+    For the implication from computability to I at an arrow, apply the term to a fresh
+computable variable x. Every positive path QRS Q0 gives QxRS Q0 x. Induction on I(Qx)
+therefore proves I(Q): all descendants Q0 inherit the corresponding strictly smaller acces-
+sibility premise.
+
+                                            14
+    The lambda fact is also needed. Suppose every computable instance V [x := U ] is
+computable. Substituting a fresh variable ﬁrst gives I(V ). Induct on this accessibility
+while retaining the universal instance premise. The direct reducts of (λx.V )U are its given
+beta instance, a function-side body reduct, or bottom. For a body reduct, substitution
+takes a raw step to a raw path or equality; the only possible loss of a step is harmless,
+as when a variable-to-bottom step becomes bottom-to-bottom. Mark decreases commute
+with substitution because their leading labels remain unchanged. Downward closure and
+the induction hypothesis therefore make every reduct computable. The neutral argument
+gives the application and hence the lambda. All statements respect the ﬁnite equivalence
+quotient.
+    Next prove that accessibility of ﬁnitely many members implies J of their multiset.
+First prove closure of J under multiset union by outer J-induction on one component and
+inner J-induction on the other. Label removed occurrences by their component of origin
+and assign each new occurrence to a removed dominator. The target splits into two com-
+ponents, each unchanged or decreased, with at least one decreased. The nested induction
+and downward closure supply its J-membership. Now I-induction on Q gives J({Q}):
+any replacement consists of ﬁnitely many descendants Qi , the induction hypothesis gives
+each J({Qi }), and ﬁnite union gives the replacement’s membership. Another ﬁnite union
+proves the assertion for arbitrary accessible member multisets.
+    Finally prove that a constructor with computable arguments is computable by the
+lexicographic induction
+
+              (head class, base multiset, label in N ∪ {ω}, extra multiset).             (L)
+
+Use ﬁnite induction on head classes, J-induction on the base list, ordinary induction on
+ﬁnite labels followed by the ω case, and J-induction on extras. Every earlier invariant
+quantiﬁes all later parameters, including the output type and the ﬁnite typed extra list.
+These are ﬁrst-order formulas in the language of ID1 .
+    The neutral lemma reduces this assertion to its direct reducts. Ordinary marking
+decreases ω to a ﬁnite label, and the added lowering rule strictly decreases a ﬁnite label.
+Select applies a computable selected argument to computable lower-label self-copies. Copy
+ﬁrst obtains those copies and then uses a smaller head class; its target label may reset to ω
+because the ﬁrst component has decreased. In the multiset rule, every inserted argument
+is a positive mark-decrease descendant of a removed one. Downward closure makes it
+computable, and the base multiset decreases under DM(RS ). This earlier decrease again
+permits the outer label to reset to ω. Abstraction creation decreases the label before adding
+a fresh extra, and the lambda fact applies to every computable substituted extra. A base
+or extra argument reduction decreases its corresponding multiset. Bottom is computable.
+These exhaust the rules.
+    Structural induction under a computable substitution now makes every auxiliary term
+computable and hence accessible. All syntax, typing, paths, multiset assignments and
+invariants used above are arithmetic in the one ﬁxed universe, so this is an ID1 proof of
+the stated individual memberships.
+
+6.3   Finite budgets and preservation of the universe
+A symbolic marked term is S-admissible if its node and binder types and every head’s
+original declaration lie in S. Ordinary endpoints are admissible for S = Ty(s) ∪ Ty(t).
+
+Lemma 6.2 (Locality). Every term in a ﬁnite weak or strict derivation with S-admissible
+endpoints, and every numerical intermediate constructed below, is S-admissible.
+
+                                             15
+Proof. Induct over the actual comparison and occurrence-list derivations. Var and match-
+ing introduce no type. Abs opens at the given binder type. Put and Strict change only
+the mark. FAbs appends the domain of the existing outer arrow and uses its codomain.
+    For Select, each supplied domain and every successive arrow suﬃx is a subtype of
+the selected argument’s type. A self-copy retains its original head declaration. The full
+application consumes original lambdas, substitutes admissible copies, and possibly marks
+a residual head and appends those copies. Induction on that literal operation introduces
+no new type or head. This establishes admissibility of the continuation source before its
+derivation induction is applied.
+    Copy and Stat retype only to actual target-argument types. Their new target head is
+present in the endpoint and therefore satisﬁes the head-window guard. Their occurrence
+witnesses use actual endpoint arguments. This proves the symbolic assertion.
+    Numerical realization retains this typed shape. Lowering and mark decrease change
+no declaration. Copy and multiset reset use the already admissible target head. Auxiliary
+Select applications and the lambdas created by the full-tuple helper have the domain
+and suﬃx types already checked above. Beta substitution, contexts and equivalent head
+permutations preserve the same window. Thus every constructed raw edge belongs to this
+single RS universe.
+
+    Write q ∼n Q when Q realizes the symbolic source q with the same typed shape,
+ordinary heads at label ω, and every marked head at some ﬁnite label at least n. The
+realization preserves base and extra lists, commutes with simultaneous substitution, and
+weakens to every smaller threshold. For an ordinary q there is a unique tr(q), available at
+every threshold.
+
+Lemma 6.3 (Full-tuple simulation). If qha1 , . . . , al i is deﬁned, suﬃciently high realiza-
+tions of q, ai reduce by a ﬁnite auxiliary path to a realization of that exact result at any
+prescribed lower threshold n. The helper spends at most l + 1 units beyond that threshold.
+
+Proof. Consume the same original lambda spine by beta steps, with the supplied argu-
+ments substituted in their common environment. If the tuple ends, this is the required
+result. Otherwise source deﬁnedness says that the original residual head is functional.
+Mark an ordinary head to a suﬃciently large ﬁnite label, or retain its available ﬁnite la-
+bel. For each remaining argument, create an abstraction and beta-contract it, thereby
+appending that argument while decreasing the label by one. There are at most l such
+decreases. Substituted old arguments retain their own thresholds. A protected-variable
+overapplication is undeﬁned in the source and is never a premise. All helper types remain
+in the window by Lemma 6.2.
+
+Lemma 6.4 (Positive simulation). For every ﬁnite weak derivation q ⋆ t in a ﬁxed
+window there is a computable ﬁnite budget b such that every q ∼b Q reduces, possibly by
+an empty path and modulo ﬁnite equivalence, to tr(t). For a strict derivation the budget
+can be chosen so that the path is positive. Consequently, for ordinary conﬁned endpoints,
+
+                             s c t    =⇒     tr(s)RTy(s) tr(t).
+
+Proof. All original targets are ordinary by Lemma 4.1. Induct jointly on the ﬁnite com-
+parison and list witnesses, taking maxima of their ﬁnitely many required budgets.
+   Var requires no step. Abs lifts a body path; Fun performs child paths inside base
+arguments and uses the ﬁnite head/permutation equivalence. Put chooses a ﬁnite leading
+label above its child’s budget. Select reserves one unit for the Select rule, the full-tuple
+
+
+                                             16
+cost of Lemma 6.3, and the continuation budget. FAbs reserves one unit and lifts its body
+path. Copy reserves one unit, builds its ordinary target from lower-label self-copies, and
+performs the ﬁnite child paths in its arguments.
+    For Stat retain the speciﬁed source occurrences unchanged in the intermediate target.
+Each inserted occurrence has a strict premise, hence a deﬁned mark and a shorter weak
+derivation from that mark. If its numerical source argument is ordinary, choose an ω-to-
+ﬁnite mark above the child budget. If it is already numbered, reserve an additional unit
+and strictly lower the ﬁnite label. Under initial lambdas use the same context step. These
+are exactly the permitted primitive replacements. The numerical multiset rule builds an
+ordinary target whose retained arguments then follow their weak paths and whose inserted
+arguments follow their marked weak paths.
+    For Strict itself perform this same nonempty mark decrease on its source before follow-
+ing its weak premise. At a symbolically already-marked source the symbol stays the same
+but its ﬁnite numerical label strictly decreases. This makes the simulated path positive.
+Label zero is never reused because the budget reserves the needed unit.
+    All choices depend only on the ﬁnite proof certiﬁcate. Locality keeps every interme-
+diate in the original endpoint window. For ordinary s, tr(s) has only ω labels and meets
+every ﬁnite budget. Conﬁnement makes that window precisely Ty(s). The marked-target
+auxiliary relation of Appendix A is not part of this simulation; its reﬂexive marked strict
+judgments are never interpreted as positive paths.
+    We use the following published ordinal-analysis input. For a positive arithmetic in-
+ductive operator, every individual membership atom provable in ID1 has inductive norm
+strictly below the Bachmann–Howard ordinal. With stages beginning at the operator ap-
+plied to the empty set, the norm for the accessibility operator is exactly descending rank
+[2, Deﬁnitions 6.3.1, 6.3.5 and 9.1.2, Lemma 6.5.2, Theorems 9.5.5–9.5.6].
+Theorem 6.5 (Well-foundedness and individual bound). The conﬁned strict relation is
+well founded, and rkc (s) < BH for every ordinary term s.
+Proof. Every descendant of s remains in S = Ty(s). Lemmas 6.1 and 6.4 exclude an
+inﬁnite strict chain. Their positive-edge simulation gives
+                                    rkc (s) ≤ rkRS (tr(s)).
+The arithmetic accessibility proof supplies an ID1 proof of the individual I-membership
+of tr(s) in this ﬁxed window. The tagged I component has its standalone accessibility
+norm. Applying the published norm theorem yields rkRS (tr(s)) < BH, as required. No
+transitivity assumption about the symbolic comparison is needed in this argument.
+
+
+7     Native terms with coﬁnal lower ranks
+For a closed native term t : A, let rA (t) be its rank in the restriction of c to closed native
+terms of that same type. These ranks are countable by well-foundedness and countability
+of syntax. Restriction cannot increase rank. The lower construction uses these ranks
+themselves, without a rank borrowed from the auxiliary numerical system.
+
+7.1   A carrier inside literal T
+Fix closed native terms P, K : B → B and U : B with K ⋆ P and Ty(P ) ⊆ Ty(K). Put
+H = o → B → B, F = λn : o.K and
+                         W = RB 0F U,        U1 = RB 0,    U2 = U1 F.
+
+                                              17
+For any required result type ρ deﬁne proof intermediates
+
+                               Qρ = @⋆ρ (U2 , U ),
+                              C2,ρ = @⋆ρ (U1 , F ; QB ),
+                              C1,ρ = @⋆ρ (RB , 0; C2,H , C2,B ),
+                              C0,ρ = (RB )⋆ρ (; C1,o , C1,H , C1,B ).
+
+They are marked comparison terms, not additional native constructors.
+
+Lemma 7.1 (Native carrier). W c U , and W c T implies W c P T for every ordinary
+closed T : B carrying the stated support guard.
+
+Proof. Select the second base argument of QB = m(W ) to obtain U . For the second
+assertion, the hypothesis is a weak proof from QB to T . Select the extras C1,B , C2,B , QB
+in turn to preﬁx that proof by a derivation from C0,B .
+    To derive the other Copy premise, start from C0,B→B . Select its extra C1,H with one
+self-copy of type o; this appends that copy to the marked C1 owner. Select its original
+C2,H extra with one further self-copy, and then its original base argument F = λn.K with
+one self-copy. The result is literally K, since n is unused. Append the given weak proof
+from K to P . Copy at RB > @ now constructs P T from these two whole-source premises.
+    Three outer Select preﬁxes carry this proof back to QB . They select U2 , U1 , RB with re-
+spectively one, two and three simultaneous copies at their displayed types. Strict marking
+gives W c P T . The support of T is contained in that of W by hypothesis; the support
+of P occurs through K, and the ﬁnal application adds only B, B → B, already present.
+Thus every comparison is conﬁned. No composition theorem is used.
+
+    Let the semantic base type be ι, interpreted as the countable ordinals, and translate
+it to the actual type σ = o → o. Translate arrows homomorphically. Deﬁne erasable
+templates
+                       Eι (i) = i,    EA→D (i) = λx : |A|.ED (i).
+For B = |A|, η = B → B, and ﬁxed P : η, U : B, put
+
+              Ki = ((λa : η.λb : η.a)P )EA→A (i),          Wi = RB 0(λn : o.Ki )U.
+
+Lemma 7.2 (Indexed carrier). Wi c U , and i c j implies both Wi c Wj and Wi c
+P Wj .
+
+Proof. First Ki c P has a direct proof. Mark the outer application and select its ﬁrst
+base argument with one self-copy. The result is the marked inner application retaining
+P as its second base argument. Select P with an empty tuple. Since P is a subterm,
+conﬁnement also holds. Strict inclusion supplies the weak hypothesis of Lemma 7.1.
+    The context deﬁning Wi contains i in its erasable argument. Context stability therefore
+gives Wi c Wj from i c j. Apply the carrier lemma to that target to get Wi c P Wj .
+The common context contributes the same types; the support of j is contained in that of i.
+The ﬁnal application uses only types already present. The selector proof did not compose
+beta reductions.
+
+
+
+
+                                                18
+7.2    Rank realization and full-preﬁx iteration
+Semantic arrow types contain all set functions of the indicated types, not only monotone
+ones. Countable suprema are pointwise at arrows. For closed actual terms deﬁne
+
+                                    t |=ι α ⇐⇒ rσ (t) ≥ α,
+
+and let t |=A→D f mean that for every semantic x : A and every closed u |=A x, the
+ordinary application tu realizes f (x).
+
+Lemma 7.3 (Realization closure). Realization passes from a strict predecessor to the term
+it precedes: if t c u and u realizes a value, then t realizes it. It is downward closed in its
+semantic value, with pointwise order at arrows. If one ﬁxed term realizes every member
+of a nonempty countable family, it realizes their pointwise supremum. The typed lambda
+fundamental lemma holds for these realizers.
+
+Proof. Induct on the semantic type. At ι, use the rank inequality for a strict edge and
+the deﬁning property of ordinal supremum. At an arrow, apply the induction hypotheses
+to each realizing argument; context stability gives tv c uv from t c u. The other
+assertions are pointwise. For the lambda lemma, its application beta-reduces strictly
+to the substituted body, so strict predecessor closure transports the body’s realization
+backward. An induction on the number of beta steps permits any ﬁnite sequence.
+
+   The closed native iterator is
+                                             (                                         )
+            IA = λi : σ.λp : η.λu : B. RB 0 λn : o.((λa : η.λb : η.a)p)EA→A (i) u.
+
+For an arbitrary semantic f : A → A deﬁne
+
+        f 0 (x) = x,    f β+1 (x) = f (f β (x)),        f λ (x) = sup f ξ (x)   (λ > 0 limit).   (I)
+                                                                  ξ<λ
+
+Theorem 7.4 (Native ﬁnite-type iteration). IA realizes (α, f, x) 7→ f α (x) with convention
+(I), even when f is not monotone.
+
+Proof. Fix closed realizers P |= f and U |= x. For each closed index i : σ, prove that the
+single term Wi realizes every orbit value xβ = f β (x) for β ≤ rσ (i). Use outer well-founded
+induction on rσ (i) and inner induction on β.
+    At zero, Wi c U supplies the conclusion. If β = γ + 1 ≤ rσ (i), the rank equation
+gives a closed native j with i c j and rσ (j) ≥ γ. Otherwise all successor ranks would be
+at most γ, contrary to rσ (i) ≥ γ + 1. The outer induction makes Wj realize xγ . Hence
+P Wj realizes f (xγ ), and Wi c P Wj transports that realization to Wi .
+    At a nonzero limit the same Wi realizes every earlier xξ . There are countably many
+earlier stages. The supremum clause of Lemma 7.3 gives xβ . This uses the entire preﬁx;
+a coﬁnal subsequence would not suﬃce for an arbitrary nonmonotone orbit.
+    If i |= α then α ≤ rσ (i). Finally transport the realization backward through the ﬁnitely
+many beta steps from IA iP U to this carrier. All ranks and edges are those of the closed
+native conﬁned relation.
+
+7.3    Explicit ordinal operations and published calibration
+Let Z = λz : o.z : σ and deﬁne
+
+                              s = λa : σ.((λu : σ.λv : σ.u)Z)a.
+
+                                                   19
+Z realizes zero. The body of sa lies strictly above a by outer-argument Select, so beta
+transport makes s realize right successor. Put
+                              Cap(P, U ) = RB 0(λn : o.P )U.
+The same carrier is strictly above every ﬁnite P k U , by induction using Lemma 7.1. Con-
+sequently w = Cap(s, Z) realizes ω.
+   Writing I = Iι , deﬁne the following closed abbreviations:
+                               add = λa b.I b s a,
+                               mul = λa b.I b (λx.add x a) Z,
+                               one = sZ,
+                              pow = λa.I a (λx.mul x w) one,
+                                ﬁx = λf z.I w f (sz).
+Their variables have the unique indicated ordinal-realizer types. They realize, respectively,
+α + β, αβ, 1, ω α , and f ω (ζ + 1). The formulas specify the order of the noncommutative
+operations: multiplication iterates addition on the right, and exponentiation iterates right
+multiplication by ω. Let Next = ﬁx pow, realizing the function that takes ζ to the least
+epsilon number above it.
+    Put A0 = ι and Al+1 = Al → Al . The ﬁnite-type extractors of Simmons [3, Defs. 2.10–
+2.14] are                                 (                    )
+                     Bl hhl · · · h1 = Fix λα. hα hl · · · h1 0 , Bl : Al+2 .            (B)
+They have actual closed native realizers. For l = 0, the inner body is Iι α h Z. For l ≥ 1,
+it is
+                                 (IAl α h hl )hl−1 · · · h1 Z.                        (BT )
+Preﬁx the corresponding typed lambdas and use ﬁx for Fix. The terminal Z is present in
+every case. The iterator theorem and the lambda fundamental lemma verify the realiza-
+tion of (B). All names here abbreviate ﬁnite expressions in the original native constants,
+lambdas and applications.
+    We state the published calibration precisely. Let Ω be the ﬁrst uncountable ordinal, set
+a0 = 0 and an+1 = Ωan , and let Λ = supn an = εΩ+1 . Simmons’s ﬁnite-type iteration uses
+exactly the full-preﬁx pointwise convention (I), on the full function spaces. His helpfulness
+theorem for every Bl is supplied in [4, Theorem 5.10], completing the hypotheses used in
+[3, Theorem 6.1 and Corollary 6.2]. For the Veblen base pair put
+                         NB = B1 B0 Next,          ϵB = Γ0 = NB (ω).
+The displayed identity following [4, Lemma 6.6] gives the last equality. The resulting
+sequence
+                 ∆0 = Γ0 , ∆1 = NB Γ0 , ∆l+2 = Bl Bl−1 · · · B0 NB Γ0              (D)
+satisﬁes ∆n = ψB (an ) by the cited calibration. Here ψB is the Veblen-hull collapse, not
+the arithmetic-hull collapse attached to (Next, ε0 ).
+    For completeness, the hypothesis called tameness in that calibration holds for the
+displayed towers: their recursive coeﬃcient norms are at most one, whereas every value in
+the critical base sequence is at least Γ0 > 1. This is the actual inequality needed in the
+proof; no assertion that a critical ordinal is ﬁnite is used.
+    Replace the operations in (D) by their native realizers and call the resulting closed
+terms tn . Each has actual outer type σ = o → o, and
+                                     rσ (tn ) ≥ ψB (an ).                                (R)
+The native syntax alone supplies these witnesses.
+
+                                              20
+7.4   The endpoint is the same Bachmann–Howard ordinal
+We record why the tower values are coﬁnal at the endpoint used for the upper bound. In
+the Veblen convention, an NB -critical ordinal is an orbit value NBα (Γ0 ), not a ﬁxed point of
+the strictly inﬂationary function NB . These criticals are closed under countable increasing
+suprema. Section 5 of [3] characterizes ψB (ξ) as the least such critical θ for which
+
+                            η < ξ,   |η| < θ    =⇒     ψB (η) < θ.                         (P)
+
+The coeﬃcient norm is recursively the maximum of the countable coeﬃcients in the base-Ω
+representation and of the norms of its exponents. In particular |an | ≤ 1. The Veblen-hull
+endpoint ψB (εΩ+1 ) is the BH of the inductive-norm calibration [2, Sections 9.4–9.5].
+
+Lemma 7.5 (Tower coﬁnality). supn ψB (an ) = ψB (Λ) = BH.
+
+Proof. Let θ = supn ψB (an ). For n < m, the norm bound |an | ≤ 1 < ψB (am ) and (P) give
+ψB (an ) < ψB (am ). The countable supremum is therefore an NB -critical ordinal.
+    If η < Λ and |η| < θ, choose n large enough that both η < an and |η| < ψB (an ).
+Such a common index exists by the two increasing coﬁnal sequences. Applying (P) at
+an gives ψB (η) < ψB (an ) ≤ θ. Thus θ satisﬁes the endpoint clause, and its least critical
+solution obeys ψB (Λ) ≤ θ. Conversely (P) at Λ applies to each an , since |an | ≤ 1 <
+ψB (Λ), and gives ψB (an ) < ψB (Λ). Take their supremum. This uses the deﬁning clause
+of this particular collapse; it does not assume monotonicity for some diﬀerent collapse
+convention.
+
+Theorem 7.6 (Exact descending height). The descending height of c is BH, already
+coﬁnally witnessed by closed native T terms of outer type o → o.
+
+Proof. The realizers (R) and Lemma 7.5 give the lower bound for the restriction to closed
+native terms. Its ranks are bounded by the ranks in the full ordering. Theorem 6.5 bounds
+each individual full rank below BH. Taking the supremum of ranks plus one gives equality.
+No individual term has been assigned rank BH.
+
+
+8     Conclusion and scope
+The preceding results prove Theorem 1.1: structural stability and composition are estab-
+lished in Theorem 4.6; Theorem 5.6 decides the same pair; Theorems 4.7 and 4.9 give its
+two rewriting interfaces; and Theorems 6.5 and 7.6 establish the matching ordinal bounds.
+    The type-support condition is local to each source. It permits arbitrary ﬁnite types
+in the input language, while keeping every descendant of one source inside one arithmetic
+accessibility universe. The native family used for coﬁnality ranges over unbounded ﬁnite
+type instances, which is consistent with every individual rank being strictly below BH.
+    The exact ﬁrst-order restriction concerns actual ranked constructors. It is not an
+uncurrying theorem for native D or R. The proof also ﬁxes multiset status throughout.
+Other status policies require their own composition and ordinal analyses.
+    The numerical comparison problem for Wilken–Weiermann assignments has diﬀerent
+inputs and a diﬀerent algorithm. No collapse-control choice, residue-table theorem or
+arithmetic quantiﬁer-elimination procedure is used in the construction of c , c . Those
+results can therefore be developed independently without changing this ordering.
+
+
+
+
+                                               21
+     Preparation and veriﬁcation. This manuscript was prepared with AI assistance and
+     presents hand proofs for the explicitly deﬁned persistent-mark relation. A complete formal
+     veriﬁcation of this relation and its ordinal calibration is not claimed. The motivating
+     marked-source obstruction concerns a particular earlier formalized presentation; it is not
+     a claim that Kop’s published theorem is false.
+
+
+     A     Composition through marked intermediate terms
+     This appendix proves composition for the relation actually deﬁned in Section 3. Auxiliary
+     comparisons may have marked targets; they will be eliminated when the ﬁnal target is
+     ordinary. They are not used as a well-founded relation. In particular, an already-marked
+     term is strictly comparable to itself in this auxiliary relation, so its strict part must not
+     be substituted for the numbered relation of Section 6.
+
+     A.1     The auxiliary rules
+     A preﬁx copy of Pτ = fτ⋆ (⃗b; ⃗e) is fρ⋆ (⃗b; ⃗e≤j ), where 0 ≤ j ≤ |⃗e| and ρ is its required output
+     type. The preﬁx is literal, including order and types. Write P + ⃗a for the same marked
+     owner with ⃗a appended to its extras.
+         The least ﬁnite-derivation pair e , e has all eight rules of Section 3, with the subscript
+     e in every premise, and the same persistent strict rule. It also has the following seven weak
+     rules. The base matching in In allows a permutation; its extra matching does not.
+       In From f ≈ g, a weak matching of the base occurrences, and an ordered, equal-typed
+          weak matching of the extras, infer
+
+                                                fτ⋆ (⃗b; ⃗e) e gτ⋆ (⃗c; ⃗
+                                                                         d).
+
+Marked1 If f > g and P , retyped as necessary, weakly dominates every base and extra argu-
+        ment of gτ⋆ (⃗c; d),                    ⃗
+                         ⃗ infer Pτ e g ⋆ (⃗c; d).
+                                        τ
+
+Marked2 Use the same conclusion and whole-source premises when f ≈ g and ⃗b > e ,e
+                                                                             mul     ⃗c.
+    Drop From P e t infer P + ⃗a e t, for any typed extra list.
+    Perm The source extras may be permuted, with each type attached to its term.
+  Copies If every entry of p⃗ is a preﬁx copy of P , then P + p⃗ e t implies P e t.
+PSelect The Select rule may use a tuple of preﬁx copies of its owner in place of the tuple
+        of whole-owner copies. The selected term remains an actual base or extra argument,
+        and its full original-spine call must succeed.
+     Every original derivation embeds in this pair. Structural induction using Var, Abs, Fun,
+     and In proves q e q for every marked or ordinary term.
+
+     A.2     A syntactic reﬁnement relation
+     We give explicitly the syntax relation needed to eliminate the extra rules. It is useful
+     because a staged special application can expose one of the copies substituted at an earlier
+     stage. This situation is a syntactic reﬁnement of the owner even when it is not one full
+     application of the initially selected term.
+         Deﬁne q # s by the following mutually inductive clauses. They are ﬁnite trees, not
+     a greatest ﬁxed point. Variables reﬁne only themselves; lambdas reﬁne componentwise;
+
+                                                        22
+ordinary heads have exactly the same symbol and positionwise reﬁning base lists. At a
+marked head,
+                                  fτ⋆ (⃗b; ⃗e) # fτ⋆ (⃗c; ⃗
+                                                          d)                      (S)
+holds if ⃗b # ⃗c positionwise and every typed occurrence d in d⃗ has one of two ﬁnite witnesses:
+  (i) an actual occurrence e of the same type in ⃗e with e # d;
+       ⋆
+ (ii) ftype(d) (⃗b; ⃗e) # d.
+The second alternative is a premise tree of smaller height in this mutual deﬁnition. No
+order or multiplicity matching of extras is required. Head equivalence is insuﬃcient in (S):
+the symbol itself is preserved.
+
+Lemma A.1 (Reﬁnement syntax). The relation # is reﬂexive and transitive. It commutes
+with renaming, opening, and simultaneous substitution by pointwise reﬁning environments.
+It preserves retyping of a marked root and reﬂects a successful partial mark:
+
+               q # s,      m(s) = s0   =⇒   m(q) = q 0 and q 0 # s0   for some q 0 .       (M)
+
+Suppose q # s and ai # bi in corresponding types. If sh⃗bi succeeds, then qh⃗ai succeeds and
+its result reﬁnes the result on the right.
+
+Proof. Reﬂexivity is induction on the term; a marked extra uses its own occurrence and
+the induction hypothesis. Transitivity is mutual induction on the right reﬁnement tree,
+simultaneously for bases and the two kinds of extra witness. In the existing extra case,
+invert the matching extra of the ﬁrst reﬁnement. If it was supplied by an existing oc-
+currence, compose the two smaller reﬁnements. If it was supplied by the whole owner,
+compose that smaller witness with the right extra witness. In the whole-owner case, apply
+the marked induction hypothesis at the requested retyping. The resulting extra witness
+again has exactly one of the two forms (i)–(ii). The variable, lambda, and ordinary-head
+cases just compose their components. This proves transitivity without any comparison
+judgment.
+     For two-environment substitution, induct over the same mutual syntax tree. A variable
+uses its environment witness; bound variables use a common fresh variable. Ordinary
+heads and marked bases retain their positions. An existing extra remains an existing
+substituted occurrence. A whole-owner witness is the corresponding smaller reﬁnement
+after substitution; the substituted owner is precisely the owner of the substituted extra
+list. Renaming and opening are instances of this proof. Retyping leaves every base and
+extra premise unchanged.
+     For (M), reﬁnement has the same root constructors on both sides. Descend through
+their common lambdas. An ordinary head is changed into the same marked head on both
+sides, with empty extras. Marked heads are unchanged by both marks. A variable on the
+right cannot have a successful mark.
+     For full application, follow the common original lambda spines. If the tuple stops within
+the spine, the two-environment substitution result applies. If it proceeds to a head, success
+on the right excludes a variable head. Corresponding ordinary or marked heads therefore
+remain, and the unconsumed arguments are appended on both sides. Their positionwise
+reﬁnements supply existing-extra witnesses. Old existing-extra witnesses remain valid
+after appending. In an old whole-owner witness, the enlarged source reﬁnes the old source
+by retaining only the old extras; compose this with that witness. All substitutions within
+old bases and extras have already been covered.
+
+
+
+                                              23
+   Several useful instances deserve to be stated. A marked owner reﬁnes itself with
+any extras omitted or permuted. It reﬁnes itself with any ﬁnite list of its preﬁx copies
+appended: the old extras use (i), and each appended preﬁx uses (ii) followed by the
+preceding omission instance. Conversely, an owner with more extras reﬁnes the original
+owner. These statements allow arbitrary typed multiplicities.
+Lemma A.2 (Two-stage preﬁx calls). Let ⃗a, ⃗b be lists of preﬁx copies of one marked owner
+P . Suppose
+                                  qh⃗ai = r,    rh⃗bi = w.
+Then either qh⃗a, ⃗bi = w, or P # w, at the output type of w.
+Proof. Follow the original initial lambda spine of q. When the combined tuple does not
+pass its end, ordinary simultaneous substitution composition gives the asserted equality.
+When it passes that end and the original residual head is functional, all remaining argu-
+ments are appended to that same head, again giving the equality.
+    The only remaining case is that the combined call exposes an original variable. A free
+variable cannot account for two successful stages: a still-unconsumed argument at such a
+variable would block the second stage. A bound variable can have received an argument
+from the ﬁrst batch. Its value is a preﬁx copy of P , hence a marked functional owner. The
+second call can act on that value. Its result is the chosen preﬁx copy, retyped, with a suﬃx
+of the later preﬁx-copy arguments appended. Every retained old extra is an existing extra
+of P ; every appended copy is reﬁned by a whole P . Clause (S) therefore proves P # w.
+This is precisely the case in which full and iterated unary application would disagree.
+
+A.3    Eliminating the auxiliary rules
+Lemma A.3 (Ordinary-target elimination). If q # s, s e t, and t is entirely ordinary,
+then q ⋆ t. The corresponding statements hold for the strict judgment, weak matching,
+strict multiset replacement, and replacement suppliers.
+Proof. Use mutual induction over the ﬁve ﬁnite comparison and list-judgment trees. Keep
+the reﬁnement witness arbitrary. In Var and Abs, inversion of reﬁnement gives the same
+variable or the two body witnesses. Fun uses the component induction hypotheses. Put
+uses (M). For Copy, retype the whole source witness and apply the induction hypothesis
+to each target argument; the head is unchanged. Stat also uses the multiset induction
+hypothesis. Opening commutes with reﬁnement, so FAbs follows from its body induction
+hypothesis and the same rule.
+    For either selection rule, let a be the selected argument of s. If it is a base, reﬁnement
+supplies an actual corresponding base b of q with b # a. If it is an extra, its witness either
+supplies such an actual extra b or says that the retyped whole q reﬁnes a. Every whole q
+copy reﬁnes the corresponding preﬁx copy of s: use q # s, then omit the unwanted extras.
+In the actual-argument case, Lemma A.1 gives a successful full call on b with whole q copies
+whose result reﬁnes the given selected result. Apply the continuation induction hypothesis
+and the original Select rule. In the whole-owner case, the same application lemma
+gives an owner with whole copies appended, reﬁning the selected result. The original
+owner reﬁnes this expanded owner by the instances following Lemma A.1. Transitivity of
+reﬁnement therefore lets the continuation induction hypothesis ﬁnish directly.
+    In Drop, the enlarged owner reﬁnes the owner in the premise by omitting its appended
+extras. In Perm it reﬁnes the owner with the premise order. In Copies, the unexpanded
+owner reﬁnes the expanded one by the preﬁx copy instance. Compose the supplied reﬁne-
+ment with this syntactic witness and use the smaller premise induction hypothesis. The
+
+                                             24
+conclusions of In, Marked1, and Marked2 are marked and so cannot occur at this
+ordinary-target weak judgment.
+   For a strict judgment, (M) gives the successful mark on the reﬁning source, and its
+weak premise is smaller. In the list judgments, keep the very same partitions and occur-
+rence maps, apply the weak or strict induction hypothesis at each occurrence, and retain
+nonemptiness of the removed list. These cases complete the mutual induction.
+
+Lemma A.4 (Compression of extras). Let P = f ⋆ (⃗b; ⃗e) and T = g ⋆ (⃗c; d)
+                                                                         ⃗ have the same
+output type. Suppose f ≈ g, the base lists have an auxiliary weak matching, and Ptype(d) e
+d for every target extra d. Then P e T .
+
+Proof. Let p⃗ have, in the order of ⃗ d, one whole Ptype(d) for each occurrence d. In ﬁrst
+compares f (⃗b; p⃗) with T . Drop appends ⃗e to this source; Perm moves ⃗e in front of p⃗.
+            ⋆
+
+Every entry of p⃗ is a full-preﬁx copy of f ⋆ (⃗b; ⃗e), so Copies discharges them and gives the
+assertion. No comparison composition is used.
+
+Lemma A.5 (Reﬁnement admissibility). For arbitrary targets,
+
+                              q # s,    s e t     =⇒   q e t.                            (A)
+
+The strict and three list-judgment analogues also hold.
+
+Proof. Repeat the mutual derivation induction of Lemma A.3, returning auxiliary judg-
+ments. All its original-rule, macro, selection, and strict constructions remain valid with a
+marked ﬁnal target. There are now three additional root cases.
+    For In, the source reﬁnement preserves the head and reﬁnes each base, so the base
+matching follows from the induction hypotheses. A source extra matched with a target
+extra d has either an actual-extra reﬁnement witness eq # es , or a whole-q witness. In
+the ﬁrst case the smaller matching induction hypothesis gives eq e d; zero-argument
+Select then gives q e d. In the second case the smaller hypothesis already gives q e d.
+Lemma A.4 reconstructs the full marked target with precisely its original extras.
+    For Marked1, transport each whole-source premise by the weak induction hypothesis,
+at its stated type, and reapply the rule. For Marked2, do the same and transport its
+strict multiset by the list induction hypothesis. This exhausts the extra cases. Persistence
+matters in the strict induction: a marked source is returned by its mark, so (M) applies
+there without requiring a fresh syntactic mark.
+
+Lemma A.6 (Marking transport). For all auxiliary terms,
+
+                  s e t =⇒ m◦ (s) e m◦ (t),       m◦ (s) e t =⇒ s e t.                 (T)
+
+If s e t and m(t) is deﬁned, then m(s) is deﬁned.
+
+Proof. For the second implication descend through a common initial lambda spine. At an
+ordinary head use Put; at a marked head or a variable spine the total mark is unchanged.
+A comparison whose source is a lambda can use only Abs; a comparison whose source
+is a variable is its Var comparison. This inversion justiﬁes the descent and also proves
+reﬂection of markability.
+    Prove the ﬁrst implication by mutual derivation induction. Fun becomes In with
+empty extras. Copy and Stat become, respectively, Marked1 and Marked2, with the
+same premises. Already-marked target rules retain their conclusions. Put uses idempo-
+tence. For either selection rule, its smaller continuation gives the marked selected result
+
+
+                                              25
+above the marked target. The second implication of (T) removes the mark from that
+selected result, so the same selection applies. Abs and FAbs use the body hypotheses;
+the extra-list macros lift their premise hypotheses. The strict and multiset cases use the
+same occurrence witnesses and (m◦ )2 = m◦ .
+
+A.4    Covariance of actual full applications
+Lemma A.7 (Two environments). If s e t and type-preserving environments γ, δ satisfy
+γ(x) e δ(x) for every variable, then sγ e tδ. The strict and list-judgment versions hold
+as well.
+
+Proof. Induct simultaneously over those judgments, with the environments arbitrary. A
+variable uses the supplied comparison; a binder extends both environments by the same
+fresh variable. Head rules preserve all their ﬁnite occurrence maps and use the correspond-
+ing induction hypotheses.
+    In a selection rule the successful source application, after γ, is exactly the original
+application result after γ. This is the one-way successful-application substitution identity
+from Deﬁnition 3.2. Whole and preﬁx copies become literal copies of the substituted
+owner. The continuation induction hypothesis has target tδ, so the same selection rule
+applies. FAbs uses lifted environments. The extra-list macros retain their list and preﬁx
+witnesses under γ. Finally, a successful mark commutes with substitution, including its
+identity case on a marked root. It supplies the strict induction step. Equal substituted
+terms do not collapse indexed occurrences.
+
+Lemma A.8 (Application covariance). Suppose q e s and ai e bi in the respective
+argument types. If sh⃗bi succeeds, then qh⃗ai succeeds and
+
+                                       qh⃗ai e sh⃗bi.                                   (C)
+
+Proof. First check the domains, before decomposing a full call. Failure is possible precisely
+when the tuple passes the original lambda spine and exposes an original variable. If a
+source has this form, inversion of its auxiliary comparison forces the identical lambda
+spine and variable on the target: only Abs and then Var are available. Thus right-hand
+full-call success implies left-hand full-call success, independently of the actual well-typed
+argument values.
+    We next prove the one-argument assertion by induction on q e s. The Var case is
+impossible. For Abs, apply Lemma A.7 to the body with a, b assigned to the consumed
+variable. Fun and In append a, b to their respective extra lists and use In. Put has the
+same applied source as its smaller marked-source premise. FAbs substitutes a, b for the
+fresh variable in its premise, again by the two-environment lemma.
+    In Copy or Marked1, the left application appends a. The old whole-source premises
+survive by Drop, and the new target extra b is dominated by selecting the new extra a
+and using a e b. Marked1 reconstructs the applied target. For Stat or Marked2,
+use Marked2 with the unchanged base multiset. In Drop and Perm, apply the induc-
+tion hypothesis and move the new argument past the old ﬁnite extra list using Perm.
+In Copies, apply the hypothesis to the expanded owner, move its copies after the new
+argument, and discharge them: each old preﬁx is still a preﬁx of the owner with the new
+argument appended.
+    It remains to check selection. Let P be its owner, v the selected argument, p⃗ its tuple
+of preﬁx copies, and vh⃗ pi = r its result, with r e s. Put Q = P + a, retyped as necessary.
+Selecting the new extra gives Q e b. Apply the induction hypothesis to the smaller
+
+                                             26
+continuation r e s, using the whole Q as left argument and b on the right. It gives
+rhQi = r0 and r0 e shbi. Both p⃗ and the ﬁnal whole Q are preﬁx copies of Q. Lemma A.2
+gives either a successful full call vh⃗ p, Qi = r0 or Q # r0 . In the ﬁrst case PSelect for
+the actual argument v of Q gives the desired comparison. In the second case Lemma A.5
+gives it directly. This step uses no comparison cut.
+    Finally, a successful full call agrees with its sequence of unary calls. Within the original
+lambda spine this is ordinary substitution composition; beyond a functional head it is
+concatenation of extras. The blocked-variable case has already been excluded for both full
+calls. Repeatedly apply the unary result and use these two identities to obtain (C).
+
+A.5    Target transformations and the cut induction
+Lemma A.9 (Target extras). If s e P for a marked target P , the conclusion remains
+true when a suﬃx of its extras is removed, when its extras are permuted, or when a ﬁnite
+list of preﬁx copies of P is appended.
+
+Proof. For each assertion induct on the comparison derivation. Only In, Marked1, and
+Marked2 create the marked target; the other possible root rules retain their target and
+lift the shorter induction conclusion.
+     For suﬃx removal in In, remove the matching source suﬃx, apply In, and restore that
+source suﬃx by Drop. For a permutation, permute the matching source extras, apply In,
+and restore the source order by Perm. In either marked precedence rule, keep just the
+needed target-extra premises or reorder their indexing.
+     For copy addition in In, append to the source the corresponding source-preﬁx copies.
+Each such source preﬁx compares with the requested target preﬁx by In, using the re-
+stricted old matching. The complete expanded lists therefore compare by In; Copies
+discharges the added source copies. For Marked1 or Marked2, the same root rule, with
+a truncated target extra list, compares the whole source with each requested target preﬁx.
+These are exactly the new whole-source premises needed to append the target copies. No
+transitivity is invoked.
+
+Theorem A.10 (Ordinary-ﬁnal cut). If s e t, t e u, and u is entirely ordinary, then
+s ⋆ u. The source and intermediate term may contain arbitrary marks.
+
+Proof. We ﬁrst derive s e u. Induct lexicographically on the size of the right derivation
+and then that of the left derivation. Sizes include all ﬁve mutual judgments and every
+whole-source premise. Thus a weak premise contained in a right strict or multiset witness
+has smaller ﬁrst coordinate. When that coordinate decreases, the newly constructed left
+proof may have any ﬁnite size.
+   If the left root is Put, either selection rule, or an extra-list macro, apply the induction
+hypothesis to its smaller continuation with the right derivation ﬁxed, and lift the result
+by the same rule. After these cases have been removed, inspect the right root.
+
+Var, Abs, and Fun. For Var, t = u, so keep the left proof. For Abs, the remaining
+left root is Abs or FAbs. Cut their opened body premises using the smaller right body
+derivation and reapply that root. For Fun, a remaining left Fun composes the two
+occurrence matchings by smaller-right cuts. A left Copy keeps its strict head comparison,
+which respects head equivalence, and transports each whole-source premise by those cuts.
+A left Stat transports both its strict multiset and its whole-source premises through the
+right weak matching. The precise multiset transport is given below.
+
+
+                                              27
+Put. The marking lemma gives m◦ (s) e m◦ (t). The right premise compares m◦ (t) with
+u and is smaller than its Put conclusion. Cut, and then remove the left total mark by
+Lemma A.6.
+
+Copy and Stat. The intermediate term is marked, so the remaining left root is In,
+Marked1, or Marked2. Each such comparison may be retyped at the root without
+altering its premises. Cut it against each smaller right whole-source premise. Transitivity
+of head precedence, and its compatibility with head equivalence, give Copy when the right
+rule is Copy.
+    If the right rule is Stat, a left Marked1 likewise yields Copy. A left In transports
+its weak base matching into the right strict multiset. A left Marked2 composes its strict
+multiset with the right one. The whole-source premises have already been transported;
+Stat then gives the conclusion.
+
+FAbs and target macros. A remaining In, Marked1, or Marked2 comparison sur-
+vives opening both owners with the same fresh extra variable. In In append its reﬂexive
+comparison. In the two precedence rules keep old whole-source premises by Drop and
+select the fresh extra for its own premise. Cut with the smaller right body derivation,
+then use FAbs. For a right Drop, Perm, or Copies, transform the target of the left
+comparison by Lemma A.9 and cut with the smaller right premise. The right root cannot
+be In, Marked1, or Marked2, because u is ordinary.
+
+Transport of strict multiset occurrences. Each ﬁnal target occurrence is an ordinary
+subterm of u. Consider an element path a e b followed by b e c. Write m(b) = b0 .
+Markability reﬂection supplies m(a) = a0 , and marking transport gives a0 e b0 . Its cut
+against the smaller right weak witness b0 e c gives a e c. For a strict-then-weak path,
+retain the original successful mark of a and cut its weak witness. For a strict-then-strict
+path, marking transports m(a) e b to m(a) e m(b), since the ﬁrst marked term is ﬁxed
+by total marking. The smaller right strict witness then gives the composite strict edge.
+    To compose the occurrence partitions, keep exactly those originally kept occurrences
+whose intermediate images are kept again. Remove every other source occurrence. This
+removed set contains the ﬁrst removed set and is nonempty when the ﬁrst multiset is
+strict. Each target occurrence is traced backwards through the two supplier maps. A path
+that is not the unique path between kept occurrences has a strict edge, so the element
+transport just proved supplies its strict witness. If only the second factor is strict, its
+nonempty removed set has a nonempty inverse image under the ﬁrst weak bijection. The
+strict-then-weak case is the same construction with the second removed set empty. Unused
+removed occurrences are allowed. This veriﬁes all strict, weak–strict, and strict–weak cases,
+including deletion without insertion.
+
+The selection continuation. Let the right rule select an actual argument q of a marked
+owner Q, apply it to preﬁx copies Qj , obtain r, and continue by r e u. This continuation
+has smaller right size. Let P be the source of the remaining left comparison with Q.
+    If that comparison is In, the selected base or extra has an actual matching occurrence
+p of P with p e q. For each target preﬁx Qj , In compares the corresponding source preﬁx
+with it, and Drop restores the remaining source extras. A whole P copy at the required
+type therefore dominates Qj . Lemma A.8 gives a successful full call on p with whole P
+copies and compares its result with r. Cut with the smaller continuation r e u, then use
+the original Select rule at the actual argument p.
+
+
+                                             28
+   If the left comparison is Marked1 or Marked2, its whole-source premises give
+Ptype(q) e q. Here the type is the full function type of q. The same root clause with
+truncated target extras compares a whole P with every requested Qj . Application covari-
+ance now gives
+                            Ptype(q) hwhole P copiesi e r.
+For an empty tuple the left result is P itself; otherwise it is exactly P with those copies
+appended. Cut with r e u and discharge the appended full-preﬁx copies by Copies. This
+ﬁnishes the selection case.
+    Every root has been covered, and every invocation used the stated lexicographic de-
+crease. We have obtained s e u. Apply Lemma A.3 with the reﬂexive reﬁnement of s to
+obtain the required original judgment s ⋆ u.
+
+
+References
+[1] Cynthia Kop. Higher Order Termination. PhD thesis, Vrije Universiteit Amsterdam,
+    2012.
+
+[2] Wolfram Pohlers. Proof Theory: The First Step into Impredicativity. Universitext.
+    Springer, 2009.
+
+[3] Harold Simmons. A comparison of two systems of ordinal notations. Archive for
+    Mathematical Logic, 43:65–83, 2004.
+
+[4] Harold Simmons. Fruitful and helpful ordinal functions. Archive for Mathematical
+    Logic, 47:677–709, 2008.
+
+[5] Gunnar Wilken and Andreas Weiermann. Derivation lengths classiﬁcation of Gödel’s T
+    extending Howard’s assignment. Logical Methods in Computer Science, 8(1:19), 2012.
+
+
+
+
+                                            29
+

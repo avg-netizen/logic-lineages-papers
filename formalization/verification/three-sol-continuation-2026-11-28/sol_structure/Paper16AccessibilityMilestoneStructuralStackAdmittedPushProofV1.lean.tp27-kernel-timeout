@@ -1,0 +1,27 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProgramsProofV1
+
+/-! The admitted environment preserves the full pushed-bound row.
+Frozen target SHA-256 `edabdad92b8d25c037656b263c8644341dc204c89132ee90a2e553bb2f8e43f7`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1
+
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack)
+open Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1 (validatedStack)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushProgramsProofV1 (exact_AdmittedPushPrograms)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1
+
+set_option maxHeartbeats 50000 in
+theorem exact_AdmittedPushBoundTransfer : AdmittedPushBoundTransfer := by
+  intro S K W A c seed head argument inherited
+  let old := validatedStack A.scalar A.contextGuard A.least seed head argument
+  let new := admittedStack A.scalar A.contextGuard A.least seed head argument
+  exact exact_AdmittedPushPrograms S K W A c old new A.scalar A.contextGuard A.least seed
+    rfl rfl rfl rfl rfl inherited
+
+#print axioms exact_AdmittedPushBoundTransfer
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmittedPushProofV1

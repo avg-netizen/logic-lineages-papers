@@ -1,0 +1,31 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonNaturalityTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonBoundProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInterchangeProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInterchangePassProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonNaturalityProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus
+open NumberedWindowInternalSparsePathEnvelopeTargets (z)
+open NumberedWindowInternalLiteralSingletonBoundMachineProof (boundInstance)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftBound)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInterchangeProofV1 (exact_MatrixInterchange)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixInterchangePassProofV1 (exact_InterchangeRowCompare)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonBoundProofV1 (exact_OpenLexicalShiftSingletonBound)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonNaturalityTargetsV1
+
+theorem exact_OpenLexicalShiftSingletonNaturality : OpenLexicalShiftSingletonNaturality := by
+  intro F Decl TV HV term B α Γ raw arg offset step depth li lo ri ro H valid actual
+  have policy := exact_OpenLexicalShiftSingletonBound F Decl TV HV B α Γ arg offset step valid
+  exact exact_InterchangeRowCompare term matrixShiftBound (boundInstance H) (boundInstance H) matrixShiftBound
+    raw step arg arg step z (OrdinaryArithmetic.addTerm offset step) offset z depth li lo ri ro
+    (exact_MatrixInterchange matrixShiftBound (boundInstance H) (boundInstance H) matrixShiftBound B α Γ raw)
+    policy actual
+
+#print axioms exact_OpenLexicalShiftSingletonNaturality
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalShiftSingletonNaturalityProofV1

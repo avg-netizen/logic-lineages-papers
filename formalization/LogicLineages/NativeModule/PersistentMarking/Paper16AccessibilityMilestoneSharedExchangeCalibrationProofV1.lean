@@ -1,0 +1,33 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeCalibrationTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackAdmissionNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeAtomsNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeCalibrationProofV1
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalEqualityTestEvaluationProof
+
+/-! Frozen target SHA-256 `73b938f7192d23322071c75e2e5f59b706bb92149b9b720bf19b3ab324efde50`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeCalibrationProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalEqualityTestEvaluationProof (vectorTwo)
+open NumberedWindowInternalSparseScalarEdge (exchangeTape)
+open Paper16AccessibilityMilestoneSharedExchangeCalibrationTargetsV1
+open Paper16AccessibilityMilestoneStructuralStackAdmissionNumericProofV1 (exact_StructuralSyntaxFit)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (annType)
+open Paper16AccessibilityMilestoneStructuralStackExchangeAtomsNumericProofV1 (exact_LiteralExchangeHeadFit)
+open Paper16AccessibilityMilestoneStructuralStackExchangeCalibrationProofV1 (exact_ExchangeColumnsFit)
+
+theorem exact_LexicalStructuralExchangeCalibrated : LexicalStructuralExchangeCalibrated := by
+  intro s F Decl TV HV bound tvFit hvFit declFit annFit a b
+  have left : exchangeTape a b 0 = a := rfl
+  have right : exchangeTape a b 1 = b := rfl
+  rw [vectorTwo,left,right]
+  exact exact_ExchangeColumnsFit _ Decl s true _
+    (exact_LiteralExchangeHeadFit s.equivalentHeads) declFit
+    (exact_StructuralSyntaxFit (annType F Decl) TV HV annFit tvFit hvFit).1 a b
+
+#print axioms exact_LexicalStructuralExchangeCalibrated
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeCalibrationProofV1

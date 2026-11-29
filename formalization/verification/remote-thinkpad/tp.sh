@@ -25,7 +25,7 @@ PKG="$(readlink -f "$ROOT/.lake/packages")"          # real directory of the pin
 TOOLCHAIN_NAME="$(sed 's#/#--#; s#:#---#' "$ROOT/lean-toolchain")"
 ELAN="$HOME/.elan"
 MEMORY_MAX="${TP_MEMORY_MAX:-6G}"
-CHECK_FLAGS=(--memory-mib 2048 --rss-mib 1536 --min-free-mib 2048)   # identical to the local gate
+CHECK_FLAGS=(--memory-mib 4096 --rss-mib 4096 --min-free-mib 2048)   # owner-authorized 4 GiB caps, 28 Nov 2026
 log="$here/logs/$(date +%Y%m%dT%H%M%S)-$$-${1:-none}.log"
 
 remote() { "${SSH[@]}" "$HOST" "$@"; }

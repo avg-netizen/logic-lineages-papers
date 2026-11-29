@@ -1,0 +1,36 @@
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullMissingTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCollapseTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullOrderTargetsV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalTargetsV1
+COMPILE_PASS LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalTargetsV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullMissingProofV1
+CACHE_HIT LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCollapseProofV1
+Compiling LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalProofV1
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:24:7: error: unexpected token 'prefix'; expected '(', ':=', '|' or term
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:24:7: error: Missing cases:
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:17:73: error: unsolved goals
+Omega a : O
+θ : O := recursiveCollapse Omega a
+H : Set O := hull Omega a fun b x => recursiveCollapse Omega b
+laws :
+  0 < recursiveCollapse Omega a ∧
+    recursiveCollapse Omega a < ω_ 1 ∧
+      (recursiveCollapse Omega a ∉ hull Omega a fun b x => recursiveCollapse Omega b) ∧
+        ∀ θ < recursiveCollapse Omega a, θ ∈ hull Omega a fun b x => recursiveCollapse Omega b
+closed : HullClosed Omega a (fun b x => recursiveCollapse Omega b) (hull Omega a fun b x => recursiveCollapse Omega b)
+missing : θ ∉ H
+⊢ recursiveCollapse Omega a ∈ Set.range Γ_
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:24:15: error: unexpected token '∀'; expected prec
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:30:32: error: unexpected identifier; expected ':'
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:30:48: error: unexpected identifier; expected ':'
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:39:53: error: unexpected identifier; expected ':'
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:46:40: error: unexpected token '_'; expected ':'
+/home/other/storage/projects/palace2/projects/inverse/logic-lineages-papers-formalization-2026-11-25/formalization/LogicLineages/NativeModule/PersistentMarking/Paper16OrdinalHullCriticalProofV1.lean:46:59: error: unexpected token '_'; expected ':'
+'LogicLineages.PersistentMarking.Paper16OrdinalHullCriticalProofV1.exact_HullCollapseStrongCritical' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+COMPILE_FAILED LogicLineages.NativeModule.PersistentMarking.Paper16OrdinalHullCriticalProofV1: 1
+BUILD_RECEIPT build-reports/1795856649214508102-16.json

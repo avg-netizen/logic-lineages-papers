@@ -24,7 +24,9 @@ bash verification/remote-thinkpad/tp.sh gate LogicLineages.NativeModule.Persiste
   not downloaded, so the compiler bytes are identical.
 - The remote job runs as a transient systemd user scope: `nice 19`, `CPUWeight=20`, `MemoryMax=6G`
   (`TP_MEMORY_MAX` to change), and refuses to start on battery (exit 77). `check.py`'s own limits are
-  unchanged: one Lean process at a time on that machine, RSS cap 1536 MiB, free-memory floor 2048 MiB.
+  one Lean process at a time on that machine. On 28 November the owner authorized raising the
+  Lean heap and process-tree RSS caps to **4096 MiB each** (previously 2048 / 1536 MiB), matching the
+  active local gate. The free-memory floor remains 2048 MiB, and the enclosing scope remains 6 GiB.
 - Nothing is deleted on either side. Sync is "newer file wins" (`rsync -u`).
 
 ## Checked on set-up
@@ -47,5 +49,6 @@ bash verification/remote-thinkpad/tp.sh gate LogicLineages.NativeModule.Persiste
   (2.8 GB).
 - `gate` waits (default 30 minutes, `TP_WAIT_SECONDS`) when another checker holds the remote lock or the
   remote free-memory floor is closed.
-- The lane wrapper `gate.sh` is unchanged; to send a lane's gate to the ThinkPad, call `tp.sh gate …`
-  instead of `gate.sh mathlib …`.
+- Both active wrappers use the 4096 MiB heap/RSS profile. To send a gate to the ThinkPad, call
+  `tp.sh gate …` instead of `gate.sh mathlib …`. The local wrapper forwards these limits to the
+  mirrored `check.py`; no separate remote wrapper installation is needed.
