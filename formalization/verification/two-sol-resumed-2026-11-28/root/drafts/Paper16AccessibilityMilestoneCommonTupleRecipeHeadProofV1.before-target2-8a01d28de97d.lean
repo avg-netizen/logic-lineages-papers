@@ -1,0 +1,167 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleLeafRecipeTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRecipeFrontProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeInstApplicationProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsMarkNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontNumericProofV1
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleHeadRowsTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleApplicationRowsProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeSelectedHeadProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRecipeHeadProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowInternalFreshProbeDispatchOriginalWindowTargets (sourceWindow)
+open NumberedWindowInternalLiteralCoveredMemo (coveredMemoWindow)
+open NumberedWindowInternalSparseAddressPositiveCalibrationTargets (ActualTypeGuard)
+open NumberedWindowInternalSparseTypedRawTargets (ActualPackedWindow ActualRawSyntax)
+open NumberedWindowInternalSparsePathAdvanceTargets (ActualLeastCalibration ActualRawCalibration)
+open NumberedWindowInternalSparseScalarEdgeTargets (ActualTermExchange)
+open NumberedWindowInternalFactoredCoverTargets (TermMeasureCalibrated)
+open NumberedWindowInternalCoverNamedLeafMeasureTargets (namedMeasureBase)
+open NumberedWindowInternalLiteralNormalizedAuxSyntaxProof (unitAuxSyntax)
+open NumberedWindowInternalLiteralStrictMeasuredMemoTransportProof (selectedBiAuxType)
+open NumberedWindowInternalLiteralStrictMeasuredScratchProof (measuredStrictCover)
+open NumberedWindowInternalLiteralStrictSealedWindowProof (strictSealedWindow)
+open NumberedWindowInternalLiteralJoinedAuxiliaryWindowProof (joinedAuxiliaryWindow)
+open NumberedWindowInternalLiteralBiAuxBaseWindowLiftProof (joinedBiAuxBase)
+open NumberedWindowInternalLiteralTypedMemoUnfoldingProof (recursiveTypedMemo)
+open NumberedWindowInternalLiteralPackedLeastOnProof (packedLeastOn)
+open NumberedWindowInternalLiteralTypedMemoLeastLawsProof (memoFilteredLeast MemoSelectedReports)
+open NumberedWindowInternalLiteralLeastOnFixedPointProof (WindowEndpoints)
+open NumberedWindowInternalLiteralRoundObserverTargets (Preserves)
+open NumberedWindowInternalLiteralRankForwardRowsProof (OpenRankTypeGuards)
+open NumberedWindowInternalLiteralEnrichedEdgeReversalProof (CanReverse)
+open NumberedWindowInternalLiteralBetaLeafProof (InstanceFit withBetaLeaf)
+open NumberedWindowInternalSparseCanonicalAddressThinDefinitions (addressScalar)
+open NumberedWindowInternalSparseApplicationFrontend (applicationCore applicationGuard)
+open NumberedWindowInternalLiteralFiniteScalarGuardProof (finiteCodes finiteScalar)
+open NumberedWindowInternalLiteralRootDispatchNumericProof (LeafFit)
+open NumberedWindowInternalLiteralAuxRootLeaf (leafAtAuxiliary)
+open Paper16AccessibilityMilestoneTargetsV2 (InstalledWindow)
+open NumberedWindowInternalFreshProbeParsedTyped (Inputs chosenH)
+open Paper16AccessibilityMilestoneTypedRowsTargetsV2 (GroundNotLambda)
+open Paper16AccessibilityMilestoneGeneralSeedLeastTargetsV2 (GeneralSeedLeast)
+open Paper16AccessibilityMilestoneFreshApplicationTargetsV2 (FreshSeedLeast)
+open Paper16AccessibilityMilestoneCarrierShapeTargetsV2 (HeaderedSyntaxLeaf CarrierShapeCases)
+open Paper16AccessibilityMilestoneLambdaClipWindowTargetsV2 (NoGroundLambdaLeaf)
+open Paper16AccessibilityMilestoneTypeFrontWindowTargetsV2 (StoredTypeLeaf)
+open Paper16AccessibilityMilestoneStructuralStackTypedContextTargetsV1 (typedContextGuard)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (DeclarationTypeFit AnnotationTypeFit annType)
+open Paper16AccessibilityMilestoneStructuralStackAdmissionTargetsV3 (HeadSyntaxFit)
+open Paper16AccessibilityMilestoneStructuralStackCoherentWindowTargetsV3 (lexicalBase finiteTypeProgram)
+open Paper16AccessibilityMilestoneConstructorCoordinatesMeasureTargetsV1 (actualTermMeasure)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalCoherenceTargetsV1 (coherentBase)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedConstructorsTargetsV1 (typedTermPrograms)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixZeroShiftTargetsV1 (zeroShiftSyntax)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1 (matrixBetaAt)
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalCoherentFreshTargetsV3 (lexicalFormer)
+open Paper16AccessibilityMilestoneBetaTargetProgramFreshAssemblyTargetsV2 (FreshRawInstance)
+
+open ID1Completion.InternalAcceptance (constantZero)
+open NumberedWindowArithmeticTyCode (encodeTy)
+open Paper16AccessibilityMilestoneConstructorInductionTargetsV2 (ConstructorPrograms)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (headRank constructorLabel ordinaryHeader)
+open Paper16AccessibilityMilestoneConstructorCoordinatesBagsTargetsV1 (coordinateBag)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastTargetsV1 (guardedChildLeast)
+open Paper16AccessibilityMilestoneSourceFrontTargetsV2 (headFrontLeaf)
+open Paper16AccessibilityMilestoneConstructorRuleRowsMarkTargetsV1 (labelFrontLeaf)
+open Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontTargetsV1 (fAbsClosedFrontLeaf)
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextAdmittedRawInstallationTargetsV1 (typedStrictDualRaw)
+open Paper16AccessibilityMilestoneConstructorStepExtTargetsV1 (constructorExt)
+
+open Paper16AccessibilityMilestoneCommonTupleConstructorRawTargetsV2 (constructorProgramsAt)
+open Paper16AccessibilityMilestoneFreshApplicationTargetsV2 (FreshAddressCarrier)
+
+/- One actual tuple with the concrete typed constructor raw checker installed. -/
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack)
+open Paper16AccessibilityMilestoneStructuralStackMatrixFrameTargetsV2 (stackMatrixFrameSeed)
+open Paper16AccessibilityMilestoneSharedExchangeInstApplicationTargetsV1 (InstApplicationAt)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedPushTargetsV1 (BoundPushRow)
+open Paper16AccessibilityMilestoneStructuralStackBoundObserverTargetsV1 (boundObserver)
+open Paper16AccessibilityMilestoneTargetsV2 (CarrierTypingCases)
+
+open NumberedWindowInternalLiteralBetaApplicationComputabilityProof (ApplicationOutput)
+open NumberedWindowInternalLiteralNeutralAtomProof (neutralSource)
+open Paper16AccessibilityMilestoneArrowTypingInstallTargetsV2 (literalProbeWindow)
+open Paper16AccessibilityMilestoneWrappedJoinedTypingTargetsV1 (literalInputs)
+
+open NumberedWindowInternalLiteralSingletonShiftHitAtomsMachineProof (shiftHitLiterals)
+open Paper16AccessibilityMilestoneSharedExchangeLambdaAtomTargetsV2 (AtomicBody lambdaAtomObserver)
+open Paper16AccessibilityMilestoneSharedExchangeCalibrationTargetsV1 (lexicalExchangePrograms)
+open Paper16AccessibilityMilestoneSharedExchangeTupleTargetsV1 (StructuralClassTransportAt StructuralLambdaAt)
+open Paper16AccessibilityMilestoneStructuralStackExchangeObservedAttachTargetsV1 (structuralExchangeProgram)
+open Paper16AccessibilityMilestoneStructuralStackMatrixBoundTargetsV2 (stackMatrixBound)
+
+open Paper16AccessibilityMilestoneBoundStepTargetsV2 (BoundStep)
+open Paper16AccessibilityMilestoneLambdaStepTargetsV2 (LambdaStep)
+open Paper16AccessibilityMilestoneCarrierDownwardTargetsV2 (CarrierDownward)
+open Paper16AccessibilityMilestoneTypedRowsTargetsV2 (JoinedAt)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (constructorHead)
+open Paper16AccessibilityMilestoneConstructorCoordinatesBagsTargetsV1 (constructorArgument)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastTargetsV1 (guardedChildLeast)
+open Paper16AccessibilityMilestoneSelectedProgramsTargetsV10 (selectedOrderedConstructors)
+open Paper16AccessibilityMilestoneConstructorRuleRowsStatWitnessFuelTargetsV1 (statPairFuel)
+open Paper16AccessibilityMilestoneConstructorRuleRowsNeutralTargetsV1 (ConstructorStep)
+open Paper16AccessibilityMilestoneConstructorStepRawCasesTargetsV1
+  (ConstructorInstallation RawDispatch BottomRootCase AbstractionRootCase ContextualCase)
+
+open NumberedWindowInternalPullbackTargets (ForwardRule)
+open Paper16AccessibilityMilestoneBetaTargetProgramFreshAssemblyTargetsV2 (SearchedVariableTarget)
+open Paper16AccessibilityMilestoneBetaTargetProgramSearchedOutcomeTargetsV1 (SearchedTargetOutcome)
+open Paper16AccessibilityMilestoneBetaTargetProgramSearchedBridgeTargetsV1 (SearchedOutcomeTarget)
+
+open Paper16AccessibilityMilestoneCommonTupleHeadRowsTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleLeafRecipeTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleRecipeFrontProofV1 (exact_RecipeFrontParametricTuple)
+open Paper16AccessibilityMilestoneSharedExchangeInstApplicationProofV1 (exact_OpenOriginalInstApplication)
+open Paper16AccessibilityMilestoneConstructorRuleRowsMarkNumericProofV1 (exact_LabelFrontLeafFit)
+open Paper16AccessibilityMilestoneConstructorRuleRowsFAbsClosedFrontNumericProofV1 (exact_FAbsClosedFrontFit)
+open Paper16AccessibilityMilestoneCommonTupleApplicationRowsProofV1 (exact_ApplicationRowsTuple)
+open Paper16AccessibilityMilestoneSharedExchangeSelectedHeadProofV1 (exact_OpenOriginalInstHead)
+
+theorem exact_RecipeHeadRowsTuple
+    (recipe : Spine.Signature → List Ty → (Nat → Program 3) → Nat → Program 3)
+    (recipeFit : RecipePreserves recipe) : RecipeHeadRowsTuple recipe := by
+  intro S K closed
+  have frontFit := fun V syntaxFit entries heads leaves leafFit =>
+    exact_FAbsClosedFrontFit V syntaxFit entries heads (labelFrontLeaf leaves)
+      (exact_LabelFrontLeafFit entries heads leaves leafFit)
+  obtain ⟨tv,HV,F,Decl,DA,R,fallback,originLeaf,tvFit,hvFit,declFit,annFit,fallbackFit,
+    originFit,each⟩ := exact_RecipeFrontParametricTuple
+      (fun V leaves => fAbsClosedFrontLeaf V (labelFrontLeaf leaves)) frontFit recipe recipeFit S K closed
+  refine ⟨tv,HV,F,Decl,DA,R,fallback,originLeaf,tvFit,hvFit,declFit,annFit,fallbackFit,originFit,?_⟩
+  intro oldLeaf
+  obtain ⟨leafFit,each⟩ := each
+  refine ⟨leafFit,?_⟩
+  intro s Pl Tg base V Va bound Pex X baseM C Q Base E L U cv i Qc leaf rawOld
+  obtain ⟨fit,observed,lambdas,atoms,classTransport,vaFit,uFit,coveredFit,sealedFit,qFit,lFit,
+    reverse,ends,stable,selected,guards,fresh,headered,noGround,stored0,stored1,stored3,
+    seedPlaced,placedApp,A,rawFit,hP,fixedProbes,hTv,hCv,hRaw,hL,hI,hApp,hGuard,eachA⟩ := each
+  refine ⟨fit,observed,lambdas,atoms,classTransport,vaFit,uFit,coveredFit,sealedFit,qFit,lFit,
+    reverse,ends,stable,selected,guards,fresh,headered,noGround,stored0,stored1,stored3,
+    seedPlaced,placedApp,A,rawFit,hP,fixedProbes,hTv,hCv,hRaw,hL,hI,hApp,hGuard,?_⟩
+  intro c
+  obtain ⟨shape,ground,general,freshLeast,freshCarrier,applicationOutput,typing,
+    stepBound,stepLambda,push,targetTyped,variableRow,forward,targetOutcome,outcomeTarget,caseRows⟩ := eachA c
+  have fixedGuard : A.probes.applicationGuard = applicationGuard i L := by
+    rw [hGuard,hI,hL]
+  have output : ApplicationOutput A.presentation (applicationGuard i L) neutralSource c := by
+    simpa only [hI,hL] using applicationOutput
+  have applicationRow := exact_OpenOriginalInstApplication S K F Decl DA R tv HV fallback
+    declFit headered A hI hL hCv hTv fixedGuard c output
+  have headRow := exact_OpenOriginalInstHead S K F Decl DA R tv HV fallback declFit headered
+    A c hI hL hCv hTv shape typing
+  exact ⟨shape,ground,general,freshLeast,freshCarrier,applicationOutput,typing,
+    stepBound,stepLambda,push,targetTyped,variableRow,forward,targetOutcome,outcomeTarget,
+    applicationRow,headRow,caseRows⟩
+
+#print axioms exact_RecipeHeadRowsTuple
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleRecipeHeadProofV1

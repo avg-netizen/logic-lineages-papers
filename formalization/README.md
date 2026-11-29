@@ -1,13 +1,31 @@
-# Remaining public proof targets, 25 November 2026
+# Current comparison checkpoint — 29 November 2026
+
+The [current source-exact register](CURRENT-COMPARISON-TARGETS.json) is complete:
+**167 checked, 0 pending /167**. The final original Paper 16 arithmetic
+accessibility, upper bound, effective height and full main statement passed
+native checking at receipt `1795966983730650805-10`, using only
+`propext`, `Classical.choice` and `Quot.sound`.
+
+The same actual installed tuple supplies all original callbacks, with a
+constructive bounded raw witness and the actual admitted stack. Original
+manuscript statements and source pins are unchanged. Read the
+[final evidence](verification/two-sol-resumed-2026-11-28/root/FINAL-ACCEPTANCE-EVIDENCE.json)
+and [register validation](verification/two-sol-resumed-2026-11-28/root/FINAL-REGISTER-VALIDATION.json).
+The historical 189-statement register remains separate; no full-root or CI
+build is claimed. The dated notes below are historical checkpoints.
+
+---
+
+# Historical target sequence, 25 November 2026
 
 The [target sequence](verification/paper16-remaining-targets-2026-11-25/TARGETS.md)
-identifies the Lean conclusions for the seven pending Paper 16 statements
+identified the Lean conclusions for the seven then-pending Paper 16 statements
 and the live Paper 02 consumer corollary. It gives the source clauses,
 selected program interfaces, proof dependencies, and declaration-check status.
 
-# Current release — new comparison collection, 18 November 2026
+# Historical release — new comparison collection, 18 November 2026
 
-Formalization of papers16–20 is active through 19 November2026 at18:00UTC.
+Formalization of papers16–20 was active through 19 November2026 at18:00UTC.
 Read the [current status](verification/new-paper-set-2026-11-18/STATUS.md),
 [source-exact register](CURRENT-COMPARISON-TARGETS.json), and
 [plan](verification/new-paper-set-2026-11-18/PLAN.md). The new167-statement

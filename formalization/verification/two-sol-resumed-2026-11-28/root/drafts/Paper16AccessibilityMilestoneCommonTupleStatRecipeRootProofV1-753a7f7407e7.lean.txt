@@ -1,0 +1,28 @@
+module
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleStatRecipeRootTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedStatRootProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeStatRankLeafReadProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleStatRecipeRootProofV1
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open Paper16AccessibilityMilestoneCommonTupleStatRecipeRootTargetsV1
+open Paper16AccessibilityMilestoneWrappedJoinedStatRootProofV2 (exact_OpenCommonStatReattachment)
+open Paper16AccessibilityMilestoneSharedExchangeStatRankLeafReadProofV1 (exact_OpenStatRankLeafThroughHead)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (annType)
+attribute [local irreducible] ID1Completion.InternalControlGraph.programGraph
+#eval IO.eprintln "STATRECIPE before-theorem"
+set_option Elab.async false in
+set_option maxHeartbeats 1200000 in
+theorem exact_OpenStatRecipeRoot : OpenStatRecipeRoot := by
+  dbg_trace "STATRECIPE before-intro"
+  intro S K F Decl DA R TV HV fallback bottom Hraw s Pl Tg base V Va H Pex X baseM C Q Base L U cv i Qc
+    origin ranked fabs select leaves leaf old middle path wrapped declFit headered tvFit guards
+    B α Γ ctx ty q w r payload part original envelope frame packing guard held
+  dbg_trace "STATRECIPE after-intro"
+  exact exact_OpenCommonStatReattachment S K F Decl DA R TV HV fallback origin leaves Hraw
+    declFit headered tvFit guards rfl rfl
+    (exact_OpenStatRankLeafThroughHead S K Va (annType F Decl) Decl U origin)
+    B α Γ ctx ty q w r payload part original envelope frame packing guard held
+#print axioms exact_OpenStatRecipeRoot
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleStatRecipeRootProofV1

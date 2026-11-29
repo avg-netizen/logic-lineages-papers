@@ -1,0 +1,21 @@
+module
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorOwnForwardTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorContextTickProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorFallbackFrameProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorOwnForwardProofV1
+open LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalControlGraph (programGraph)
+open NumberedWindowInternalSparseRawRunLiftOwnProof (ownRunLift)
+open Paper16AccessibilityMilestoneCommonTupleFocusedConstructorOwnForwardTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleFocusedConstructorContextTickProofV1 (exact_OpenFocusedConstructorContextTick)
+open Paper16AccessibilityMilestoneCommonTupleFocusedConstructorFallbackFrameProofV1 (contextWitnessSmaller)
+attribute [local irreducible] programGraph
+
+theorem exact_OpenFocusedConstructorOwnForward : OpenFocusedConstructorOwnForward := by
+  intro focus tag head arity slot kept kind P B α Γ q r position a child b k w source fields pair accepted
+  exact ownRunLift P (focusedConstructorFallback focus) k ![q,w,r] ![a,child,b]
+    (exact_OpenFocusedConstructorContextTick focus tag head arity slot kept kind P B α Γ _ q r position a child b source fields pair)
+    (contextWitnessSmaller tag position child) accepted
+#print axioms exact_OpenFocusedConstructorOwnForward
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorOwnForwardProofV1

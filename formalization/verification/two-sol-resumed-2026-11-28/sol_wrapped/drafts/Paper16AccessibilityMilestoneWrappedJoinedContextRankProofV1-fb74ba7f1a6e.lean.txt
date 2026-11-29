@@ -1,0 +1,105 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedContextRankTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedConstructorRankProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedLowerCoordinatesProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorCoordinatesProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeTermImageFrameProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedStatCountdownSyntaxProofV3
+import LogicLineages.PersistentMarking.NumberedWindowInternalAtomicRefinementObjectSelectorsProof
+
+public section
+
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedContextRankProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalControlGraphSupportProof (programRename)
+open ID1Completion.InternalGraphComposition (OTerm)
+open ID1Completion.InternalGraphCompositionFunctionalityProof (renameInto)
+open ID1Completion.InternalTagArithmeticSyntaxProof (eqn suc z sucRelabel eqnRelabel)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowInternalAtomicRefinementObjectSelectorsProof (literalAddress)
+open NumberedWindowInternalCoverSelectedValidityTargets (header headerAt)
+open NumberedWindowInternalFreshProbeParsedEmitterObjectTargets (addressTerm)
+open NumberedWindowInternalLiteralRootDispatchOpenProof (D)
+open NumberedWindowInternalNeutralFactsTargets (atom)
+open NumberedWindowInternalSparseFieldParserOpenSyntaxProof (tripleInputsRename)
+open NumberedWindowInternalSparsePathEnvelopeTargets (unary)
+open Paper16AccessibilityMilestoneConstructorCoordinatesProofV1 (exact_HeadFromHeader)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (rankTable rankDispatch headCode constructorHead)
+open Paper16AccessibilityMilestoneStructuralStackExchangeTermImageFrameProofV1 (packedEndpointRename)
+open Paper16AccessibilityMilestoneStructuralStackExchangeTermScopeTargetsV1 (packedEndpoint)
+open Paper16AccessibilityMilestoneWrappedJoinedConstructorRankProofV2 (exact_CommonConstructorRankAtLeast)
+open Paper16AccessibilityMilestoneWrappedJoinedContextRankTargetsV1
+open Paper16AccessibilityMilestoneWrappedJoinedLowerCoordinatesProofV1 (exact_SharedConstructorRankReports)
+open Paper16AccessibilityMilestoneWrappedJoinedStatCountdownSyntaxProofV3 (addressRename)
+
+attribute [local irreducible] programGraph rankDispatch headCode header constructorHead
+
+set_option maxHeartbeats 900000 in
+private theorem selectedRankPair (L : Program 3) (rows : List (Nat × Nat))
+    (tag arity : Nat) (licensed : (tag,arity) ∈ [(4,2),(5,5)])
+    (advance : ∀ (B : Positive (Fin 1)) (α : Type) (Γ : List (Formula α))
+      (c t raw selected rank : OTerm α) (fields : List (OTerm α)),
+      fields.length = arity →
+      D B Γ (eqn raw (packedEndpoint tag fields)) →
+      D B Γ (unary (rankDispatch rows) rank (addressTerm c t raw)) →
+      D B Γ (programGraph L (suc selected) ![c,t,raw]) →
+      D B Γ (unary (header tag arity) (suc z) selected) ∧
+        D B Γ (unary (rankDispatch rows) rank (addressTerm c t selected)))
+    (B : Positive (Fin 1)) (α : Type) (Γ : List (Formula α))
+    (ctx ty q r a b head : OTerm α) (xs ys : List (OTerm α)) (goal : Formula α)
+    (xLength : xs.length = arity) (yLength : ys.length = arity)
+    (xShape : D B Γ (eqn q (packedEndpoint tag xs)))
+    (yShape : D B Γ (eqn r (packedEndpoint tag ys)))
+    (xHead : D B Γ (unary headCode head (addressTerm ctx ty q)))
+    (yHead : D B Γ (unary headCode head (addressTerm ctx ty r)))
+    (qa : D B Γ (programGraph L (suc a) ![ctx,ty,q]))
+    (rb : D B Γ (programGraph L (suc b) ![ctx,ty,r]))
+    (use : ∀ (β : Type) (j : α → β) (Δ : List (Formula β)) (rank : OTerm β),
+      (∀ p ∈ Γ, p.relabel j ∈ Δ) →
+      D B Δ (unary (rankDispatch rows) rank (addressTerm (ctx.relabel j) (ty.relabel j) (a.relabel j))) →
+      D B Δ (unary (rankDispatch rows) rank (addressTerm (ctx.relabel j) (ty.relabel j) (b.relabel j))) →
+      D B Δ (unary constructorHead (suc z) (addressTerm (ctx.relabel j) (ty.relabel j) (b.relabel j))) →
+      D B Δ (goal.relabel j)) : D B Γ goal := by
+  let x := addressTerm ctx ty q
+  let y := addressTerm ctx ty r
+  apply exact_SharedConstructorRankReports rows B α Γ x y head goal xHead yHead
+  intro β j Δ rank keep m n
+  let c := ctx.relabel j
+  let t := ty.relabel j
+  let q' := q.relabel j
+  let r' := r.relabel j
+  let a' := a.relabel j
+  let b' := b.relabel j
+  change D B Δ (unary (rankDispatch rows) rank ((addressTerm ctx ty q).relabel j)) at m
+  change D B Δ (unary (rankDispatch rows) rank ((addressTerm ctx ty r).relabel j)) at n
+  rw [addressRename] at m n
+  have eqX := renameInto xShape j Δ keep
+  have eqY := renameInto yShape j Δ keep
+  simp only [eqnRelabel,packedEndpointRename] at eqX eqY
+  have atX := renameInto qa j Δ keep
+  have atY := renameInto rb j Δ keep
+  simp only [programRename,tripleInputsRename,sucRelabel] at atX atY
+  have before := advance B β Δ c t q' a' rank (xs.map (fun v => v.relabel j))
+    (by simpa only [List.length_map] using xLength) eqX m atX
+  have after := advance B β Δ c t r' b' rank (ys.map (fun v => v.relabel j))
+    (by simpa only [List.length_map] using yLength) eqY n atY
+  have targetHeader : D B Δ (headerAt tag arity b') := after.1
+  have targetHead : D B Δ (atom constructorHead (addressTerm c t b')) :=
+    exact_HeadFromHeader B β Δ (addressTerm c t b') b' tag arity licensed
+      (literalAddress c t b').2.2.2 targetHeader
+  exact use β j Δ rank keep before.2 after.2 targetHead
+
+set_option maxHeartbeats 900000 in
+theorem exact_OpenContextSelectedRanks : OpenContextSelectedRanks := by
+  intro S K F Decl DA R TV HV fallback s Pl Tg base V Va H Pex X baseM C Base L headers
+    B α Γ tag arity ctx ty q r a b head xs ys goal licensed
+  exact selectedRankPair L (rankTable S K) tag arity licensed
+    (exact_CommonConstructorRankAtLeast S K F Decl DA R TV HV fallback headers tag arity licensed).2
+    B α Γ ctx ty q r a b head xs ys goal
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedContextRankProofV1
+
+#print axioms LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedContextRankProofV1.exact_OpenContextSelectedRanks

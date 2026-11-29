@@ -1,0 +1,21 @@
+module
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleConstructorOwnForwardTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleConstructorContextTickProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleConstructorFallbackFrameProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleConstructorOwnForwardProofV1
+open LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalControlGraph (programGraph)
+open NumberedWindowInternalSparseRawRunLiftOwnProof (ownRunLift)
+open Paper16AccessibilityMilestoneCommonTupleConstructorOwnForwardTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleConstructorContextTickProofV1 (exact_OpenConstructorContextTick)
+open Paper16AccessibilityMilestoneCommonTupleConstructorFallbackFrameProofV1 (contextWitnessSmaller)
+attribute [local irreducible] programGraph
+
+theorem exact_OpenConstructorOwnForward : OpenConstructorOwnForward := by
+  intro tag head arity slot kept kind P B α Γ q r position a child b k w source fields pair accepted
+  exact ownRunLift P constructorFallback k ![q,w,r] ![a,child,b]
+    (exact_OpenConstructorContextTick tag head arity slot kept kind P B α Γ _ q r position a child b source fields pair)
+    (contextWitnessSmaller tag position child) accepted
+#print axioms exact_OpenConstructorOwnForward
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleConstructorOwnForwardProofV1

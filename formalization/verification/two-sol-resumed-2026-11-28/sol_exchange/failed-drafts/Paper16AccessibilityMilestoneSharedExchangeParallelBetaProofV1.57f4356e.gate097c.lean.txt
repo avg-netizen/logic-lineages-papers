@@ -1,0 +1,48 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelBetaTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeHeterogeneousBoundProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeHeterogeneousMatrixProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelRelationProofV1
+
+/-! Frozen target SHA-256 `a98466586ad608135f75f790dac155bc1d55bce26521f64adf70106a0dbee005`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelBetaProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalTagArithmeticSyntaxProof (z suc)
+open NumberedWindowInternalLiteralSingletonBoundMachineProof (boundInstance)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1 (exact_OpenInstalledMatrixPositive)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyTargetsV1 (lexicalInstanceShift)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1 (exact_LexicalInstanceHeaders)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+open Paper16AccessibilityMilestoneSharedExchangeHeterogeneousBoundProofV1 (exact_OpenLexicalHeterogeneousBound)
+open Paper16AccessibilityMilestoneSharedExchangeHeterogeneousMatrixProofV1 (exact_OpenHeterogeneousMatrixRelation)
+open Paper16AccessibilityMilestoneSharedExchangeParallelBetaTargetsV1
+open Paper16AccessibilityMilestoneSharedExchangeParallelRelationProofV1 (exact_OpenParallelMatrixRelation)
+open Paper16AccessibilityMilestoneSharedExchangeParallelRelationTargetsV2 (parallelRelation)
+open Paper16AccessibilityMilestoneStructuralStackExchangeInductionTargetsV1 (ExchangeImagePrograms)
+
+attribute [local irreducible] programGraph
+
+theorem exact_OpenInstalledParallelBeta : OpenInstalledParallelBeta := by
+  intro F Decl TV HV P Va U X B α Γ a b body x y va vb syntaxA syntaxB syntaxBody direct back left right
+  let H := lexicalInstanceShift F Decl TV HV
+  let M : ExchangeImagePrograms := {P with bound := boundInstance H}
+  let R := parallelRelation X
+  have headers := exact_LexicalInstanceHeaders F Decl TV HV
+  have first := exact_OpenInstalledMatrixPositive Va (matrixShiftHit Va) headers B α Γ a body x left
+  have second := exact_OpenInstalledMatrixPositive Va (matrixShiftHit Va) headers B α Γ b body y right
+  have laws := exact_OpenParallelMatrixRelation X
+  have bound := exact_OpenLexicalHeterogeneousBound F Decl TV HV P R laws.1 laws.2
+    B α Γ a b va vb syntaxA syntaxB direct back
+  exact exact_OpenHeterogeneousMatrixRelation M R laws.1 true B α Γ a b body z x y
+    bound syntaxBody first second
+
+#print axioms exact_OpenInstalledParallelBeta
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelBetaProofV1

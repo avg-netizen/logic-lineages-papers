@@ -1,0 +1,134 @@
+module
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeTransparentSelectNumericProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedStatFrontProofV1
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFAbsReplayCoreTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneArrowTypingInstallProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneArrowTypingProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleTypedRecipeHeadProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneFreshApplicationProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedCopyFrontProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedCopyRootProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedSelectFrontProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedSelectRootProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedTypingTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleScopedInstLambdaActualProofV1
+
+
+/-! Frozen target SHA-256 6809bd26a05e2c76bd4c7757c54231208db5ecd1ea130d98bd97a42c0f660307. -/
+
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFAbsReplayCoreProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowInternalFreshProbeDispatchOriginalWindowTargets (sourceWindow)
+open NumberedWindowInternalFreshProbeParsedTyped (chosenH)
+open NumberedWindowInternalLiteralAuxRootLeaf (leafAtAuxiliary)
+open NumberedWindowInternalLiteralFiniteScalarGuardProof (finiteCodes finiteScalar)
+open NumberedWindowInternalSparseApplicationFrontend (applicationCore)
+open NumberedWindowInternalSparseCanonicalAddressThinDefinitions (addressScalar)
+open Paper16AccessibilityMilestoneArrowTypingInstallProofV2 (exact_StackedLiteralProbeReports)
+open Paper16AccessibilityMilestoneArrowTypingProofV2 (exact_StoredTypingFromReports)
+open Paper16AccessibilityMilestoneArrowTypingTargetsV2 (ApplicationResultCarrier)
+open Paper16AccessibilityMilestoneCommonTupleTypedRecipeHeadProofV1 (exact_RecipeHeadRowsTuple)
+open Paper16AccessibilityMilestoneCommonTupleCopyHeadRowsTargetsV2 (CopyRootAt)
+open Paper16AccessibilityMilestoneCommonTupleLeafRecipeTargetsV5 (RecipePreserves)
+open Paper16AccessibilityMilestoneCommonTupleFAbsReplayCoreTargetsV1
+open Paper16AccessibilityMilestoneFreshApplicationProofV2 (exact_FreshApplicationFromLeast)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (annType)
+open Paper16AccessibilityMilestoneWrappedJoinedCopyFrontProofV1 (exact_CopyFrontLeafFit)
+open Paper16AccessibilityMilestoneWrappedJoinedCopyFrontTargetsV1 (copyFrontLeaf)
+open Paper16AccessibilityMilestoneWrappedJoinedCopyRootProofV1 (exact_OpenCommonCopyReattachment)
+open Paper16AccessibilityMilestoneWrappedJoinedSelectFrontProofV1 (exact_SelectFrontLeafFit)
+open Paper16AccessibilityMilestoneWrappedJoinedSelectFrontTargetsV1 (selectFrontLeaf)
+open Paper16AccessibilityMilestoneSharedExchangeTransparentSelectTargetsV2 (guardedTransparentSelectLeaf)
+open Paper16AccessibilityMilestoneSharedExchangeTransparentSelectNumericProofV1 (exact_GuardedTransparentSelectLeafFit)
+open Paper16AccessibilityMilestoneWrappedJoinedSelectRootProofV1 (exact_OpenCommonSelectReattachment)
+open Paper16AccessibilityMilestoneWrappedJoinedTypingTargetsV1 (literalInputs)
+
+open Paper16AccessibilityMilestoneCommonTupleSelectCopyHeadRowsTargetsV1 (SelectRootAt)
+open Paper16AccessibilityMilestoneCommonTupleScopedInstLambdaActualProofV1 (exact_OpenScopedInstLambdaActual)
+open Paper16AccessibilityMilestoneSharedExchangeScopedInstLambdaTargetsV1 (ScopedInstLambdaAt)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack)
+open Paper16AccessibilityMilestoneStructuralStackMatrixFrameTargetsV2 (stackMatrixFrameSeed)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (constructorHead)
+open Paper16AccessibilityMilestoneConstructorCoordinatesBagsTargetsV1 (constructorArgument)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastTargetsV1 (guardedChildLeast)
+open NumberedWindowInternalLiteralPackedLeastOnProof (packedLeastOn)
+open NumberedWindowInternalLiteralSingletonShiftHitAtomsMachineProof (shiftHitLiterals)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+
+
+open Paper16AccessibilityMilestoneSharedExchangeTransparentFAbsTargetsV1 (transparentFAbsLeaf)
+
+set_option maxHeartbeats 1250000 in
+theorem exact_OpenFAbsReplayCore : OpenFAbsReplayCore := by
+  intro inner origin keepsInner proofFive S K closed
+  let recipe (T : Spine.Signature) (types : List Ty) (Ann Decl Syntax : Program 1)
+      (old : Nat → Program 3) : Nat → Program 3 :=
+    copyFrontLeaf T types (selectFrontLeaf Ann types
+      (guardedTransparentSelectLeaf Syntax Ann types (inner T types Ann Decl Syntax old)))
+  have preserves : RecipePreserves recipe := by
+    intro T types Ann Decl Syntax old rules annotation declaration syntaxFit oldFit
+    have innerFit := keepsInner T types Ann Decl Syntax old rules annotation declaration syntaxFit oldFit
+    have selectFit := exact_GuardedTransparentSelectLeafFit T types Syntax Ann _ syntaxFit annotation innerFit
+    exact exact_CopyFrontLeafFit T types _ (exact_SelectFrontLeafFit T types Ann _ annotation selectFit)
+  obtain ⟨tv,HV,F,Decl,DA,R,fallback,originLeaf,tvFit,hvFit,declFit,annFit,fallbackFit,originFit,each⟩ :=
+    exact_RecipeHeadRowsTuple recipe preserves S K closed
+  refine ⟨tv,HV,F,Decl,DA,R,fallback,originLeaf,tvFit,hvFit,declFit,annFit,fallbackFit,originFit,?_⟩
+  intro replayLeaf fAbsBase selectBase selectedLeaf oldLeaf
+  obtain ⟨leafFit,each⟩ := each
+  refine ⟨leafFit,?_⟩
+  intro s Pl Tg base V Va bound Pex X baseM C Q Base E L U cv i Qc leaf rawOld
+  obtain ⟨fit,observed,lambdas,atoms,classTransport,vaFit,uFit,coveredFit,sealedFit,qFit,lFit,
+    reverse,ends,stable,selected,guards,fresh,headered,noGround,stored0,stored1,stored3,
+    seedPlaced,placedApp,A,rawFit,hP,fixedProbes,hTv,hCv,hRaw,hL,hI,hApp,hGuard,eachA⟩ := each
+  have copied : CopyRootAt rawOld A.raw := by
+    rw [hRaw]
+    exact exact_OpenCommonCopyReattachment S K F Decl DA R tv HV fallback selectedLeaf
+      (chosenH (literalInputs i L seedPlaced) (sourceWindow K)) declFit headered
+  have tagFive : oldLeaf 5 = transparentFAbsLeaf Va replayLeaf 5 := by
+    change fAbsBase 5 = transparentFAbsLeaf Va replayLeaf 5
+    exact proofFive S K (annType F Decl) Decl Va (leafAtAuxiliary originLeaf)
+  refine ⟨tagFive,fit,observed,lambdas,atoms,classTransport,vaFit,uFit,coveredFit,sealedFit,qFit,lFit,
+    reverse,ends,stable,selected,guards,fresh,headered,noGround,stored0,stored1,stored3,
+    seedPlaced,placedApp,A,rawFit,hP,fixedProbes,hTv,hCv,hRaw,hL,hI,hApp,hGuard,copied,?_⟩
+  intro c
+  obtain ⟨shape,ground,general,freshLeast,freshCarrier,applicationOutput,typing,
+    stepBound,stepLambda,push,targetTyped,variableRow,forward,targetOutcome,outcomeTarget,
+    applicationRow,headRow,caseRows⟩ := eachA c
+  have scalarEq : A.scalar = finiteScalar (addressScalar A.contextGuard A.typeGuard Q A.least)
+      (finiteCodes (sourceWindow K)) := by
+    rw [hTv,hCv,hL]
+    exact hI
+  have appEq : A.application = applicationCore A.least := by
+    rw [hL]
+    exact hApp
+  have resultCarrier : ApplicationResultCarrier A c := by
+    intro α Γ fn arg out applied
+    rw [hGuard] at applied
+    exact (applicationOutput α Γ fn arg out applied).1
+  have probes := exact_StackedLiteralProbeReports S K A Q scalarEq appEq c resultCarrier
+  rw [fixedProbes] at probes
+  have stored := exact_StoredTypingFromReports A c probes
+    (exact_FreshApplicationFromLeast S K (sourceWindow K) A hGuard c freshCarrier freshLeast)
+  have selectedRoot : SelectRootAt A c rawOld := by
+    apply exact_OpenCommonSelectReattachment S K F Decl DA R tv HV fallback selectBase
+      closed declFit headered guards A c hI _ stored
+    rw [hP]
+    exact hRaw
+  let P := admittedStack A.scalar A.contextGuard A.least
+    (stackMatrixFrameSeed (shiftHitLiterals Va (matrixShiftHit Va))) constructorHead
+    (constructorArgument A.scalar (guardedChildLeast Q A.least) (K.map NumberedWindowArithmeticTyCode.encodeTy))
+  have lambdaRow : ScopedInstLambdaAt A (packedLeastOn C E s) U c P :=
+    exact_OpenScopedInstLambdaActual S K F Decl DA R tv HV fallback declFit headered
+      A c hI hL hCv hTv shape typing
+  exact ⟨shape,ground,general,freshLeast,freshCarrier,applicationOutput,typing,
+    stepBound,stepLambda,push,targetTyped,variableRow,forward,targetOutcome,outcomeTarget,
+    applicationRow,headRow,lambdaRow,selectedRoot,caseRows⟩
+
+#print axioms exact_OpenFAbsReplayCore
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFAbsReplayCoreProofV1

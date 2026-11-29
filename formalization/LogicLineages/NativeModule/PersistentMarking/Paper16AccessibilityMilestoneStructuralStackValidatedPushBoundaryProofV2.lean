@@ -1,0 +1,28 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackFrameInstanceProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSelectedBoundaryTransportProofV1
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackValidatedPushBoundaryProofV2
+open Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1
+open Paper16AccessibilityMilestoneStructuralStackFrameInstanceProofV1 (exact_FrameInstanceBoundary)
+attribute [local irreducible]
+  Paper16AccessibilityMilestoneStructuralStackFrameTargetsV1.frameInstanceCore
+  Paper16AccessibilityMilestoneStructuralStackCursorTargetsV1.cursorSeed
+  Paper16AccessibilityMilestoneStructuralStackValidatedPushTargetsV1.validatedPush
+
+set_option maxHeartbeats 20000 in
+theorem exact_ValidatedStackBoundary : ValidatedStackBoundary := by
+  intro S K W A c seed head argument
+  exact Paper16AccessibilityMilestoneSelectedBoundaryTransportProofV1.exact_BoundaryUpdatePush
+    S K W A c
+    (Paper16AccessibilityMilestoneStructuralStackFrameInstanceTargetsV1.framedStack
+      A.scalar A.least seed head argument)
+    (validatedPush A.scalar A.contextGuard)
+    (exact_FrameInstanceBoundary S K W A c seed head argument)
+
+#print axioms exact_ValidatedStackBoundary
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackValidatedPushBoundaryProofV2

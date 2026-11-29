@@ -15,10 +15,12 @@ boundary. These hand-proof papers do not change the checked-target counts below.
 | [Source Expressivity and Control Sensitivity of Ordinal Assignments](19-source-expressivity-and-control-sensitivity/README.md) · [PDF](19-source-expressivity-and-control-sensitivity/paper.pdf) | 18 pages | Actual-source arithmetic, observers, head construction, and ground hardness after an additive-one control change. |
 | [Controlled Ordinal Descents, Restricted Partitions, and Finite Cartier Observers](20-controlled-descents-and-cartier-observers/README.md) · [PDF](20-controlled-descents-and-cartier-observers/paper.pdf) | 14 pages | Growing-budget count transfer, complete finite observers and residue-tuple periods. |
 
-**Current formalization migration:** the [167-statement register](formalization/CURRENT-COMPARISON-TARGETS.json)
-has **148 checked, 19 pending** after exact source-matched verification of
-current ordering/refinement, selected-control comparison, unchanged-control
-foundations, control-sensitivity and Cartier-observer results.
+**Current formalization status:** the [167-statement register](formalization/CURRENT-COMPARISON-TARGETS.json)
+has **167 checked, 0 pending**, completed on 29 November 2026. The final
+Paper 16 arithmetic accessibility, upper bound, effective height, and full main
+statement passed exact native checking with standard Lean axioms. See the
+[final acceptance evidence](formalization/verification/two-sol-resumed-2026-11-28/root/FINAL-ACCEPTANCE-EVIDENCE.json)
+and [source/register validation](formalization/verification/two-sol-resumed-2026-11-28/root/FINAL-REGISTER-VALIDATION.json).
 See the [migration and proof plan](formalization/verification/new-paper-set-2026-11-18/PLAN.md).
 The superseded entries 05–10 are preserved in the [archive](archive/comparison-editions-pre-2026-11-17/README.md),
 with compatibility paths for historical proof references.
@@ -34,10 +36,11 @@ are preserved.
 
 Working manuscripts and a standalone calculator/formalization project from a research programme in mathematical logic. Their source questions were posed by the authors identified below. Each manuscript is independently buildable; the earlier comparison collection cites its included companions for shared proofs. No argument or build requires private vault documents or project conventions.
 
-An incomplete [Lean formalization programme](FORMALIZATION.md) covers the fifteen earlier
-papers. The five current explanatory manuscripts have not been fully ported. Its target register and component statuses distinguish the existing
-checked calculator from the many full paper targets still pending. Every
-dependency absent from the standard libraries remains an explicit obligation.
+The [Lean formalization programme](FORMALIZATION.md) also tracks the fifteen earlier
+papers, whose historical register remains separate. All 167 numbered statements
+of the five current comparison manuscripts have source-matched acceptance
+records. This completion records focused proof checks; it does not claim a
+full-root or CI build.
 
 | Paper | Source problem | Main result |
 |---|---|---|

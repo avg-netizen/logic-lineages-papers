@@ -1,0 +1,47 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeScopedLambdaFromListsTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneMemoStructuralRefinementProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelArgumentProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeParallelConstructorListProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeScopedInstLambdaProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeTypedParallelDispatchProofV1
+
+/-! Frozen target SHA-256 `1507e9c90393467130f01862543e73747e1a18c4f4371aea77b94ec0ec67e60e`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeScopedLambdaFromListsProofV1
+
+open LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalControlGraph (programGraph)
+open Paper16AccessibilityMilestoneMemoStructuralRefinementProofV1 (exact_OpenActualMemoRawExchange)
+open Paper16AccessibilityMilestoneSharedExchangeParallelArgumentProofV1
+  (exact_OpenAlignedTypedArgumentLawFromParallel)
+open Paper16AccessibilityMilestoneSharedExchangeParallelArgumentTargetsV1 (TypedParallelLeastAt)
+open Paper16AccessibilityMilestoneSharedExchangeParallelConstructorListProofV1
+  (exact_OpenParallelConstructorStepsFromListFold)
+open Paper16AccessibilityMilestoneSharedExchangeScopedInstLambdaProofV2
+  (exact_OpenScopedInstLambdaUnderTypedArgumentLaw)
+open Paper16AccessibilityMilestoneSharedExchangeScopedInstLambdaTargetsV2 (AlignedTypedArgumentLawAt)
+open Paper16AccessibilityMilestoneSharedExchangeScopedLambdaFromListsTargetsV1
+open Paper16AccessibilityMilestoneSharedExchangeTypedParallelDispatchProofV1
+  (exact_OpenJoinedTypedParallelLeastFromConstructors)
+open Paper16AccessibilityMilestoneStructuralStackExchangeInductionTargetsV1 (imageExchange)
+
+attribute [local irreducible] programGraph
+
+theorem exact_OpenScopedInstLambdaFromConstructorListFold : OpenScopedInstLambdaFromConstructorListFold := by
+  intro fold S K F Decl DA R TV HV fallback s Pl Tg base V Va H Pex X baseM C Q Base E L cv i U L₀ decl headers
+  obtain ⟨ordinary,numbered⟩ := exact_OpenParallelConstructorStepsFromListFold
+    fold S K F Decl DA R TV HV fallback decl headers
+  have parallel : TypedParallelLeastAt Q L (imageExchange Pex true) :=
+    exact_OpenJoinedTypedParallelLeastFromConstructors exact_OpenActualMemoRawExchange
+      S K F Decl DA R TV HV fallback decl headers ordinary numbered
+  have argumentLaw : AlignedTypedArgumentLawAt s Q C L E i Va U :=
+    exact_OpenAlignedTypedArgumentLawFromParallel exact_OpenActualMemoRawExchange
+      S K F Decl DA R TV HV fallback decl headers parallel
+  exact exact_OpenScopedInstLambdaUnderTypedArgumentLaw
+    S K F Decl DA R TV HV fallback decl headers argumentLaw
+
+#print axioms exact_OpenScopedInstLambdaFromConstructorListFold
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeScopedLambdaFromListsProofV1

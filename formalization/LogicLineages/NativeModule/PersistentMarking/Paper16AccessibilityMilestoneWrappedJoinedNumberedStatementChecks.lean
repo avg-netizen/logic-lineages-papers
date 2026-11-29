@@ -1,0 +1,50 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTargetsV2
+public import LogicLineages.NativeModule.PersistentMarking.Paper16SourceBHAssemblyTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleArithmeticAccessibilityProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneUniformProjectionV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16SourceBHAssemblyProofV1
+
+/-! Exact checks for the four original numbered statements on the frozen
+Paper 16 comparators and the independent source definition of BH. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedNumberedStatementChecks
+
+open ConditionalUpperUniformTargets (UniformAccessibility)
+open ConditionalUpperTargets (UpperStatement)
+open ConditionalHeightEffectiveTargets (HeightIsBHEffective)
+open ConditionalMain16UniformEffectiveCodedTargets (Main16StatementCodedEffective)
+open Paper16AccessibilityMilestoneTargetsV2 (InstalledArithmeticAccessibility)
+open Paper16AccessibilityMilestoneUniformProjectionV2 (exact_InstalledToUniform)
+open Paper16PohlersHullTargetsV1 (bachmannHoward)
+open Paper16SourceBHAssemblyProofV1 (exact_SourceBHConsequencesFromAccessibility)
+
+theorem exact_ArithmeticAccessibility : InstalledArithmeticAccessibility :=
+  Paper16AccessibilityMilestoneCommonTupleArithmeticAccessibilityProofV1.exact_InstalledArithmeticAccessibility
+
+theorem exact_UniformAccessibility : UniformAccessibility :=
+  exact_InstalledToUniform exact_ArithmeticAccessibility
+
+private theorem ordinalConsequences :
+    UpperStatement bachmannHoward ∧ HeightIsBHEffective bachmannHoward ∧
+      Main16StatementCodedEffective bachmannHoward :=
+  exact_SourceBHConsequencesFromAccessibility exact_UniformAccessibility
+
+theorem exact_Upper : UpperStatement bachmannHoward :=
+  ordinalConsequences.1
+
+theorem exact_Height : HeightIsBHEffective bachmannHoward :=
+  ordinalConsequences.2.1
+
+theorem exact_Main : Main16StatementCodedEffective bachmannHoward :=
+  ordinalConsequences.2.2
+
+#print axioms exact_ArithmeticAccessibility
+#print axioms exact_UniformAccessibility
+#print axioms exact_Upper
+#print axioms exact_Height
+#print axioms exact_Main
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneWrappedJoinedNumberedStatementChecks

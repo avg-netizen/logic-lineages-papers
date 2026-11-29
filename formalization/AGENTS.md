@@ -1,3 +1,27 @@
+# Completed comparison — publication to main authorized
+
+The current comparison register is complete: **167 checked / 0 pending / 167**.
+Both Sol6.2/xhigh authors and main have finished; no proof or native jobs remain.
+The latest owner instruction is “please commit and push to main.” This authorizes
+committing the completed work and a non-force fast-forward push to `main`,
+superseding historical branch-only publication restrictions below. Read the
+[publication record](verification/two-sol-resumed-2026-11-28/root/PUBLICATION.md)
+and final acceptance/source evidence. Publication does not start further proof,
+compiler, provider or private work. Earlier allocations below are history.
+
+---
+
+# Historical owner resumption — two Sol6.2/xhigh authors plus main
+
+The latest owner requests “Please continue with the two subagents.” This resumes the two
+Sol6.2/xhigh authors and root proof/native work from pushed d206694ea, superseding the pause
+below. Read the [new release](verification/two-sol-resumed-2026-11-28/RELEASE.md) and STATE.json.
+Baseline163/167 checked; four numbered statements and five original residual fields remain.
+Keep exact/frozen targets, archived drafts, standard axioms and existing per-host compiler guards.
+No provider/private research or additional agents. Earlier pauses remain history.
+
+---
+
 # Paused after the current round — 28 November 2026
 
 The owner requested “please pause after the current round of work is done, then commit and push.”

@@ -1,11 +1,16 @@
 # Current comparison formalization status
 
-The reconciled new-paper register has **160 checked and 7 pending out of 167**.
-Paper 17 retains all checked rows. Paper 16's corrected structural
-interpretation and realization closure are held pending exact printed-source
-correspondence, with their Lean proofs and earlier records preserved. The
-historical 189-statement register remains separate. See the
-[reconciliation review](../reconciliation-2026-11-24/REVIEW.md).
+The current source-exact register is **167 checked and 0 pending out of 167**,
+completed on 29 November 2026. The final original Paper 16 arithmetic
+accessibility, upper bound, effective height and full main statement passed
+native checking with only standard Lean axioms. All original statement text,
+labels, locations and manuscript source pins remain unchanged.
+
+See the [final acceptance evidence](../two-sol-resumed-2026-11-28/root/FINAL-ACCEPTANCE-EVIDENCE.json)
+and [register validation](../two-sol-resumed-2026-11-28/root/FINAL-REGISTER-VALIDATION.json).
+The historical 189-statement register remains separate. The earlier
+[reconciliation review](../reconciliation-2026-11-24/REVIEW.md) is preserved as history.
+No full-root or CI build is claimed.
 
 The entries below are historical round notes; their counts are as of the
 original rounds.

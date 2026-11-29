@@ -33,6 +33,7 @@ import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMileston
 import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackTypedContextCasesProofV1
 import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastProofV1
 import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneRawDepthChildProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSubstitutionInductionSyntaxV2
 import LogicLineages.PersistentMarking.NumberedWindowInternalFreshProbeParsedTypedResultProof
 import LogicLineages.PersistentMarking.NumberedWindowInternalFreshProbeDispatchWitnessSyntaxProof
 import LogicLineages.PersistentMarking.NumberedWindowInternalFreshProbeAlignmentSyntaxProof
@@ -47,6 +48,7 @@ import LogicLineages.PersistentMarking.NumberedWindowInternalSparseScratchMember
 import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalAcceptanceSupportProof
 import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalEqualityTestPredecessorProof
 import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalPositiveUnfoldingSupportProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalRecursionGraphStepSyntaxProof
 
 /-! Frozen target SHA-256 `7ce14312c264238a9c086445b403de2c8ac0638ddea9876733e8bd749bb8c3ff`. -/
 
@@ -65,6 +67,7 @@ open ID1Completion.InternalGraphComposition (OTerm)
 open ID1Completion.InternalGraphCompositionFunctionalityProof (renameInto)
 open ID1Completion.InternalOriginalOrderSyntaxProof (ltF orderRename)
 open ID1Completion.InternalPositiveUnfoldingSupportProof (formulaRelabelComposition)
+open ID1Completion.InternalRecursionGraphStepSyntaxProof (conjunctionRename)
 open ID1Completion.InternalSquareRootArithmeticSupportProof (strictTrans orderRight)
 open ID1Completion.InternalTagArithmeticSyntaxProof (eqn eqnRelabel suc z sucRelabel zRelabel)
 open ID1Completion.InternalTagArithmeticSupportProof (refl symm trans)
@@ -234,7 +237,7 @@ private theorem lexicalListParser (s : NumberedWindowScalarAlgorithm.Settings) (
     rw [inputsRename] at present
     rw [formulaRelabelComposition]
     exact use γ (k ∘ j) Θ parsed (composeScope keep stay)
-      (by simpa only [Term.relabel_relabel] using present)
+      (by simpa only [parserGraph,Term.relabel_relabel] using present)
 
 set_option maxHeartbeats 850000 in
 private theorem physicalSlotOrigin (i : Program 1) (Q L : Program 3) (types : List Nat) (H : Program 2)
@@ -283,7 +286,7 @@ private theorem physicalSlotOrigin (i : Program 1) (Q L : Program 3) (types : Li
   rw [graphRename] at found
   have inImage := headTransport scratchMember (suc z) (bag.relabel j) decoded ![a.relabel j] outputEq found
   apply exact_ConstructorScratchSlotOrigin i g types extras B β Δ (img.relabel j) decoded (a.relabel j)
-    (goal.relabel j) (by simpa only [img,renameAddress] using atImage) inImage
+    (goal.relabel j) (by simpa only [unary,sb,img,renameAddress] using atImage) inImage
   intro γ k Θ seenCtx mappedScratch mappedChild stay contextReport payload mappedMember chosenChild
   let m := k ∘ j
   let stayOriginal := composeScope keep stay
@@ -297,6 +300,8 @@ private theorem physicalSlotOrigin (i : Program 1) (Q L : Program 3) (types : Li
     simpa only [slots,img',m,Term.relabel_relabel] using payload
   have parsed := takeUnary parsedPayload slots mappedScratch img' mappedRaw payload' field
   have lit := exact_OriginalLiteralAddressReport (B := B) (Γ := Θ) dst' (qty.relabel m) (image.relabel m)
+  change Holds B Θ (addressReport (addressTerm dst' (qty.relabel m) (image.relabel m))
+    dst' (qty.relabel m) (image.relabel m)) at lit
   have known : Holds B Θ (unary rawContext dst' img') := by
     simpa only [img',img,renameAddress,dst'] using contextOfAddress lit
   have seen : Holds B Θ (unary rawContext seenCtx img') := by
@@ -315,7 +320,7 @@ private theorem physicalSlotOrigin (i : Program 1) (Q L : Program 3) (types : Li
   have base := renameInto physical h Ξ keep₀
   have inputReport : Holds B Ξ (matrixScratchInputs (stackMatrixBound H)
       (rawS.relabel h) (bare.relabel h) z (decodedS.relabel h) (rawD.relabel h)) := by
-    simpa only [matrixScratchInputs,parserRename,sucRelabel,zRelabel,
+    simpa only [matrixScratchInputs,conjunctionRename,parserRename,sucRelabel,zRelabel,
       ID1Completion.InternalApplicationCertificateConstructorsSyntaxProof.graph3Rename] using base
   have positive : Holds B Ξ (parserGraph (suc (mappedScratch.relabel l)) (rawD.relabel h)) := by
     simpa only [mappedRaw,h,Term.relabel_relabel] using parse
@@ -626,7 +631,7 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
       cases ex : extras
       · have seen := exact_OpenLexicalResultRetape Pl B α Γ src parent node qty eq qLexical
         have typed := renameInto seen j Δ keep
-        simp only [lexicalReportRename,namedTerm,packedBody,rawConsRename,numeralRename,zRelabel] at typed
+        simp only [lexicalReportRename,node,namedTerm,packedBody,rawConsRename,numeralRename,zRelabel] at typed
         apply exact_OpenLexicalTypedOrdinarySource s F Decl DA R TV HV B β Δ (src.relabel j)
           (f.relabel j) (b.relabel j) (qty.relabel j) (goal.relabel j) typed
         intro γ k Θ listTypes stay _ _ _ children
@@ -643,10 +648,12 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
         have bound' := exact_PackedRawFieldBound B γ Θ (numeral 4) [f.relabel m,b.relabel m] (b.relabel m)
           (by simp)
         rw [formulaRelabelComposition]
+        have present : G B Θ (header 4 2) (suc z) ![image.relabel m] := by
+          simpa only [unary,u,m,Term.relabel_relabel] using head'
         apply withList γ m Θ (b.relabel m) (mappedB.relabel k) listTypes (composeScope keep stay)
-          (Or.inl head') run' (by simpa only [Term.relabel_relabel] using children)
+          (Or.inl present) run' (by simpa only [Term.relabel_relabel] using children)
         · exact bound'.map (fun d => orderRight (b.relabel m) (symm (Classical.choice eq')) d)
-        · simpa only [ex,ite_false] using slot'
+        · simpa [ex,m] using slot'
       · exact ordinaryExtra β j Δ keep ex slots.1 slots.2.2
     · let node := numberedTerm f t l b e
       apply exact_ConstructorMatrixNumberedImage bound B α Γ bare z f t l b e image goal (atNode node eq)
@@ -660,7 +667,7 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
         (f.relabel j) (t.relabel j) (l.relabel j) mappedB mappedE eqImage
       have seen := exact_OpenLexicalResultRetape Pl B α Γ src parent node qty eq qLexical
       have typed := renameInto seen j Δ keep
-      simp only [lexicalReportRename,numberedTerm,packedBody,rawConsRename,numeralRename,zRelabel] at typed
+      simp only [lexicalReportRename,node,numberedTerm,packedBody,rawConsRename,numeralRename,zRelabel] at typed
       apply exact_OpenLexicalTypedNumberedSource s F Decl DA R TV HV B β Δ (src.relabel j)
         (f.relabel j) (t.relabel j) (l.relabel j) (b.relabel j) (e.relabel j) (qty.relabel j)
         (goal.relabel j) typed
@@ -675,6 +682,8 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
           (fun d => orderRight slot (symm (Classical.choice eq')) d)
       have head' := renameInto slots.1 k Θ stay
       simp only [unaryRename,sucRelabel,zRelabel,Term.relabel_relabel] at head'
+      have present : G B Θ (header 5 5) (suc z) ![image.relabel m] := by
+        simpa only [unary,u,m,Term.relabel_relabel] using head'
       rw [formulaRelabelComposition]
       cases ex : extras
       · have run' := renameInto runB k Θ stay
@@ -682,17 +691,17 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
         simp only [ID1Completion.InternalApplicationCertificateConstructorsSyntaxProof.graph3Rename,
           zRelabel,Term.relabel_relabel] at run'
         simp only [unaryRename,img,d,ty,u,renameAddress,Term.relabel_relabel] at slot'
-        exact withList γ m Θ (b.relabel m) (mappedB.relabel k) baseTypes keep₀ (Or.inr head') run'
+        exact withList γ m Θ (b.relabel m) (mappedB.relabel k) baseTypes keep₀ (Or.inr present) run'
           (by simpa only [Term.relabel_relabel] using typedBase) (branchBound (b.relabel m) (by simp [panel]))
-          (by simpa only [ex,ite_false] using slot')
+          (by simpa [ex,m] using slot')
       · have run' := renameInto runE k Θ stay
         have slot' := renameInto slots.2.2 k Θ stay
         simp only [ID1Completion.InternalApplicationCertificateConstructorsSyntaxProof.graph3Rename,
           zRelabel,Term.relabel_relabel] at run'
         simp only [unaryRename,img,d,ty,u,renameAddress,Term.relabel_relabel] at slot'
-        exact withList γ m Θ (e.relabel m) (mappedE.relabel k) extraTypes keep₀ (Or.inr head') run'
+        exact withList γ m Θ (e.relabel m) (mappedE.relabel k) extraTypes keep₀ (Or.inr present) run'
           (by simpa only [Term.relabel_relabel] using typedExtra) (branchBound (e.relabel m) (by simp [panel]))
-          (by simpa only [ex,ite_true] using slot')
+          (by simpa [ex,m] using slot')
 
   have readyFrame (σ : Ty) (α : Type) (Γ : List (Formula α))
       (n q r a src dst bare qty parent image rMin : OTerm α) (goal : Formula α)
@@ -767,7 +776,7 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     have rBag := renameInto atBag pos Ω join
     have inBag := renameInto occurs pos Ω join
     simp only [programRename,inputsRename,sucRelabel,zRelabel,frameRename,unaryRename] at frame' cv' aSupp
-    simp only [parserRename,sucRelabel] at dp
+    simp only [parserGraph,programRename,inputsRename,unaryRename,sucRelabel] at dp
     simp only [depthRename,sucRelabel] at qd
     simp only [unaryRename] at qr rBag
     simp only [addressReportRename,Term.relabel_relabel] at ra aa
@@ -785,7 +794,8 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     rw [formulaRelabelComposition]
     apply packed σ η Ω extras (n.relabel all) q' r' a' src' dst' env (qty.relabel all) parent' i'
       (rMin.relabel all) aC' aT' aR' parsed' (bag.relabel pos) (goal.relabel all)
-      frame' (by simpa only [parsed',dst',all,scope,m,Term.relabel_relabel,Function.comp_assoc] using dp)
+      frame' (by
+        simpa only [parserGraph,parsed',dst',all,scope,m,Term.relabel_relabel,Function.comp_assoc] using dp)
       cv' qd qr ra (by simpa only [a',all,Term.relabel_relabel] using aa) aSupp aTy M qL qT shape'
       (by simpa only [r',all,scope,m,pos,Term.relabel_relabel,Function.comp_assoc] using rBag)
       (by simpa only [a',all,scope,m,pos,Term.relabel_relabel,Function.comp_assoc] using inBag)
@@ -863,21 +873,28 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     have rGood := (exact_OpenLiteralFiniteScalarSelf cv TV Q L codes r₀ (rc.relabel l) (rt.relabel l)
       rRaw rightAddr exactR).1
     have srcActual := moveUnary cv (suc z) qctx source (by
-      simpa only [source,src',all,Term.relabel_relabel] using srcEq.map symm) qGood
+      simpa only [source,src',all,Term.relabel_relabel] using srcEq.map ID1Completion.InternalTagArithmeticSupportProof.symm) qGood
     have dstActual := moveUnary cv (suc z) (rc.relabel l) dest (by
-      simpa only [dest,dst',all,Term.relabel_relabel] using dstEq.map symm) rGood
+      simpa only [dest,dst',all,Term.relabel_relabel] using dstEq.map ID1Completion.InternalTagArithmeticSupportProof.symm) rGood
     have rActual : Holds B Ξ (addressReport r₀ dest qtype rRaw) :=
       retapeAddress r₀ (rc.relabel l) (rt.relabel l) rRaw dest qtype rightAddr
-        (by simpa only [dest,dst',all,Term.relabel_relabel] using dstEq.map symm) (typeEq.map symm)
+        (by simpa only [dest,dst',all,Term.relabel_relabel] using dstEq.map ID1Completion.InternalTagArithmeticSupportProof.symm) (typeEq.map ID1Completion.InternalTagArithmeticSupportProof.symm)
     let qScope := l ∘ k
     have qw := renameInto qWindow qScope Ξ (composeScope stay retain)
     rw [windowRename] at qw
     have oldQ : Holds B Ξ (windowAt Q qctx qtype qraw) := by
       simpa only [qctx,qtype,qraw,fc,ty,raw,qScope,Term.relabel_relabel] using qw
+    have contextEq : Holds B Ξ (eqn qctx source) := by
+      simpa only [source,src',all,qctx,Term.relabel_relabel]
+        using srcEq.map ID1Completion.InternalTagArithmeticSupportProof.symm
     have realQ := inputsTransport Q (suc z) ![qctx,qtype,qraw] ![source,qtype,qraw]
-      (fun i => Fin.cases (by simpa only [source,src',all,Term.relabel_relabel] using srcEq.map symm)
+      (fun i => Fin.cases contextEq
         (Fin.cases ⟨refl _⟩ (Fin.cases ⟨refl _⟩ (fun k => Fin.elim0 k))) i) oldQ
     have qLex := erase B δ Ξ source qtype qraw realQ
+    change G B Ξ (checkedFrame i) (suc z)
+      ![frameTerm (src'.relabel l) (dst'.relabel l) (env.relabel l)] at checked
+    change G B Ξ (stackMatrixSeed H) (suc image) ![env.relabel l,z,raw.relabel l] at matrix
+    change G B Ξ L (suc (rr.relabel l)) ![dst'.relabel l,ty.relabel l,image] at selected
     have framedCheck : G B Ξ (checkedFrame i) (suc z) ![frameTerm source dest bare'] := by
       simpa only [source,dest,bare',src',dst',env,all,Term.relabel_relabel] using checked
     have observed : G B Ξ (stackMatrixSeed H) (suc image) ![bare',z,qraw] := by
@@ -952,6 +969,7 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     let E₀ := e'.relabel all
     have ok := renameInto valid l Ξ preserve
     have d₀ := renameInto depthQ l Ξ preserve
+    change G B Θ Arg (suc z) ![Q',A'] at argQ
     have held₀ := renameInto argQ l Ξ preserve
     have empty := renameInto zero l Ξ preserve
     have typed₀ := renameInto atTy l Ξ preserve
@@ -963,10 +981,17 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     have prev := (exact_StackInstanceAtZero i (frameInstanceCore L (cursorSeed seed))
       B δ Ξ E₀ A₀ A₀ empty).mpr ⟨refl _⟩
     have new := (exact_AdmittedInstanceAtZero i L seed B δ Ξ E₀ A₀ A₀ empty).mpr prev
-    have dep := exact_ConstructorArgumentFiniteDepth C Base s Q cv TV codes Ks B δ Ξ N₀ Q₀ A₀ raw d₀
-      (by simpa only [Q₀,Q',all,Term.relabel_relabel] using read) shell held₀
+    have depth' : Holds B Ξ (rawDepthAt (suc N₀) Q₀) := by
+      simpa only [N₀,Q₀,n',q',all,Term.relabel_relabel,Function.comp_assoc] using d₀
+    have acceptedArg : G B Ξ Arg (suc z) ![Q₀,A₀] := by
+      simpa only [Q₀,Q',A₀,A',all,Term.relabel_relabel,Function.comp_assoc] using held₀
+    have dep := exact_ConstructorArgumentFiniteDepth C Base s Q cv TV codes Ks B δ Ξ N₀ Q₀ A₀ raw depth'
+      (by simpa only [Q₀,Q',all,Term.relabel_relabel] using read) shell acceptedArg
+    have accepted : G B Ξ i (suc z) ![A₀] := by
+      simpa only [unary,A₀,A',all,Term.relabel_relabel] using ok
     rw [formulaRelabelComposition]
-    exact use δ all Ξ A₀ m dep (fromScalar δ Ξ A₀ ok) typed₀ (fromInstance δ Ξ E₀ A₀ A₀ new)
+    exact use δ all Ξ A₀ m dep (fromScalar δ Ξ A₀ accepted)
+      (by simpa only [A',all,Term.relabel_relabel] using typed₀) (fromInstance δ Ξ E₀ A₀ A₀ new)
   · intro γ k Θ src dst bare stay frameEq _ _
     let E' := e'.relabel k
     let Q' := q'.relabel k
@@ -994,11 +1019,15 @@ theorem exact_OpenOriginalInstHeadUnderScratchStable : OpenOriginalInstHeadUnder
     let eq := renameInto frameEq l Ξ retain
     have align : Holds B Ξ (eqn (e'.relabel all) (frame.relabel l)) := by
       simpa only [all,E',frame,eqnRelabel,Term.relabel_relabel] using eq
-    have same := headTransport I (suc z) (frame.relabel l) (e'.relabel all) ![b,a.relabel all] (align.map symm)
-      (by simpa only [A',all,frame,Term.relabel_relabel] using atInstance δ Ξ _ _ _ framed)
+    have childInstance := atInstance δ Ξ (frame.relabel l) b (A'.relabel l) framed
+    simp only [A',Term.relabel_relabel] at childInstance
+    have same := headTransport I (suc z) (frame.relabel l) (e'.relabel all) ![b,a.relabel all]
+      (align.map symm) childInstance
     rw [formulaRelabelComposition]
     exact use δ all Ξ b (composeScope stay retain)
-      (by simpa only [N,all,Term.relabel_relabel] using depth) carrier well
+      (by
+        change Holds B Ξ (rawDepthAt (n'.relabel all) b)
+        simpa only [N,all,Term.relabel_relabel] using depth) carrier well
       (fromInstance δ Ξ (e'.relabel all) b (a.relabel all) same)
 
 #print axioms exact_OpenOriginalInstHeadUnderScratchStable

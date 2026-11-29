@@ -1,0 +1,11 @@
+module
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneTargetsV2
+/-! Exact original installed accessibility witness. The original external
+AllTerms and InstalledArithmeticAccessibility predicates are unchanged. -/
+@[expose] public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleArithmeticAccessibilityTargetsV1
+
+def OriginalInstalledArithmeticAccessibility : Prop :=
+  Paper16AccessibilityMilestoneTargetsV2.InstalledArithmeticAccessibility
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleArithmeticAccessibilityTargetsV1

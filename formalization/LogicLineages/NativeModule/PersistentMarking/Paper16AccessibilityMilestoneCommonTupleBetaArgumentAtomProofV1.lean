@@ -1,0 +1,129 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentAtomTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaExistsProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackCoherentErasureProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCarrierShapeLeafProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeFrameLeastProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackExchangeJoinedLeastProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneStructuralStackImageLeastProofV1
+
+/-! Frozen target SHA2569aa7c5079546eac3ce877d943ff1859ffe850c0e28620980dfc4c117ee059140. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentAtomProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open NumberedWindowScalarAlgorithm (Settings)
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalGraphComposition (OTerm)
+open ID1Completion.InternalTagArithmeticSyntaxProof (eqn z suc)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowInternalCoverNamedLeafMeasureTargets (namedMeasureBase)
+open NumberedWindowInternalFreshProbeDispatchOriginalWindowTargets (sourceWindow)
+open NumberedWindowInternalLiteralBiAuxBaseWindowLiftProof (joinedBiAuxBase)
+open NumberedWindowInternalLiteralFiniteScalarGuardProof (finiteCodes finiteScalar)
+open NumberedWindowInternalLiteralNormalizedAuxSyntaxProof (unitAuxSyntax)
+open NumberedWindowInternalLiteralStrictMeasuredMemoTransportProof (selectedBiAuxType)
+open NumberedWindowInternalLiteralStrictMeasuredScratchProof (measuredStrictCover)
+open NumberedWindowInternalLiteralTypedMemoLeastLawsProof (memoFilteredLeast)
+open NumberedWindowInternalLiteralTypedMemoUnfoldingProof (recursiveTypedMemo)
+open NumberedWindowInternalLiteralSingletonShiftHitAtomsMachineProof (shiftHitLiterals)
+open NumberedWindowInternalSparseCanonicalAddressThinDefinitions (addressScalar)
+open NumberedWindowInternalSparseDirectedSeen (acceptEdge)
+open NumberedWindowInternalSparsePassWindowTargets (windowAt)
+open NumberedWindowInternalSparsePathEnvelopeTargets (unary)
+open NumberedWindowInternalSparseRawFunctionFrame (termShape)
+open NumberedWindowInternalSparseFieldParserTargets (parserGraph)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalCoherenceTargetsV1 (coherentBase)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedConstructorsTargetsV1 (typedTermPrograms)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixTargetsV1 (matrixContextAt)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixZeroShiftTargetsV1 (zeroShiftSyntax)
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalCoherentFreshTargetsV3 (lexicalFormer lexicalFreshWindow)
+open Paper16AccessibilityMilestoneCarrierShapeTargetsV2 (HeaderedSyntaxLeaf)
+open Paper16AccessibilityMilestoneConstructorCoordinatesMeasureTargetsV1 (actualTermMeasure)
+open Paper16AccessibilityMilestoneSharedExchangeCalibrationTargetsV1 (lexicalExchangePrograms)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (DeclarationTypeFit)
+open Paper16AccessibilityMilestoneStructuralStackBoundSeedTargetsV1 (G)
+open Paper16AccessibilityMilestoneStructuralStackCoherentWindowTargetsV3 (lexicalBase finiteTypeProgram)
+open Paper16AccessibilityMilestoneStructuralStackFrameTargetsV1 (frameTerm)
+open Paper16AccessibilityMilestoneStructuralStackTypedFrameTargetsV2 (checkedFrame)
+open Paper16AccessibilityMilestoneStructuralStackExchangeObservedAttachTargetsV1 (structuralExchangeProgram)
+open Paper16AccessibilityMilestoneStructuralStackExchangeOpenMemoTargetsV1 (D)
+open Paper16AccessibilityMilestoneStructuralStackMatrixBoundTargetsV2 (stackMatrixBound stackMatrixSeed)
+open Paper16AccessibilityMilestoneStructuralStackTypedContextTargetsV1 (typedContextGuard)
+
+open NumberedWindowInternalCoverLambdaLayerTargets (lambdaTerm)
+open NumberedWindowInternalSparsePathEnvelopeTargets (rawCons)
+open Paper16AccessibilityMilestoneStructuralStackExchangeInductionTargetsV1 (ExchangeImagePrograms)
+
+open ID1Completion.SourcePresentation (sourceBody)
+open NumberedWindowInternalProbeTargets (typeCode)
+open NumberedWindowOriginalComputabilityFormulaTargets (formulaType)
+open SourceComputabilityFormulaSupportProof (numeral)
+open NumberedWindowArithmeticTyCode (encodeTy)
+open Paper16AccessibilityMilestoneTargetsV2 (InstalledWindow CarrierTypingCases)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack)
+open Paper16AccessibilityMilestoneStructuralStackMatrixFrameTargetsV2 (stackMatrixFrameSeed)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (constructorHead)
+open Paper16AccessibilityMilestoneConstructorCoordinatesBagsTargetsV1 (constructorArgument)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastTargetsV1 (guardedChildLeast)
+open Paper16AccessibilityMilestoneRawDepthTargetsV3 (rawDepthAt)
+open Paper16AccessibilityMilestoneSubstitutionInductionTargetsV2 (carrierOn typedOn instantiated)
+open NumberedWindowInternalFreshProbeParsedEmitter (rawLeast)
+open NumberedWindowInternalSparseAddressPositiveOpenTargets (addressReport)
+
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1 (matrixBetaAt)
+open Paper16AccessibilityMilestoneBetaInstanceTransportSingletonMatrixTargetsV1 (singletonMatrixValue)
+
+open NumberedWindowInternalSparsePathEnvelope (field)
+open NumberedWindowInternalLiteralSingletonBoundOpenRowsProof (boundTerm)
+open Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationTargetsV1 (retainedAtom)
+open Paper16AccessibilityMilestoneBetaInstanceTransportCongruenceTargetsV1 (argumentObserver)
+open NumberedWindowInternalSparseRoundObservationTargets (closed)
+
+open Paper16AccessibilityMilestoneCommonTupleBetaArgumentAtomTargetsV1
+open Paper16AccessibilityMilestoneStructuralStackCoherentErasureProofV1 (exact_CoherentWindowErasure)
+open Paper16AccessibilityMilestoneCarrierShapeLeafProofV2 (exact_UnitAuxSyntaxHeaders)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalSingletonPolicyProofV1 (exact_OpenLexicalInstanceSyntax)
+open Paper16AccessibilityMilestoneStructuralStackExchangeJoinedLeastProofV1 (exact_JoinedStructuralLeastLaws)
+open Paper16AccessibilityMilestoneStructuralStackImageLeastProofV1 (exact_FilteredMemoLeastPreserves)
+open Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationProofV1
+  (exact_RetainedAtomArgumentClosed exact_BoundZeroArgumentClosed)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1 (matrixFallbackAt)
+
+attribute [local irreducible] programGraph
+
+theorem exact_OpenActualRetainedArgumentClosed : OpenActualRetainedArgumentClosed := by
+  intro S K F Decl DA Req TV HV fallback s Pl Tg base V Va H Pex X baseM C Q Base E L cv i U
+    decl headers B α Γ ctx dom cod fn n value bottom read typed
+  have lexical := exact_CoherentWindowErasure s F Decl DA Req HV V TV baseM
+    (lexicalFormer s F Decl DA Req TV HV) (exact_UnitAuxSyntaxHeaders V TV headers)
+    B α Γ (rawCons dom ctx) cod (retainedAtom bottom cod n) typed
+  have acceptedBody := exact_OpenLexicalInstanceSyntax s F Decl DA Req TV HV
+    (rawCons dom ctx) (retainedAtom bottom cod n) cod lexical
+  obtain ⟨_,endpoints,_,_⟩ := exact_JoinedStructuralLeastLaws s Pex base Tg V TV fallback
+  exact exact_RetainedAtomArgumentClosed s base Tg V TV baseM E (matrixShiftHit Va)
+    (matrixFallbackAt Va (matrixShiftHit Va)) L endpoints B α Γ ctx dom cod fn n value bottom read acceptedBody
+
+theorem exact_OpenActualBoundZeroArgumentClosed : OpenActualBoundZeroArgumentClosed := by
+  intro S K F Decl DA Req TV HV fallback s Pl Tg base V Va H Pex X baseM C Q Base E L cv i U
+    decl headers B α Γ ctx ty fn value read typed
+  have lexical := exact_CoherentWindowErasure s F Decl DA Req HV V TV baseM
+    (lexicalFormer s F Decl DA Req TV HV) (exact_UnitAuxSyntaxHeaders V TV headers)
+    B α Γ (rawCons ty ctx) ty (boundTerm ty z) typed
+  have acceptedBody := exact_OpenLexicalInstanceSyntax s F Decl DA Req TV HV
+    (rawCons ty ctx) (boundTerm ty z) ty lexical
+  obtain ⟨back,endpoints,stable,reports⟩ := exact_JoinedStructuralLeastLaws s Pex base Tg V TV fallback
+  have filtered := exact_FilteredMemoLeastPreserves C Base s back stable reports
+  exact exact_BoundZeroArgumentClosed s base Tg V TV baseM E (matrixShiftHit Va)
+    (matrixFallbackAt Va (matrixShiftHit Va)) L endpoints filtered B α Γ ctx ty fn value read acceptedBody
+
+#print axioms exact_OpenActualRetainedArgumentClosed
+#print axioms exact_OpenActualBoundZeroArgumentClosed
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentAtomProofV1

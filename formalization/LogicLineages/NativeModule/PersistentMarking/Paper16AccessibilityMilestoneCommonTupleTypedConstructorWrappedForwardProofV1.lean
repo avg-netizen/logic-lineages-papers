@@ -1,0 +1,16 @@
+module
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleTypedConstructorWrappedForwardTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleFocusedConstructorWrappedForwardProofV1
+
+/-! Frozen targetc0c679a342e05847778d1178d31dad5337f0d1ece91245e12386a1b53ce5c58d. -/
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleTypedConstructorWrappedForwardProofV1
+open Paper16AccessibilityMilestoneConstructorRuleRowsContextTypedFocusTargetsV1 (typedFocus)
+open Paper16AccessibilityMilestoneCommonTupleTypedConstructorWrappedForwardTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleFocusedConstructorWrappedForwardProofV1 (exact_OpenFocusedConstructorLiteralWrappedRaw)
+
+theorem exact_OpenTypedConstructorLiteralWrappedRaw : OpenTypedConstructorLiteralWrappedRaw := by
+  intro S K s base T V TV M cv i leaf Ann C W L Hraw Qc
+  exact exact_OpenFocusedConstructorLiteralWrappedRaw S K s base T V TV M cv i leaf (typedFocus Ann) C W L Hraw Qc
+#print axioms exact_OpenTypedConstructorLiteralWrappedRaw
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleTypedConstructorWrappedForwardProofV1

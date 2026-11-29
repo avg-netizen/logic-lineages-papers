@@ -1,0 +1,20 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeStrictBetaProjectionTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1
+
+/-! Frozen target SHA-256 `a10dec36afbf6305c374bb4c5849bb23d22122f8eb559ff584e6a369da421194`. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeStrictBetaProjectionProofV1
+
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1 (exact_OpenInstalledMatrixPositive)
+open Paper16AccessibilityMilestoneSharedExchangeStrictBetaProjectionTargetsV1
+
+theorem exact_OpenTypedBetaMatrixProjection : OpenTypedBetaMatrixProjection := by
+  intro V H headers B α Γ a q r held
+  exact exact_OpenInstalledMatrixPositive V H headers B α Γ a q r held
+
+#print axioms exact_OpenTypedBetaMatrixProjection
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneSharedExchangeStrictBetaProjectionProofV1

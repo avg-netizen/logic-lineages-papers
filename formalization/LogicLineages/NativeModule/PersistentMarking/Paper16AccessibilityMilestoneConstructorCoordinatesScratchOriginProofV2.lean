@@ -119,13 +119,13 @@ theorem exact_ConstructorScratchSlotOrigin : ConstructorScratchSlotOrigin := by
     change Nonempty (Derivation B Ω (programGraph parsed seeds
       (fun n : Fin 1 => ((![x.relabel j] : Fin 1 → OTerm β) n).relabel k))) at h
     rw [inputsRename] at h
-    simpa only [m,Term.relabel_relabel] using h
+    simpa only [unary,m,Term.relabel_relabel] using h
   have contextActual : Nonempty (Derivation B Ω (unary rawContext ctx (x.relabel m))) := by
     have h := inputs 1
     change Nonempty (Derivation B Ω (programGraph rawContext ctx
       (fun n : Fin 1 => ((![x.relabel j] : Fin 1 → OTerm β) n).relabel k))) at h
     rw [inputsRename] at h
-    simpa only [m,Term.relabel_relabel] using h
+    simpa only [unary,m,Term.relabel_relabel] using h
   have mappedMember : Nonempty (Derivation B Ω (memberGraph (out.relabel k) (a.relabel m))) := by
     have h := renameInto unsorted k Ω stay
     rw [graphRename] at h

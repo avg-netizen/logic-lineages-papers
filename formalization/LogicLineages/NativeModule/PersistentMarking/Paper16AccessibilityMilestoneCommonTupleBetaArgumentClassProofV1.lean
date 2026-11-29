@@ -1,0 +1,143 @@
+module
+
+public import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentClassTargetsV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentAtomProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaExistsProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneCarrierShapeLeafProofV2
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportObserverProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportCongruenceProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationProofV1
+import LogicLineages.NativeModule.PersistentMarking.Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralStrictImageRetapeProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalLiteralSingletonLambdaOpenRowsProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalSparseRoundObservationSyntaxProof
+import LogicLineages.PersistentMarking.NumberedWindowInternalCoverSelectedGrammarLambdaOwnTermPartProof
+import LogicLineages.OrdinalComparison.TerminationOrdering.ID1Completion.InternalGraphCompositionFunctionalityProof
+
+/-! Frozen target SHA2565d31b8533cc013074cfef7398d207a3c572efb3239acd580e3491964e143fa4c. -/
+
+public section
+namespace LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentClassProofV1
+
+open FirstOrder Language LogicLineages.OrdinalComparison.TerminationOrdering
+open NumberedWindowScalarAlgorithm (Settings)
+open PositiveArithmeticOperators ID1Completion.InternalCalculus ID1Completion.InternalControlGraph
+open ID1Completion.InternalGraphComposition (OTerm)
+open ID1Completion.InternalTagArithmeticSyntaxProof (eqn z suc)
+open LogicLineages.ComputabilityKnowledge.GorbowPRProgram (Program)
+open NumberedWindowArithmeticScalarTargets (fixed)
+open NumberedWindowInternalCoverNamedLeafMeasureTargets (namedMeasureBase)
+open NumberedWindowInternalFreshProbeDispatchOriginalWindowTargets (sourceWindow)
+open NumberedWindowInternalLiteralBiAuxBaseWindowLiftProof (joinedBiAuxBase)
+open NumberedWindowInternalLiteralFiniteScalarGuardProof (finiteCodes finiteScalar)
+open NumberedWindowInternalLiteralNormalizedAuxSyntaxProof (unitAuxSyntax)
+open NumberedWindowInternalLiteralStrictMeasuredMemoTransportProof (selectedBiAuxType)
+open NumberedWindowInternalLiteralStrictMeasuredScratchProof (measuredStrictCover)
+open NumberedWindowInternalLiteralTypedMemoLeastLawsProof (memoFilteredLeast)
+open NumberedWindowInternalLiteralTypedMemoUnfoldingProof (recursiveTypedMemo)
+open NumberedWindowInternalLiteralSingletonShiftHitAtomsMachineProof (shiftHitLiterals)
+open NumberedWindowInternalSparseCanonicalAddressThinDefinitions (addressScalar)
+open NumberedWindowInternalSparseDirectedSeen (acceptEdge)
+open NumberedWindowInternalSparsePassWindowTargets (windowAt)
+open NumberedWindowInternalSparsePathEnvelopeTargets (unary)
+open NumberedWindowInternalSparseRawFunctionFrame (termShape)
+open NumberedWindowInternalSparseFieldParserTargets (parserGraph)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalCoherenceTargetsV1 (coherentBase)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedConstructorsTargetsV1 (typedTermPrograms)
+open Paper16AccessibilityMilestoneBetaInstanceTransportLexicalTypedMatrixTargetsV1 (matrixContextAt)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixShiftTargetsV2 (matrixShiftHit)
+open Paper16AccessibilityMilestoneBetaInstanceTransportMatrixZeroShiftTargetsV1 (zeroShiftSyntax)
+open Paper16AccessibilityMilestoneBetaTargetProgramLexicalCoherentFreshTargetsV3 (lexicalFormer lexicalFreshWindow)
+open Paper16AccessibilityMilestoneCarrierShapeTargetsV2 (HeaderedSyntaxLeaf)
+open Paper16AccessibilityMilestoneConstructorCoordinatesMeasureTargetsV1 (actualTermMeasure)
+open Paper16AccessibilityMilestoneSharedExchangeCalibrationTargetsV1 (lexicalExchangePrograms)
+open Paper16AccessibilityMilestoneStructuralStackAnnotationTargetsV1 (DeclarationTypeFit)
+open Paper16AccessibilityMilestoneStructuralStackBoundSeedTargetsV1 (G)
+open Paper16AccessibilityMilestoneStructuralStackCoherentWindowTargetsV3 (lexicalBase finiteTypeProgram)
+open Paper16AccessibilityMilestoneStructuralStackFrameTargetsV1 (frameTerm)
+open Paper16AccessibilityMilestoneStructuralStackTypedFrameTargetsV2 (checkedFrame)
+open Paper16AccessibilityMilestoneStructuralStackExchangeObservedAttachTargetsV1 (structuralExchangeProgram)
+open Paper16AccessibilityMilestoneStructuralStackExchangeOpenMemoTargetsV1 (D)
+open Paper16AccessibilityMilestoneStructuralStackMatrixBoundTargetsV2 (stackMatrixBound stackMatrixSeed)
+open Paper16AccessibilityMilestoneStructuralStackTypedContextTargetsV1 (typedContextGuard)
+
+open NumberedWindowInternalCoverLambdaLayerTargets (lambdaTerm)
+open NumberedWindowInternalSparsePathEnvelopeTargets (rawCons)
+open Paper16AccessibilityMilestoneStructuralStackExchangeInductionTargetsV1 (ExchangeImagePrograms)
+
+open ID1Completion.SourcePresentation (sourceBody)
+open NumberedWindowInternalProbeTargets (typeCode)
+open NumberedWindowOriginalComputabilityFormulaTargets (formulaType)
+open SourceComputabilityFormulaSupportProof (numeral)
+open NumberedWindowArithmeticTyCode (encodeTy)
+open Paper16AccessibilityMilestoneTargetsV2 (InstalledWindow CarrierTypingCases)
+open Paper16AccessibilityMilestoneStructuralStackAdmittedTargetsV1 (admittedStack)
+open Paper16AccessibilityMilestoneStructuralStackMatrixFrameTargetsV2 (stackMatrixFrameSeed)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTargetsV1 (constructorHead)
+open Paper16AccessibilityMilestoneConstructorCoordinatesBagsTargetsV1 (constructorArgument)
+open Paper16AccessibilityMilestoneConstructorCoordinatesTypedLeastTargetsV1 (guardedChildLeast)
+open Paper16AccessibilityMilestoneRawDepthTargetsV3 (rawDepthAt)
+open Paper16AccessibilityMilestoneSubstitutionInductionTargetsV2 (carrierOn typedOn instantiated)
+open NumberedWindowInternalFreshProbeParsedEmitter (rawLeast)
+open NumberedWindowInternalSparseAddressPositiveOpenTargets (addressReport)
+
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixTargetsV1 (matrixBetaAt)
+open Paper16AccessibilityMilestoneBetaInstanceTransportSingletonMatrixTargetsV1 (singletonMatrixValue)
+
+open NumberedWindowInternalSparsePathEnvelope (field)
+open NumberedWindowInternalLiteralSingletonBoundOpenRowsProof (boundTerm)
+open Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationTargetsV1 (retainedAtom)
+open Paper16AccessibilityMilestoneBetaInstanceTransportCongruenceTargetsV1 (argumentObserver)
+open NumberedWindowInternalSparseRoundObservationTargets (closed)
+
+open NumberedWindowInternalLiteralFullAuxiliaryDecoratorProof (childGuardedLeast)
+open NumberedWindowInternalLiteralPackedLeastOnProof (packedLeastOn)
+open NumberedWindowInternalLiteralSingletonBoundMachineProof (boundInstance)
+
+open Paper16AccessibilityMilestoneCommonTupleBetaArgumentClassTargetsV1
+open Paper16AccessibilityMilestoneCommonTupleBetaExistsProofV1 (exact_OpenActualTypedBetaExists)
+open Paper16AccessibilityMilestoneBetaInstanceTransportObserverProofV1 (exact_ParametricLeastObservation)
+open Paper16AccessibilityMilestoneBetaInstanceTransportCongruenceProofV1 (exact_BetaObservationSwap)
+open Paper16AccessibilityMilestoneBetaInstanceTransportAtomObservationProofV1 (exact_KnownBetaArgumentObservation)
+open Paper16AccessibilityMilestoneBetaInstanceTransportInstalledMatrixPositiveProofV1 (exact_OpenInstalledMatrixPositive)
+open NumberedWindowInternalLiteralStrictImageRetapeProof (exact_OpenStrictChildPrimitiveReport)
+open NumberedWindowInternalLiteralSingletonLambdaOpenRowsProof (exact_OpenLambdaRead)
+open NumberedWindowInternalSparseRoundObservationSyntaxProof (observedRename)
+open NumberedWindowInternalCoverSelectedGrammarLambdaOwnTermPartProof (lambdaRename)
+open NumberedWindowInternalSparseRoundObservationTargets (observed)
+open ID1Completion.InternalGraphCompositionFunctionalityProof (renameInto)
+open ID1Completion.InternalTagArithmeticSyntaxProof (sucRelabel)
+open Paper16AccessibilityMilestoneCarrierShapeLeafProofV2 (exact_UnitAuxSyntaxHeaders)
+
+attribute [local irreducible] programGraph
+
+theorem exact_OpenActualArgumentClassFromClosed : OpenActualArgumentClassFromClosed := by
+  intro S K F Decl DA Req TV HV fallback s Pl Tg base V Va H Pex X baseM C Q Base E L cv i U
+    decl headers B α Γ ctx dom cod literal canonical body original selected goal
+    typedArg typedBody classCall computed least law use
+  let fn := lambdaTerm dom body
+  have bodyRead := (exact_OpenLambdaRead (B := B) (Γ := Γ) dom body).2.2
+  have initial := (exact_KnownBetaArgumentObservation U L B α Γ fn ctx dom cod literal body original
+    (suc selected) bodyRead computed).2 least
+  have primitive := exact_OpenStrictChildPrimitiveReport (packedLeastOn C E s) ctx dom literal canonical classCall
+  obtain ⟨closedLaw⟩ := law
+  obtain ⟨first⟩ := initial
+  have moved := exact_ParametricLeastObservation C E s (argumentObserver U L) B α Γ
+    ctx dom dom cod fn literal canonical (suc selected)
+    ⟨Derivation.conjunctionIntroduction closedLaw first⟩ primitive
+  apply exact_OpenActualTypedBetaExists S K F Decl DA Req TV HV fallback decl headers
+    B α Γ ctx dom cod canonical body goal typedArg typedBody
+  intro β j Δ image keep actual _
+  have read := (exact_OpenLambdaRead (B := B) (Γ := Δ) (dom.relabel j) (body.relabel j)).2.2
+  have seen := renameInto moved j Δ keep
+  simp only [observedRename,sucRelabel,fn,lambdaRename] at seen
+  have result := (exact_KnownBetaArgumentObservation U L B β Δ
+    (lambdaTerm (dom.relabel j) (body.relabel j)) (ctx.relabel j) (dom.relabel j) (cod.relabel j)
+    (canonical.relabel j) (body.relabel j) image (suc (selected.relabel j)) read actual).1 seen
+  have bare := exact_OpenInstalledMatrixPositive Va (matrixShiftHit Va)
+    (exact_UnitAuxSyntaxHeaders V TV headers) B β Δ (canonical.relabel j) (body.relabel j) image actual
+  exact use β j Δ image keep bare result
+
+#print axioms exact_OpenActualArgumentClassFromClosed
+
+end LogicLineages.PersistentMarking.Paper16AccessibilityMilestoneCommonTupleBetaArgumentClassProofV1
