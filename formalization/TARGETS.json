@@ -1386,28 +1386,51 @@
           "label": "cor:consumers",
           "file": "02-exponential-comparison/paper.tex",
           "line": 498,
-          "statement_latex": "[Further exact consumers]\\label{cor:consumers}\nThe same procedures decide equality of finite-valued ordinal vectors\nover any finite set of independent ground variables, and strict/weak\nvector comparison and bounded norm for finite-valued $\\mathcal O$-vectors\nwith one independent ground variable.  They also decide comparison\nafter any fixed affine one-parameter substitution with nonnegative\ninteger coefficients and positive coordinate values for finitely many\nground variables: explicitly,\n$x_i=a_i n+b_i$ with $a_i,b_i\\in\\mathbb N$ and $a_i+b_i>0$.",
+          "statement_latex": "[Further exact consumers]\\label{cor:consumers}\nConsider nonempty finite vectors whose components are terms of\n$\\mathcal F_d$, with zero padding beyond their lengths. The same\nprocedures decide equality of such vectors over any finite set of\nindependent ground variables. With one independent ground variable,\nthey decide strict/weak vector comparison and the bounded-norm condition\nthat every component norm is at most the zeroth component norm.\nThey also decide comparison of such vectors after any fixed affine\none-parameter substitution\n$x_i=a_i n+b_i$, where $a_i,b_i\\in\\mathbb N$ and $a_i+b_i>0$.",
           "status": "pending",
           "accepted_declaration": null,
           "frozen_comparator": null,
           "completion_audit": {
-            "date": "2026-11-05",
-            "report": "audits/PENDING-STATEMENTS-2026-11-05.json",
-            "classification": "assembly_or_source_contract",
-            "source_sha256": "43f672a96e5067feb41f33ad19bfbeff078814d01717cb18ff77ba0e891d80c7",
-            "remaining_obligation": "The printed finite-valued ordinal/O-vector domain includes collapse terms. Finite-valuedness does not imply membership in the pure exponential-polynomial fragment covered by the scalar procedures. No accepted reduction/decision theorem covers that broader domain. This is an unresolved source/proof scope gap, not a proved counterexample and not merely componentwise vector bookkeeping.",
-            "next_completion_step": "Resolve the exact intended domain first. Keeping the printed broad scope requires a genuine collapse-language decision bridge; narrowing it to the proved exponential fragment would be an explicit manuscript correction. Reuse the already complete affine clause.",
-            "upstream_blockers": [],
-            "historical_report": "audits/PENDING-STATEMENTS-2026-11-04.json",
-            "review_scope": "Register and archived-evidence reconciliation at the pinned checkpoint; no new native proof acceptance."
+            "date": "2026-11-29",
+            "report": "../PROSE-LEAN-RECONCILIATION-2026-11-29.md",
+            "classification": "explicit-source-scope-correction; native acceptance still pending",
+            "source_sha256": "714c2328ab4496933f83fd740968a0af2e098434a440e5852b5eaf61886e8962",
+            "remaining_obligation": "Freeze and check a comparator for the corrected exponential-vector statement before any formal promotion. The old broader O-vector target is unchanged and unproved.",
+            "next_completion_step": "Reuse accepted scalar identity, unary comparison and affine substitution only at the corrected syntactic scope. This prose task authorizes no new compiler/proof round.",
+            "historical_report": "verification/prose-reconciliation-2026-11-29/BASELINE.json",
+            "review_scope": "Manuscript statement/proof reconciliation and document checks; no new native proof acceptance."
           },
           "source_issue": {
-            "state": "Unresolved printed-domain/proof-scope gap; no counterexample claimed",
-            "scope": "Finite-valued original ordinal/O syntax includes collapse terms. The checked exponential-polynomial scalar procedures and affine clause do not cover that broader vector claim.",
-            "evidence": "EXTERNAL-CONTINUATION-2026-10-30.md"
-          }
+            "state": "Resolved by explicit scope correction, 2026-11-29; broader claim withdrawn",
+            "scope": "Components must be positive exponential terms, with zero padding. No claim for arbitrary finite-valued collapse syntax. The corrected consumer remains pending formal acceptance.",
+            "evidence": "../PROSE-LEAN-RECONCILIATION-2026-11-29.md",
+            "historical_row": "verification/prose-reconciliation-2026-11-29/BASELINE.json",
+            "broad_frozen_target_preserved": "LogicLineages/ComputabilityKnowledge/Paper02FiniteVectorConsumerTargets.lean"
+          },
+          "completion_audit_history": [
+            {
+              "date": "2026-11-05",
+              "report": "audits/PENDING-STATEMENTS-2026-11-05.json",
+              "classification": "assembly_or_source_contract",
+              "source_sha256": "43f672a96e5067feb41f33ad19bfbeff078814d01717cb18ff77ba0e891d80c7",
+              "remaining_obligation": "The printed finite-valued ordinal/O-vector domain includes collapse terms. Finite-valuedness does not imply membership in the pure exponential-polynomial fragment covered by the scalar procedures. No accepted reduction/decision theorem covers that broader domain. This is an unresolved source/proof scope gap, not a proved counterexample and not merely componentwise vector bookkeeping.",
+              "next_completion_step": "Resolve the exact intended domain first. Keeping the printed broad scope requires a genuine collapse-language decision bridge; narrowing it to the proved exponential fragment would be an explicit manuscript correction. Reuse the already complete affine clause.",
+              "upstream_blockers": [],
+              "historical_report": "audits/PENDING-STATEMENTS-2026-11-04.json",
+              "review_scope": "Register and archived-evidence reconciliation at the pinned checkpoint; no new native proof acceptance."
+            }
+          ]
         }
-      ]
+      ],
+      "prose_reconciliation_2026_11_29": {
+        "report": "../PROSE-LEAN-RECONCILIATION-2026-11-29.md",
+        "previous_source_sha256": "43f672a96e5067feb41f33ad19bfbeff078814d01717cb18ff77ba0e891d80c7",
+        "current_source_sha256": "714c2328ab4496933f83fd740968a0af2e098434a440e5852b5eaf61886e8962",
+        "numbered_statement_changes": [
+          "02-exponential-comparison:cor:consumers"
+        ],
+        "accepted_declarations_and_frozen_targets_unchanged": true
+      }
     },
     {
       "paper": "03-joint-embedding-finite-forests",
@@ -10421,7 +10444,7 @@
           "kind": "corollary",
           "label": "cor:finite",
           "file": "12-common-knowledge-necessitation/paper.tex",
-          "line": 258,
+          "line": 287,
           "statement_latex": "\\label{cor:finite}\nFor every fixed external $r\\in\\N$, $\\KT\\vdash E_\\top^r(\\theta)$,\nwhere $E_\\top^0(\\theta)=\\theta$ and\n$E_\\top^{r+1}(\\theta)=E_\\top(E_\\top^r(\\theta))$.",
           "status": "checked",
           "accepted_declaration": "LogicLineages.ComputabilityKnowledge.CertifiedSourceProvabilityCompletion.LiteralStatementChecks.literalFiniteIteration",
@@ -10476,7 +10499,7 @@
           "kind": "theorem",
           "label": "thm:consistency",
           "file": "12-common-knowledge-necessitation/paper.tex",
-          "line": 288,
+          "line": 317,
           "statement_latex": "\\label{thm:consistency}\nThe source theories KT and $\\KT+\\mathsf{UBF}$ are consistent when\ntheir base is $\\mathsf{PA}(L)$ with its standard definitional syntax\napparatus. Here $\\mathsf{UBF}$ is the source untyped Barcan principle\nfor universally known closed-arithmetic-term instances.",
           "status": "checked",
           "accepted_declaration": "LogicLineages.ComputabilityKnowledge.SourceBaseCompletion.StatementChecks.completeSourcePair",
@@ -10576,7 +10599,14 @@
           ],
           "coverage_note": "Intrinsic full PA(L), all declared U/u syntax names and numeric vectors with both numeral polarities, same revision-ground interpretation and validity, self-indexed actual D proof calibration, all three selected-agent clauses and simultaneous actual KT/KT+UBF consistency in ONE tuple. Source Base is specified by these representations, not by an unprinted unique finite axiom list. No HB/Lob/conservativity premise."
         }
-      ]
+      ],
+      "prose_reconciliation_2026_11_29": {
+        "report": "../PROSE-LEAN-RECONCILIATION-2026-11-29.md",
+        "previous_source_sha256": "7837a0498407b5f9b2a892d6478f02f250943ae62ff69649474700cef89bb4bc",
+        "current_source_sha256": "bdd09aca281a488100c340e5e7c88146d008cb5309be52a720ecb269b1a333ef",
+        "numbered_statement_changes": [],
+        "accepted_declarations_and_frozen_targets_unchanged": true
+      }
     },
     {
       "paper": "13-reinforcement-learning-transformations",
@@ -12272,5 +12302,6 @@
       "total": 189
     },
     "older_counts_are_historical": true
-  }
+  },
+  "prose_reconciled_at_utc": "2026-11-29T20:02:33.982022+00:00"
 }

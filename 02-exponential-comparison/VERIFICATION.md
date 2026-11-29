@@ -1,6 +1,14 @@
 # Preparation checks
 
-Checked 21 October 2026. The PDF has **9 pages**.
+Revised 29 November 2026. The PDF has **9 pages**. The consumer corollary
+now explicitly restricts its inputs to positive exponential components;
+its componentwise proof no longer claims a decision for arbitrary
+finite-valued collapse syntax. The source and PDF were rebuilt offline,
+with resolved references and citations. The changed page was inspected.
+[VERIFICATION.json](VERIFICATION.json) records this revision and preserves
+the earlier preparation report.
+
+The following preparation checks describe the 21 October edition:
 
 - The canonical manuscript builds with Tectonic 0.17.0 using cached resources and untrusted mode.
 - An isolated build passed after copying only paper.tex, preamble.tex and build_pdf.py to a temporary directory outside the vault. No repository parent files were present.

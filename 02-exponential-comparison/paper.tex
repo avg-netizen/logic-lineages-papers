@@ -2,7 +2,7 @@
 \input{preamble}
 \title{Equality and universal comparison\\of positive exponential terms}
 \author{}
-\date{21 October 2026\\Working manuscript}
+\date{21 October 2026\\Consumer scope corrected 29 November 2026\\Working manuscript}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -496,24 +496,40 @@ bound on the magnitudes of the evaluated integers.
 \end{proof}
 
 \begin{corollary}[Further exact consumers]\label{cor:consumers}
-The same procedures decide equality of finite-valued ordinal vectors
-over any finite set of independent ground variables, and strict/weak
-vector comparison and bounded norm for finite-valued $\mathcal O$-vectors
-with one independent ground variable.  They also decide comparison
-after any fixed affine one-parameter substitution with nonnegative
-integer coefficients and positive coordinate values for finitely many
-ground variables: explicitly,
-$x_i=a_i n+b_i$ with $a_i,b_i\in\mathbb N$ and $a_i+b_i>0$.
+Consider nonempty finite vectors whose components are terms of
+$\mathcal F_d$, with zero padding beyond their lengths. The same
+procedures decide equality of such vectors over any finite set of
+independent ground variables. With one independent ground variable,
+they decide strict/weak vector comparison and the bounded-norm condition
+that every component norm is at most the zeroth component norm.
+They also decide comparison of such vectors after any fixed affine
+one-parameter substitution
+$x_i=a_i n+b_i$, where $a_i,b_i\in\mathbb N$ and $a_i+b_i>0$.
 \end{corollary}
 \begin{proof}
-Vector equality and comparisons are the componentwise combinations
-specified by Wilken--Weiermann Definition~2.8.  On finite values the
-norm equals the value.  Such an affine substitution is a term built
-from the remaining variable, positive integer constants and addition;
-substitution therefore reduces its comparison to
-Theorem~\ref{thm:unary}.  A zero constant summand is omitted.  A
-coordinate that is a positive constant is allowed as well.
+Each component is already in the language of the scalar algorithms.
+Apply Theorem~\ref{thm:identity} to the finitely many component equalities,
+and Theorem~\ref{thm:unary} to the component inequalities. In
+Wilken--Weiermann Definition~2.8, weak comparison is weak in every
+component; strict comparison is strict at component zero and weak
+above it. Zero padding leaves only finitely many tests and comparisons
+with zero are immediate because every $\mathcal F_d$ term is positive.
+On finite ordinals the source norm equals the value, so the bounded-norm
+condition consists of the finitely many unary tests $h_i\preceq h_0$.
+An affine coordinate with positive slope is expressed by repeated
+addition of the remaining variable, together with a positive constant
+when needed. A zero constant summand is omitted; a zero slope gives
+a positive constant coordinate. Thus substitution stays inside the
+same positive-expression language, and its comparisons reduce to
+Theorem~\ref{thm:unary} as well.
 \end{proof}
+
+The restriction to $\mathcal F_d$ is syntactic. Earlier wording allowed
+arbitrary finite-valued $\mathcal O$-vectors, but their components can
+contain collapse operations. Having finite values does not eliminate
+those operations or supply a translation into $\mathcal F_d$. The
+componentwise argument proves the stated restricted corollary; the
+broader conclusion requires a separate argument and is not asserted here.
 
 
 \section{What the algorithms do and do not decide}

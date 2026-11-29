@@ -39,7 +39,10 @@ whole-head graph. The grammar does not admit arbitrary active functional
 arguments. The additive-one control is fixed before the program index is
 supplied and satisfies the full standing growth and hierarchy bounds.
 
-Earlier formalization records cover specifically stated interfaces. They
-do not certify this new assembly, its arbitrary-policy exposition, or every
-imported statement at once. This is an AI-assisted hand-proof manuscript,
-with no new proof-assistant verification or historical priority claim.
+All 21 numbered statements now have source-matched Lean acceptance records
+in the [current register](../formalization/CURRENT-COMPARISON-TARGETS.json),
+including the original-budget whole-head graph. This supersedes the earlier
+supplier-only boundary. The 29 November prose reconciliation preserves the
+mathematical source and its accepted pins. The manuscript remains
+AI-assisted; no full-root/CI build, certification of every unnumbered prose
+step, or historical priority is claimed.

@@ -1,0 +1,49 @@
+{
+  "at_utc": "2026-11-29T19:56:03.836864+00:00",
+  "base_commit": "cd2d83dbe917a07696f73acd95300bfe2535cb18",
+  "scope": "Reconcile recorded source/prose discrepancies; no new mathematical search or Lean proof changes.",
+  "before_sha256": {
+    "02-exponential-comparison/paper.tex": "43f672a96e5067feb41f33ad19bfbeff078814d01717cb18ff77ba0e891d80c7",
+    "02-exponential-comparison/paper.pdf": "60eb23cf7c5f7fe8bf66211546ecb3a16c4c45f194c6095984568dbab377c59c",
+    "12-common-knowledge-necessitation/paper.tex": "7837a0498407b5f9b2a892d6478f02f250943ae62ff69649474700cef89bb4bc",
+    "12-common-knowledge-necessitation/paper.pdf": "1964026d688c39568f75e55af503cf07e3f473d9d8743e13abc86a1379ca689a",
+    "formalization/TARGETS.json": "d205cf224134ab28f39e5f49c8aac1e0bb85ca368d56ad8ac33a6edf9a1b9d46",
+    "formalization/CURRENT-COMPARISON-TARGETS.json": "aac4b673280f5487670e883b6e5fca85149c8336ddbd16b01e500a9611b896d2"
+  },
+  "historical_status_counts": {
+    "checked": 178,
+    "pending": 9,
+    "existing-calculator-package": 2
+  },
+  "original_consumer_row": {
+    "id": "02-exponential-comparison:cor:consumers",
+    "kind": "corollary",
+    "label": "cor:consumers",
+    "file": "02-exponential-comparison/paper.tex",
+    "line": 498,
+    "statement_latex": "[Further exact consumers]\\label{cor:consumers}\nThe same procedures decide equality of finite-valued ordinal vectors\nover any finite set of independent ground variables, and strict/weak\nvector comparison and bounded norm for finite-valued $\\mathcal O$-vectors\nwith one independent ground variable.  They also decide comparison\nafter any fixed affine one-parameter substitution with nonnegative\ninteger coefficients and positive coordinate values for finitely many\nground variables: explicitly,\n$x_i=a_i n+b_i$ with $a_i,b_i\\in\\mathbb N$ and $a_i+b_i>0$.",
+    "status": "pending",
+    "accepted_declaration": null,
+    "frozen_comparator": null,
+    "completion_audit": {
+      "date": "2026-11-05",
+      "report": "audits/PENDING-STATEMENTS-2026-11-05.json",
+      "classification": "assembly_or_source_contract",
+      "source_sha256": "43f672a96e5067feb41f33ad19bfbeff078814d01717cb18ff77ba0e891d80c7",
+      "remaining_obligation": "The printed finite-valued ordinal/O-vector domain includes collapse terms. Finite-valuedness does not imply membership in the pure exponential-polynomial fragment covered by the scalar procedures. No accepted reduction/decision theorem covers that broader domain. This is an unresolved source/proof scope gap, not a proved counterexample and not merely componentwise vector bookkeeping.",
+      "next_completion_step": "Resolve the exact intended domain first. Keeping the printed broad scope requires a genuine collapse-language decision bridge; narrowing it to the proved exponential fragment would be an explicit manuscript correction. Reuse the already complete affine clause.",
+      "upstream_blockers": [],
+      "historical_report": "audits/PENDING-STATEMENTS-2026-11-04.json",
+      "review_scope": "Register and archived-evidence reconciliation at the pinned checkpoint; no new native proof acceptance."
+    },
+    "source_issue": {
+      "state": "Unresolved printed-domain/proof-scope gap; no counterexample claimed",
+      "scope": "Finite-valued original ordinal/O syntax includes collapse terms. The checked exponential-polynomial scalar procedures and affine clause do not cover that broader vector claim.",
+      "evidence": "EXTERNAL-CONTINUATION-2026-10-30.md"
+    }
+  },
+  "current_comparison_status_counts": {
+    "checked": 167,
+    "pending": 0
+  }
+}

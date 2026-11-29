@@ -38,6 +38,9 @@ reachable, or decide the all-ground problem for the unchanged control.
 The included finite checks compare partition coefficients, matrix outputs,
 finite-field profile transitions, arbitrary binary pole transients, and
 congruent growing-budget segments on their stated bounded ranges. Their
-successful execution supports those finite interfaces only. The general
-ordinal and quantified theorems remain hand proofs; no new formalization
-target is marked checked.
+successful execution supports those finite interfaces only. Separately,
+all 25 numbered statements now have source-matched Lean acceptance records
+in the [current register](../formalization/CURRENT-COMPARISON-TARGETS.json).
+The 29 November prose reconciliation preserves the mathematical source and
+its accepted pins. Focused proof checks do not certify every unnumbered
+prose step or claim a full-root/CI build.

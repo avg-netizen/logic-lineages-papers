@@ -22,6 +22,9 @@ statement passed exact native checking with standard Lean axioms. See the
 [final acceptance evidence](formalization/verification/two-sol-resumed-2026-11-28/root/FINAL-ACCEPTANCE-EVIDENCE.json)
 and [source/register validation](formalization/verification/two-sol-resumed-2026-11-28/root/FINAL-REGISTER-VALIDATION.json).
 See the [migration and proof plan](formalization/verification/new-paper-set-2026-11-18/PLAN.md).
+The [29 November prose reconciliation](PROSE-LEAN-RECONCILIATION-2026-11-29.md)
+records the known corrections, the narrowed Paper 02 consumer corollary,
+and the completed Paper 12 literal-code argument.
 The superseded entries 05–10 are preserved in the [archive](archive/comparison-editions-pre-2026-11-17/README.md),
 with compatibility paths for historical proof references.
 

@@ -1,3 +1,18 @@
+# Completed prose reconciliation — 29 November 2026
+
+The owner asks to check recorded divergences between the papers and Lean,
+and reconcile the prose where necessary. This explicitly authorizes the
+completed manuscript and source-guide corrections in the
+[prose reconciliation](../PROSE-LEAN-RECONCILIATION-2026-11-29.md), superseding
+historical no-manuscript-edit restrictions for this task. Preserve frozen
+Lean comparators, old negative evidence and acceptance scope. The current
+167-statement comparison register and its mathematical source pins remain
+unchanged. Paper 02's corrected consumer is still pending formal acceptance;
+do not promote the old broad claim. This task starts no new Lean proof,
+compiler, provider, private-research or subagent round.
+
+---
+
 # Completed comparison — publication to main authorized
 
 The current comparison register is complete: **167 checked / 0 pending / 167**.

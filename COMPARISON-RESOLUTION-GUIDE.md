@@ -1,6 +1,6 @@
 # The comparison papers: core results and retained developments
 
-17 November 2026.
+17 November 2026; formalization and prose status updated 29 November.
 
 The current exposition consists of two core papers and three retained
 companions. Each has a separate mathematical question and an ordinary
@@ -118,11 +118,17 @@ not proved equivalent to complete canonical comparison.
 
 ## Formalization and document verification
 
-The existing register remains 170 checked, 2 inherited and 17 pending out
-of 189 for the earlier programme. This reorganization changes none of those
-statuses. Selected literal interfaces were inspected, but no fresh Lean build
-or completed formal port is claimed. A checked supplier must be matched to
-the exact definitions, domain and control before reuse.
+All 167 numbered statements of the current five-paper set now have
+source-matched Lean acceptance records in the
+[current register](formalization/CURRENT-COMPARISON-TARGETS.json). These
+focused checks include the final Paper 16 accessibility and height package
+and Paper 17 supplied-policy uniformity. They do not claim a full-root/CI
+build or certify every unnumbered prose step. The earlier programme has its
+separate 189-statement register; its count is not added to this one.
+A checked supplier must be matched to the exact definitions, domain and
+control before reuse. The [prose reconciliation](PROSE-LEAN-RECONCILIATION-2026-11-29.md)
+records which known discrepancies were already corrected and the two
+additional prose repairs made on 29 November.
 
 The new papers are hand-proof expositions prepared with AI assistance.
 The new standard-control closed assembly, source-policy exposition and

@@ -1,5 +1,15 @@
 # Verification and scope
 
+Revised 29 November 2026. The PDF remains **7 pages**. The added literal-code
+transport proof matches the existing chosen-CK transport and original-source
+counterexample interfaces. All six numbered statements are unchanged. Both
+the source build and an isolated offline build pass, with matching extracted
+text and resolved references/citations; the changed page was inspected.
+[VERIFICATION.json](VERIFICATION.json) preserves the earlier edition's
+record separately from these checks.
+
+The following preparation checks describe the 28 October edition:
+
 Prepared 28 October 2026. The canonical manuscript compiles with cached-resource Tectonic; no network download was needed. A second build in a temporary directory containing only paper.tex, preamble.tex and build_pdf.py also passed, with identical extracted PDF text and page count.
 
 - PDF: 7 pages; approximately 2598 extracted words.

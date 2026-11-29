@@ -7,3 +7,15 @@ The manuscript uses the published DCB/FS/KT axioms, Equation (8)'s fixed point, 
 Löb's provability metatheorem is a published input, also supplied by Gorbow's Theorem 2. The local proof derives the needed provability implication and applies that theorem; no modal Löb axiom is assumed. Gorbow's Theorem 15 and Corollary 16 give published consistency background. The manuscript additionally includes the direct single-agent eventual-validity construction and checks all theorem rules and the actual UBF schema.
 
 The local results are the DCB collapse, selector-sensitive KT equivalences, explicit theorem/common-knowledge counterinstance, and its finite-iteration consequence. Every local argument appears in the paper. These statements do not classify arithmetic-only necessitation, arbitrary stronger bases or every other extension mentioned in the source discussion.
+
+The 29 November 2026 revision fills a literal-code step that was explicit in
+the Lean development but omitted from the prose. A D-provable implication
+transports through the same chosen common-knowledge constructor: the proof
+uses its two actual fixed-point instances, selected distribution and Löb's
+theorem. This connects the selector-guarded counterexample with the displayed
+simplified sentence while retaining their different codes. The correspondence
+is recorded by `ChosenCommonKnowledgeTransport.StatementChecks.exactImplication`
+and `exactDisplayedCommonKnowledge`, followed by
+`SameSourceLiteralCounterexample.Proof.exactSource`, under
+`formalization/LogicLineages/ComputabilityKnowledge/CertifiedSourceProvabilityCompletion/Continuation20261117/`.
+No numbered theorem is changed by the prose completion.

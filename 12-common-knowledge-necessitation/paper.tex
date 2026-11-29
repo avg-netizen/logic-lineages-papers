@@ -2,7 +2,7 @@
 \input{preamble}
 \title{A Theorem Which Is Not Common Knowledge\\in an Untyped Theory of Knowledge}
 \author{}
-\date{28 October 2026\\Working manuscript}
+\date{28 October 2026\\Literal-code proof completed 29 November 2026\\Working manuscript}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -242,8 +242,37 @@ to $\neg E_A(b)$, hence to $N_A$. The second equivalence follows from
 Theorem~\ref{thm:collapse}.
 \end{proof}
 
-Take $A(x)$ to be $x=x$, denoted $\top$. Nonemptiness of agents gives
-the explicit truth-free counterexample
+\paragraph{Transport between literal sentence codes.}
+We first record the step needed when simplifying a displayed sentence.
+If $D\vdash\sigma\to\tau$, then
+\begin{equation}\label{eq:ck-transport}
+ D\vdash\CK_A(\code\sigma)\to\CK_A(\code\tau).
+\end{equation}
+Write $C_\sigma=\CK_A(\code\sigma)$,
+$C_\tau=\CK_A(\code\tau)$ and $\delta=(C_\sigma\to C_\tau)$.
+Lemma~\ref{lem:three}(1) first supplies the ordinary theorem
+$D\vdash E_A(\sigma\to\tau)$. Under temporary assumptions
+$\Prv_D(\code\delta)$ and $C_\sigma$, the fixed-point equation
+gives $E_A(\sigma)$ and $E_A(C_\sigma)$. Lemma~\ref{lem:three}(3)
+gives $E_A(\delta)$. Distribution now yields both $E_A(\tau)$
+and $E_A(C_\tau)$, so the fixed-point equation for $C_\tau$ gives
+$C_\tau$. Discharge the assumptions and apply L\"ob's theorem to
+$D\vdash\Prv_D(\code\delta)\to\delta$ to obtain
+\eqref{eq:ck-transport}. No theorem rule was used under an assumption.
+Applying this argument in both directions transports any $D$-proved
+equivalence through the chosen common-knowledge formula, while retaining
+the two actual sentence codes.
+
+Take $A(x)$ to be $x=x$, denoted $\top$. The selected sentence
+$\theta_\top=(E_\top(b)\to b)$ still contains the selector guard
+$x=x$ inside $E_\top$. The simplified sentence $\theta$ displayed
+below has a different code. First-order logic proves
+$D\vdash\theta_\top\leftrightarrow\theta$; by
+\eqref{eq:ck-transport}, it also proves
+$D\vdash\CK_\top(\code{\theta_\top})
+\leftrightarrow\CK_\top(\code\theta)$.
+Nonemptiness of agents and Theorem~\ref{thm:selector} therefore give
+the explicit truth-free counterexample at its displayed code:
 \begin{equation}\label{eq:counterexample}
  \theta=\bigl(\forall x(\Ag(x)\to\Know(x,\code b))\to b\bigr),
  \qquad

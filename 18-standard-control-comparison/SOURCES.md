@@ -37,8 +37,9 @@ finite graph-case distribution needed to apply word decisions on actual
 tail domains; graph equations remain positively conjoined outside a negated
 output test. Common-head and balanced certificates retain one shared basis.
 
-Earlier formalization covers many suppliers, not this entire assembled
-manuscript. The closed existential assembly, internal-level-two consumer,
-and full published arithmetic supplier have not been certified together as
-one proof-assistant theorem. No checked-target counts are changed by this
-edition. The source audit did not run a new Lean build.
+All 50 numbered statements now have source-matched Lean acceptance records
+in the [current register](../formalization/CURRENT-COMPARISON-TARGETS.json).
+The earlier supplier-only boundary was superseded by those focused whole
+statement checks. This does not certify every unnumbered prose step or claim
+a full-root/CI build. The 29 November prose reconciliation preserves the
+mathematical source and its accepted pins; it runs no new Lean build.

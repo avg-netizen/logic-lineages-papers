@@ -32,5 +32,9 @@ No old source-correspondence or global composition theorem is imported as a
 theorem about this new relation. The existing Lean register is a separate
 record of what has actually been checked. Preparation and mathematical hand
 review were carried out by OpenAI Codex under the repository owner's direction.
-No independent human review, formal certificate for this whole paper, or
-historical priority claim is supplied by this edition.
+All 38 numbered statements now have exact source-matched Lean acceptance
+records in the [current register](../formalization/CURRENT-COMPARISON-TARGETS.json),
+completed on 29 November 2026. This records focused proof checks, with the
+fixed-point structural scope and corrected backward realization direction;
+it does not certify every unnumbered prose step or claim a full-root/CI build,
+independent human review, or historical priority.

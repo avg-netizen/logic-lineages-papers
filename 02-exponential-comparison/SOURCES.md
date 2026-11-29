@@ -9,4 +9,16 @@ The source's fast-growing hierarchy starts with `F_0(n) = 2^n`. Confusing this w
 
 The multiplication gadget, positive-circuit translation and depth-two sum-of-squares encoding are proved locally. No Diophantine undecidability theorem for this exact signature is imported. Recursive normal forms and the separation-ray proof give the identity and unary algorithms. Their threshold recursion is explicit and requires no transcendence theorem.
 
-The vector corollary imports source definitions but proves that the constructed vectors meet the boundedness side condition. It is not a claim about recognition of the actual assignment image, a general ordinal comparison algorithm, or a completed termination ordering. The algorithms establish computability without a practical running-time guarantee. No companion executable is needed for the mathematical proofs.
+The bounded-vector hardness theorem proves that its constructed vectors meet
+the source's boundedness side condition. The separate consumer corollary is
+restricted to vectors whose components are positive exponential terms, with
+zero padding. Its 29 November correction removes the unsupported extension
+to arbitrary finite-valued ordinal syntax, which can also contain collapse
+operations. The proof now states the exact component tests and norm bound.
+The earlier broader wording is preserved in Git history and the
+[reconciliation baseline](../formalization/verification/prose-reconciliation-2026-11-29/BASELINE.json).
+
+This is not a claim about recognition of the actual assignment image, a
+general ordinal comparison algorithm, or a completed termination ordering.
+The algorithms establish computability without a practical running-time
+guarantee. No companion executable is needed for the mathematical proofs.

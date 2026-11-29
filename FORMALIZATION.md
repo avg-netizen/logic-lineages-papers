@@ -1,4 +1,22 @@
-# Current programme — new five-paper comparison set, 18 November 2026
+# Completed comparison programme — 29 November 2026
+
+All **167 current numbered statements are checked; none are pending**.
+The [current register](formalization/CURRENT-COMPARISON-TARGETS.json) and
+[final acceptance evidence](formalization/verification/two-sol-resumed-2026-11-28/root/FINAL-ACCEPTANCE-EVIDENCE.json)
+record the source-matched focused proofs. The separate historical register
+remains 178 checked, 2 inherited and 9 pending /189.
+
+The [prose reconciliation](PROSE-LEAN-RECONCILIATION-2026-11-29.md) checks the
+recorded mathematical discrepancies. It narrows Paper 02's unsupported
+vector-consumer claim and adds Paper 12's missing literal-code transport
+proof. These changes do not alter the current five-paper statements or
+their checked source pins. Paper 02's corrected consumer remains pending
+formal acceptance; no broader original claim is silently promoted.
+No new Lean compilation or full-root/CI build is claimed by this prose pass.
+
+---
+
+# Historical programme — new five-paper comparison set, 18 November 2026
 
 The owner requested archiving the superseded comparison editions and continuing
 formalization against papers 16–20. The [migration plan](formalization/verification/new-paper-set-2026-11-18/PLAN.md)

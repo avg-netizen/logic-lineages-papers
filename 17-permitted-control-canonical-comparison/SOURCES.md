@@ -63,7 +63,10 @@ works for the unchanged standard control: its source constructions require
 the standing growth bounds, without the selected controls' residue tables.
 
 Preparation and cross-checks were performed by OpenAI Codex under the
-repository owner's direction. The manuscript is a complete hand-proof
-exposition. The existing formalization checks do not yet certify the new
-controls, all-head entry calculus, complete elimination procedure and final
-classification. Copyrighted source papers are cited, not redistributed.
+repository owner's direction. The manuscript is a hand-proof exposition.
+All 33 numbered statements now have source-matched Lean acceptance records
+in the [current register](../formalization/CURRENT-COMPARISON-TARGETS.json),
+including the final supplied-policy uniformity and joint near-control
+parameter clauses. These are focused proof checks, not a full-root/CI build
+or a certification of every unnumbered prose step. Copyrighted source papers
+are cited, not redistributed.
